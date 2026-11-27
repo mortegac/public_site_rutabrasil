@@ -1,0 +1,65 @@
+# CLAUDE.md
+
+This file provides guidance to Claude Code (claude.ai/code) when working with code in this repository.
+
+## Commands
+
+```bash
+npm run dev      # Dev server with Turbopack at http://localhost:3000
+npm run build    # Production build (also runs TypeScript check)
+npm run lint     # ESLint
+```
+
+There are no tests. TypeScript errors surface via `npm run build` — always run it after changes.
+
+## Stack
+
+- **Next.js 16.4.6** — App Router, Server Components by default, Turbopack
+- **React 19.3.0**
+- **Tailwind CSS 4.3.3** — configured via `@theme inline` in `globals.css`, not `tailwind.config.js`
+- **TypeScript** strict mode
+
+## Architecture
+
+### Single-page site
+`app/page.tsx` composes 13 section components in order. There are no dynamic routes yet — all content is static.
+
+### Component split rule
+- `components/sections/` — full-width page sections (Server Components by default)
+- `components/ui/` — primitives: `Heading`, `Eyebrow`, `Button`, `Badge`
+- Only `Navbar.tsx`, `DestinationsGrid.tsx`, and `Budget.tsx` are `'use client'` (require state/effects)
+
+### Data
+All content lives in `lib/destinations.ts` as typed constants (`FEATURED_DESTINATIONS`, `ALL_DESTINATIONS`, `REGIONS`, `ROUTES`, `PLAN_FAQS`). No API calls, no database. When adding destinations, also add their `slug` to `app/sitemap.ts`.
+
+### Brand system (do not override arbitrarily)
+Brand tokens are defined in `app/globals.css` under `@theme inline`. Use Tailwind utility classes that map to these tokens:
+
+| Token | Value | Usage |
+|---|---|---|
+| `bg-brand` / `text-brand` | `#064E3B` | Dark green — primary backgrounds |
+| `text-teal` / `bg-teal` | `#009D91` | Accent, eyebrows, links |
+| `text-gold` / `bg-gold` | `#FFC928` | CTAs, highlights, `.co` in logo |
+| `bg-sand` | `#F2E5C8` | Light section backgrounds |
+| `text-ink` | `#18372e` | Body text on light backgrounds |
+| `text-muted` | `#5a7566` | Secondary body text |
+| `bg-cream` | `#fffdf8` | Page background |
+
+Fonts: `font-heading` = Poppins (extrabold for h1/h2), `font-body` = Montserrat. Both are loaded via `next/font/google` in `app/layout.tsx` as CSS variables `--font-poppins` / `--font-montserrat`.
+
+### Navbar
+`Navbar.tsx` is `fixed` (not sticky) and floats over the hero with `z-50`. It uses `pointer-events-none` on the wrapper and `pointer-events-auto` on the pill so the transparent area is click-through. The Hero section compensates with `pt-[150px]` on its text panel. The flag/locale dropdown uses localStorage keys `rb-nav-language` and `rb-country`.
+
+### Images
+Placeholder images use `picsum.photos/seed/{descriptive-seed}/{w}/{h}` — deterministic, always resolves. Allowed remote hostnames: `picsum.photos` and `images.unsplash.com` (configured in `next.config.ts`). The logo is at `public/logo.png`.
+
+### SEO / AEO / GEO
+`app/layout.tsx` contains: Next.js Metadata API (OpenGraph, Twitter), GEO meta tags (`geo.region`, `geo.position`), and JSON-LD structured data (TravelAgency + FAQPage + WebSite schemas). JSON-LD is sanitized with `.replace(/</g, "\\u003c")` to prevent `</script>` injection. `app/sitemap.ts` generates the XML sitemap from `ALL_DESTINATIONS`.
+
+### Section backgrounds (reference)
+| Section | Background |
+|---|---|
+| Hero, Regions, Budget, Footer | `#064E3B` (brand dark green) |
+| Editorial | `#faf6ed` (warm off-white) |
+| DestinationsGrid, Logistics | `#F2E5C8` (sand) |
+| All others | `#fffdf8` (cream) |
