@@ -90,7 +90,7 @@ export default function Navbar() {
         />
       )}
 
-      <header className="fixed top-0 left-0 right-0 z-50 px-4 py-3 pointer-events-none">
+      <header className="fixed top-0 left-0 right-0 z-50 px-[5%] py-3 pointer-events-none">
         <nav
           className="max-w-[1440px] mx-auto flex items-center justify-between gap-4 bg-white rounded-full px-5 py-3 shadow-[0_2px_24px_#09291e18] pointer-events-auto"
           aria-label="Navegación principal"

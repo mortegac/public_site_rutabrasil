@@ -12,6 +12,14 @@ npm run lint     # ESLint
 
 There are no tests. TypeScript errors surface via `npm run build` — always run it after changes.
 
+## Git workflow
+
+After every change, **always**:
+1. Run `npm run build` — if it fails, fix the errors before committing
+2. If build passes: `git add`, `git commit`, `git push origin main`
+
+Never push if the build fails.
+
 ## Stack
 
 - **Next.js 16.4.6** — App Router, Server Components by default, Turbopack
