@@ -7,45 +7,44 @@ export default function Hero() {
   return (
     <section
       id="inicio"
-      className="relative text-white min-h-[570px]"
+      className="bg-brand text-white flex min-h-[570px]"
       aria-labelledby="hero-title"
     >
-      {/* Full-bleed background image */}
-      <Image
-        src="/hero-bg.jpg"
-        alt="Playa del Nordeste brasileño"
-        fill
-        priority
-        className="object-cover"
-        sizes="100vw"
-      />
-
-      {/* Text panel overlaid on left — solid bg-brand covers image */}
-      <div className="relative z-10 max-w-[1440px] mx-auto flex min-h-[570px]">
-        <div className="flex flex-col justify-center bg-brand px-[5%] pt-[150px] pb-20 w-full md:w-1/2">
-          <Eyebrow onDark>Brasil sin rodeos · Tu guía en español</Eyebrow>
-          <Heading as="h1" id="hero-title" onDark className="mb-6">
-            Brasil te espera.{" "}
-            <span className="text-gold">Encuentra tu ruta.</span>
-          </Heading>
-          <p className="max-w-[490px] text-brand-light text-[17px] leading-relaxed mb-8">
-            Playas, rutas, presupuestos honestos y orientación para viajar,
-            explorar o comenzar una nueva vida en Brasil.
-          </p>
-          <div className="flex flex-wrap gap-3">
-            <Button href="#destinos" variant="primary">
-              Explorar destinos →
-            </Button>
-            <Button href="#vivir-en-brasil" variant="outline">
-              Quiero vivir en Brasil
-            </Button>
-          </div>
+      {/* Green panel — left column, text aligned with rest of content (px-[10%] = 5vw on 50%-wide col) */}
+      <div className="flex flex-col justify-center w-full md:w-1/2 px-[10%] pt-[150px] pb-20 shrink-0">
+        <Eyebrow onDark>Brasil sin rodeos · Tu guía en español</Eyebrow>
+        <Heading as="h1" id="hero-title" onDark className="mb-6">
+          Brasil te espera.{" "}
+          <span className="text-gold">Encuentra tu ruta.</span>
+        </Heading>
+        <p className="max-w-[490px] text-brand-light text-[17px] leading-relaxed mb-8">
+          Playas, rutas, presupuestos honestos y orientación para viajar,
+          explorar o comenzar una nueva vida en Brasil.
+        </p>
+        <div className="flex flex-wrap gap-3">
+          <Button href="#destinos" variant="primary">
+            Explorar destinos →
+          </Button>
+          <Button href="#vivir-en-brasil" variant="outline">
+            Quiero vivir en Brasil
+          </Button>
         </div>
       </div>
 
-      <figcaption className="absolute bottom-5 right-5 bg-[#09291e99] text-white px-3 py-2 rounded-md text-xs z-10">
-        Maragogi · Alagoas
-      </figcaption>
+      {/* Image — right column, fills viewport right edge */}
+      <figure className="relative hidden md:block flex-1 m-0 min-h-[570px]">
+        <Image
+          src="/hero-bg.jpg"
+          alt="Playa del Nordeste brasileño"
+          fill
+          priority
+          className="object-cover"
+          sizes="55vw"
+        />
+        <figcaption className="absolute bottom-5 right-5 bg-[#09291e99] text-white px-3 py-2 rounded-md text-xs">
+          Maragogi · Alagoas
+        </figcaption>
+      </figure>
     </section>
   );
 }
