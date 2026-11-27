@@ -12,6 +12,25 @@ npm run lint     # ESLint
 
 There are no tests. TypeScript errors surface via `npm run build` — always run it after changes.
 
+## ⚠️ CRITICAL — AWS Deployment
+
+**NEVER deploy to any AWS account other than `rutabrasil`.**
+
+Before any `aws`, `cdk`, `sam`, or `serverless` command, verify the active profile:
+```bash
+aws sts get-caller-identity --query Account --output text
+# Must match the rutabrasil account ID
+```
+
+Related projects in this ecosystem (routes TBD):
+| Project | Description |
+|---|---|
+| `web` | This site — public-facing Next.js frontend |
+| `admin` | Internal admin panel |
+| `backend` | API / serverless backend |
+
+Do not cross-deploy between projects or accounts without explicit instruction.
+
 ## Git workflow
 
 After every change, **always**:
