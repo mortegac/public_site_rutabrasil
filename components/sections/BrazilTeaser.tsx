@@ -12,8 +12,8 @@ export default function BrazilTeaser() {
       {/* Image LEFT — matches HTML .split layout */}
       <div className="relative w-full h-[400px] rounded-2xl overflow-hidden">
         <Image
-          src="https://picsum.photos/seed/maragogi-praia/700/450"
-          alt="Playa de Carneiros, Pernambuco"
+          src="/destinations/carnaval-rio.jpg"
+          alt="Carnaval de Río de Janeiro"
           fill
           className="object-cover"
           sizes="(max-width: 1024px) 100vw, 50vw"

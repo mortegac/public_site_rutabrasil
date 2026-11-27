@@ -1,3 +1,4 @@
+import Image from "next/image";
 import Heading from "@/components/ui/Heading";
 
 const STYLE_TAGS = [
@@ -7,6 +8,24 @@ const STYLE_TAGS = [
   { emoji: "🎉", label: "Fiesta" },
   { emoji: "🧗", label: "Aventura" },
   { emoji: "❤️", label: "Romántico" },
+];
+
+const CARDS = [
+  {
+    label: "Salvador Bahia",
+    src: "/destinations/salvador.jpg",
+    span2: true,
+  },
+  {
+    label: "Lençóis Maranhenses",
+    src: "/destinations/lencois-maranhenses.jpg",
+    span2: false,
+  },
+  {
+    label: "Pantanal",
+    src: "/destinations/pantanal.jpg",
+    span2: false,
+  },
 ];
 
 export default function Editorial() {
@@ -48,7 +67,6 @@ export default function Editorial() {
             saben.
           </p>
 
-          {/* Style tags */}
           <div className="flex flex-wrap gap-2 mt-6">
             {STYLE_TAGS.map((t) => (
               <span
@@ -61,36 +79,33 @@ export default function Editorial() {
           </div>
         </div>
 
-        {/* Placeholder image grid — matches HTML exactly */}
+        {/* Image grid */}
         <div
           className="hidden lg:grid gap-3"
           style={{ gridTemplateColumns: "1fr 1fr", gridTemplateRows: "180px 180px" }}
           aria-hidden="true"
         >
-          {/* Salvador Bahia — large, spans 2 rows, teal gradient */}
-          <div
-            className="rounded-xl grid place-items-center text-center text-white font-semibold text-sm p-3"
-            style={{
-              gridRow: "span 2",
-              background: "linear-gradient(145deg, #009D91, #064E3B)",
-            }}
-          >
-            <span>Salvador Bahia</span>
-          </div>
-          {/* Lençóis — sand */}
-          <div
-            className="rounded-xl grid place-items-center text-center font-semibold text-sm p-3"
-            style={{ background: "#F2E5C8", color: "#064E3B" }}
-          >
-            <span>Lençóis Maranhenses</span>
-          </div>
-          {/* Pantanal — teal gradient */}
-          <div
-            className="rounded-xl grid place-items-center text-center text-white font-semibold text-sm p-3"
-            style={{ background: "linear-gradient(145deg, #009D91, #064E3B)" }}
-          >
-            <span>Pantanal</span>
-          </div>
+          {CARDS.map((card) => (
+            <div
+              key={card.label}
+              className="relative rounded-xl overflow-hidden"
+              style={card.span2 ? { gridRow: "span 2" } : undefined}
+            >
+              <Image
+                src={card.src}
+                alt={card.label}
+                fill
+                className="object-cover"
+                sizes="(max-width: 1024px) 0px, 25vw"
+                loading="lazy"
+              />
+              {/* label overlay */}
+              <div className="absolute inset-0 bg-gradient-to-t from-brand/60 to-transparent" />
+              <span className="absolute bottom-3 left-3 text-white font-semibold text-sm drop-shadow">
+                {card.label}
+              </span>
+            </div>
+          ))}
         </div>
       </div>
     </section>
