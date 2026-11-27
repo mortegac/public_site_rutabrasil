@@ -18,7 +18,7 @@ export interface Destination {
   styles: Style[];
   bestSeason: string;
   tagline: string;
-  image: string; // picsum seed URL
+  image: string;
 }
 
 export const FEATURED_DESTINATIONS: Destination[] = [
@@ -37,7 +37,7 @@ export const FEATURED_DESTINATIONS: Destination[] = [
     styles: ["playa", "aventura", "romantico"],
     bestSeason: "jul-dic",
     tagline: "Lagunas de windsurf y dunas infinitas",
-    image: "https://picsum.photos/seed/jericoacoara-ce/600/800",
+    image: "/destinations/jericoacoara.jpg",
   },
   {
     slug: "fernando-de-noronha",
@@ -54,7 +54,7 @@ export const FEATURED_DESTINATIONS: Destination[] = [
     styles: ["playa", "naturaleza", "romantico"],
     bestSeason: "ago-feb",
     tagline: "El archipiélago más exclusivo de Brasil",
-    image: "https://picsum.photos/seed/noronha-isle/600/800",
+    image: "/destinations/fernando-de-noronha.jpg",
   },
   {
     slug: "maragogi",
@@ -71,7 +71,7 @@ export const FEATURED_DESTINATIONS: Destination[] = [
     styles: ["playa", "relax", "familiar"],
     bestSeason: "sep-mar",
     tagline: "Las galeras de Alagoas — agua turquesa sobre arrecifes",
-    image: "https://picsum.photos/seed/maragogi-praia/600/800",
+    image: "/destinations/maragogi.jpg",
   },
   {
     slug: "rio-de-janeiro",
@@ -88,7 +88,7 @@ export const FEATURED_DESTINATIONS: Destination[] = [
     styles: ["urbano", "playa", "cultura", "fiesta"],
     bestSeason: "abr-jun, sep-nov",
     tagline: "Montañas, playas y samba — la ciudad más brutal de Sudamérica",
-    image: "https://picsum.photos/seed/rio-janeiro-rj/600/800",
+    image: "/destinations/rio-de-janeiro.jpg",
   },
   {
     slug: "florianopolis",
@@ -105,7 +105,7 @@ export const FEATURED_DESTINATIONS: Destination[] = [
     styles: ["playa", "naturaleza", "familiar"],
     bestSeason: "dic-mar",
     tagline: "42 playas en la Ilha da Magia",
-    image: "https://picsum.photos/seed/floripa-ilha/600/800",
+    image: "/destinations/florianopolis.jpg",
   },
   {
     slug: "bonito",
@@ -122,7 +122,7 @@ export const FEATURED_DESTINATIONS: Destination[] = [
     styles: ["naturaleza", "aventura"],
     bestSeason: "jul-oct",
     tagline: "Ríos con visibilidad de 50m — el agua más transparente del mundo",
-    image: "https://picsum.photos/seed/bonito-pantanal/600/800",
+    image: "/destinations/bonito.jpg",
   },
 ];
 
@@ -143,7 +143,7 @@ export const ALL_DESTINATIONS: Destination[] = [
     styles: ["cultura", "playa", "fiesta"],
     bestSeason: "todo el año",
     tagline: "Pelourinho, candomblé y la cocina afrobrasileña más rica",
-    image: "https://picsum.photos/seed/salvador-bahia/600/800",
+    image: "/destinations/salvador.jpg",
   },
   {
     slug: "lencois-maranhenses",
@@ -160,7 +160,7 @@ export const ALL_DESTINATIONS: Destination[] = [
     styles: ["naturaleza", "aventura"],
     bestSeason: "ene-jun",
     tagline: "Dunas blancas con lagunas azules — único en el mundo",
-    image: "https://picsum.photos/seed/lencois-ma/600/800",
+    image: "/destinations/lencois-maranhenses.jpg",
   },
   {
     slug: "chapada-diamantina",
@@ -177,7 +177,7 @@ export const ALL_DESTINATIONS: Destination[] = [
     styles: ["naturaleza", "aventura"],
     bestSeason: "abr-oct",
     tagline: "Cascadas, grutas y trekking — el mejor senderismo de Brasil",
-    image: "https://picsum.photos/seed/chapada-diam/600/800",
+    image: "/destinations/chapada-diamantina.jpg",
   },
   {
     slug: "morro-de-sao-paulo",
@@ -194,7 +194,7 @@ export const ALL_DESTINATIONS: Destination[] = [
     styles: ["playa", "relax", "romantico"],
     bestSeason: "jun-sep",
     tagline: "Isla sin autos — playas escalonadas y atardeceres perfectos",
-    image: "https://picsum.photos/seed/morro-sao-paulo/600/800",
+    image: "/destinations/morro-de-sao-paulo.jpg",
   },
   {
     slug: "buzios",
@@ -211,7 +211,7 @@ export const ALL_DESTINATIONS: Destination[] = [
     styles: ["playa", "romantico"],
     bestSeason: "oct-mar",
     tagline: "La Saint-Tropez de Brasil — 23 playas en una peninsula",
-    image: "https://picsum.photos/seed/buzios-rj/600/800",
+    image: "/destinations/buzios.jpg",
   },
   {
     slug: "ilha-grande",
@@ -228,7 +228,7 @@ export const ALL_DESTINATIONS: Destination[] = [
     styles: ["playa", "naturaleza", "aventura"],
     bestSeason: "oct-mar",
     tagline: "Isla sin autos, selva atlántica y playas vírgenes",
-    image: "https://picsum.photos/seed/ilha-grande/600/800",
+    image: "/destinations/ilha-grande.jpg",
   },
   {
     slug: "ouro-preto",
@@ -245,7 +245,7 @@ export const ALL_DESTINATIONS: Destination[] = [
     styles: ["cultura"],
     bestSeason: "todo el año",
     tagline: "Ciudad Patrimonio de la Humanidad — barroco colonial portugués",
-    image: "https://picsum.photos/seed/ouro-preto-mg/600/800",
+    image: "/destinations/ouro-preto.jpg",
   },
   {
     slug: "gramado-canela",
@@ -262,7 +262,7 @@ export const ALL_DESTINATIONS: Destination[] = [
     styles: ["cultura", "familiar", "romantico"],
     bestSeason: "jun-ago",
     tagline: "La Europa bávara del Sur — fondue, chocolate y cañones",
-    image: "https://picsum.photos/seed/gramado-serra/600/800",
+    image: "/destinations/gramado-canela.jpg",
   },
   {
     slug: "foz-do-iguacu",
@@ -279,7 +279,7 @@ export const ALL_DESTINATIONS: Destination[] = [
     styles: ["naturaleza", "aventura", "familiar"],
     bestSeason: "todo el año",
     tagline: "Las cataratas más grandes del mundo — vista lateral brasileña",
-    image: "https://picsum.photos/seed/cataratas-iguacu/600/800",
+    image: "/destinations/foz-do-iguacu.jpg",
   },
   {
     slug: "manaus-amazonia",
@@ -296,7 +296,7 @@ export const ALL_DESTINATIONS: Destination[] = [
     styles: ["naturaleza", "aventura"],
     bestSeason: "jun-oct",
     tagline: "Lodge en la selva, delfines rosados y el río Negro",
-    image: "https://picsum.photos/seed/amazonia-selva/600/800",
+    image: "/destinations/manaus-amazonia.jpg",
   },
   {
     slug: "pantanal",
@@ -313,7 +313,7 @@ export const ALL_DESTINATIONS: Destination[] = [
     styles: ["naturaleza", "aventura"],
     bestSeason: "jul-oct",
     tagline: "Jaguares garantizados en temporada seca — el mejor safari de América",
-    image: "https://picsum.photos/seed/pantanal-safari/600/800",
+    image: "/destinations/pantanal.jpg",
   },
 ];
 
@@ -324,7 +324,7 @@ export const REGIONS = [
     label: "Nordeste",
     tagline: "Playas y paraísos tropicales",
     color: "#009D91",
-    image: "https://picsum.photos/seed/nordeste-beach/800/500",
+    image: "/destinations/nordeste.jpg",
   },
   {
     id: "sudeste",
@@ -332,7 +332,7 @@ export const REGIONS = [
     label: "Sudeste",
     tagline: "Ciudades, cultura y contrastes",
     color: "#064E3B",
-    image: "https://picsum.photos/seed/rio-janeiro-rj/800/500",
+    image: "/destinations/sudeste.jpg",
   },
   {
     id: "sul",
@@ -340,7 +340,7 @@ export const REGIONS = [
     label: "Sul",
     tagline: "Sierras, naturaleza y tradición",
     color: "#18372e",
-    image: "https://picsum.photos/seed/floripa-ilha/800/500",
+    image: "/destinations/sul.jpg",
   },
   {
     id: "centro-oeste",
@@ -348,7 +348,7 @@ export const REGIONS = [
     label: "Centro-Oeste",
     tagline: "Pantanal y aventuras naturales",
     color: "#a46b00",
-    image: "https://picsum.photos/seed/bonito-pantanal/800/500",
+    image: "/destinations/centro-oeste.jpg",
   },
   {
     id: "norte",
@@ -356,7 +356,7 @@ export const REGIONS = [
     label: "Amazonia",
     tagline: "Selva, ríos y biodiversidad",
     color: "#1a5c2e",
-    image: "https://picsum.photos/seed/amazonia-selva/800/500",
+    image: "/destinations/norte.jpg",
   },
 ];
 
@@ -371,7 +371,7 @@ export const ROUTES = [
     detail:
       "Días 1–2: Recife y llegada a Porto de Galinhas. Días 3–4: playas y piscinas naturales. Días 5–6: Maragogi. Día 7: regreso.",
     styles: ["playa", "familiar", "pareja"],
-    image: "https://picsum.photos/seed/nordeste-beach/700/400",
+    image: "/destinations/route-nordeste.jpg",
   },
   {
     slug: "clasica-sudeste",
@@ -383,7 +383,7 @@ export const ROUTES = [
     detail:
       "Días 1–4: Río. Días 5–6: Búzios. Días 7–9: Ilha Grande. Días 10–12: Paraty y regreso.",
     styles: ["cultura", "playa", "pareja"],
-    image: "https://picsum.photos/seed/rio-costa-verde/700/400",
+    image: "/destinations/route-sudeste.jpg",
   },
   {
     slug: "epica-nordeste",
@@ -395,7 +395,7 @@ export const ROUTES = [
     detail:
       "Días 1–5: Jericoacoara. Días 6–9: Delta do Parnaíba. Días 10–15: Lençóis Maranhenses y regreso.",
     styles: ["naturaleza", "aventura"],
-    image: "https://picsum.photos/seed/lencois-ma/700/400",
+    image: "/destinations/route-rota-emocoes.jpg",
   },
 ];
 
