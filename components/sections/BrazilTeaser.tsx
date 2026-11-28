@@ -78,8 +78,9 @@ export default function BrazilTeaser() {
                 sizes="(max-width: 1440px) 90vw, 1296px"
                 loading="lazy"
               />
-              {/* label overlay */}
-              <span className="absolute bottom-5 left-6 bg-black/40 backdrop-blur-sm text-white text-sm font-semibold px-3 py-1.5 rounded-full">
+              {/* label overlay — centered, pill white */}
+              <span className="absolute top-1/2 left-1/2 -translate-x-1/2 -translate-y-1/2 flex items-center gap-2.5 bg-white/95 backdrop-blur-sm text-ink text-sm font-bold px-4 py-2.5 rounded-full shadow-lg whitespace-nowrap">
+                <span className="w-7 h-7 rounded-full overflow-hidden flex-none flex items-center justify-center text-base leading-none">🇧🇷</span>
                 {slide.label}
               </span>
             </div>
