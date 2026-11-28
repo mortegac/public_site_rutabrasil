@@ -69,14 +69,9 @@ function PostCard({ post }: { post: BlogPost }) {
 
         {/* Content */}
         <div className="px-5 pt-3 pb-5 flex flex-col flex-1">
-          {/* Date + category pill */}
-          <div className="flex items-center gap-3 mb-3 flex-wrap">
+          {/* Date only */}
+          <div className="flex items-center gap-3 mb-3">
             <span className="text-xs text-muted">{formatDate(post.publishedAt)}</span>
-            <span
-              className={`font-bold text-[11px] uppercase tracking-wide rounded-full px-3 py-1 ${CATEGORY_COLORS[post.category]}`}
-            >
-              {post.category}
-            </span>
           </div>
 
           <h3 className="font-heading font-extrabold text-ink text-lg leading-snug line-clamp-2 mb-2 group-hover:text-teal transition-colors">
@@ -88,8 +83,14 @@ function PostCard({ post }: { post: BlogPost }) {
 
           {/* Author */}
           <div className="flex items-center gap-3 mt-5 pt-4 border-t border-sand/60">
-            <div className="w-9 h-9 rounded-full bg-brand flex items-center justify-center shrink-0">
-              <span className="text-white font-extrabold text-sm font-heading">M</span>
+            <div className="w-9 h-9 rounded-full overflow-hidden shrink-0">
+              <Image
+                src="/manu-avatar.jpg"
+                alt="Manu"
+                width={36}
+                height={36}
+                className="rounded-full object-cover w-full h-full"
+              />
             </div>
             <div>
               <p className="font-bold text-ink text-sm leading-tight">Manu</p>
