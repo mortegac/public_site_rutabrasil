@@ -54,8 +54,11 @@ export async function generateMetadata({
 
 /* ══════════════════════════════════════════════
    SIMPLE MARKDOWN RENDERER
-   Handles: ## h2, ### h3, **bold**, paragraphs, - lists
+   Handles: ## h2, ### h3, **bold**, paragraphs, - lists, ![alt](url) images
 ══════════════════════════════════════════════ */
+
+const IMG_RE = /^!\[([^\]]*)\]\(([^)]+)\)$/;
+
 function renderMarkdown(markdown: string): React.ReactNode[] {
   const lines = markdown.split("\n");
   const nodes: React.ReactNode[] = [];
@@ -67,6 +70,38 @@ function renderMarkdown(markdown: string): React.ReactNode[] {
 
     // Skip empty lines
     if (line.trim() === "") {
+      i++;
+      continue;
+    }
+
+    // Inline image: ![alt](url)
+    const imgMatch = line.match(IMG_RE);
+    if (imgMatch) {
+      const [, alt, src] = imgMatch;
+      nodes.push(
+        <figure key={key++} className="my-8 rounded-2xl overflow-hidden">
+          <div className="relative w-full aspect-[16/9]">
+            <Image
+              src={src}
+              alt={alt}
+              fill
+              sizes="(max-width: 768px) 100vw, 760px"
+              className="object-cover"
+            />
+          </div>
+          {alt && (
+            <figcaption className="text-xs text-muted text-center mt-2 italic">
+              {alt}
+            </figcaption>
+          )}
+        </figure>
+      );
+      i++;
+      continue;
+    }
+
+    // h1 (title already rendered as hero — skip)
+    if (line.startsWith("# ") && !line.startsWith("## ")) {
       i++;
       continue;
     }
@@ -99,6 +134,13 @@ function renderMarkdown(markdown: string): React.ReactNode[] {
       continue;
     }
 
+    // Horizontal rule ---
+    if (/^---+$/.test(line.trim())) {
+      nodes.push(<hr key={key++} className="border-sand my-10" />);
+      i++;
+      continue;
+    }
+
     // Markdown table (starts with |)
     if (line.startsWith("|")) {
       const tableLines: string[] = [];
@@ -106,16 +148,12 @@ function renderMarkdown(markdown: string): React.ReactNode[] {
         tableLines.push(lines[i]);
         i++;
       }
-      // Filter out separator rows (----)
       const dataRows = tableLines.filter(
-        (l) => !l.replace(/[\s|:-]/g, "").length === false && !/^[\s|:-]+$/.test(l)
+        (l) => !/^[\s|:-]+$/.test(l)
       );
       const [headerRow, ...bodyRows] = dataRows;
       const headers = headerRow
-        ? headerRow
-            .split("|")
-            .map((h) => h.trim())
-            .filter(Boolean)
+        ? headerRow.split("|").map((h) => h.trim()).filter(Boolean)
         : [];
       nodes.push(
         <div key={key++} className="overflow-x-auto my-6">
@@ -131,19 +169,11 @@ function renderMarkdown(markdown: string): React.ReactNode[] {
             </thead>
             <tbody>
               {bodyRows.map((row, rIdx) => {
-                const cells = row
-                  .split("|")
-                  .map((c) => c.trim())
-                  .filter(Boolean);
+                const cells = row.split("|").map((c) => c.trim()).filter(Boolean);
                 return (
-                  <tr
-                    key={rIdx}
-                    className={rIdx % 2 === 0 ? "bg-white" : "bg-sand/40"}
-                  >
+                  <tr key={rIdx} className={rIdx % 2 === 0 ? "bg-white" : "bg-sand/40"}>
                     {cells.map((cell, cIdx) => (
-                      <td key={cIdx} className="px-4 py-2 text-ink">
-                        {cell}
-                      </td>
+                      <td key={cIdx} className="px-4 py-2 text-ink">{cell}</td>
                     ))}
                   </tr>
                 );
@@ -158,26 +188,20 @@ function renderMarkdown(markdown: string): React.ReactNode[] {
     // Unordered list items
     if (line.startsWith("- ") || line.startsWith("* ")) {
       const items: string[] = [];
-      while (
-        i < lines.length &&
-        (lines[i].startsWith("- ") || lines[i].startsWith("* "))
-      ) {
+      while (i < lines.length && (lines[i].startsWith("- ") || lines[i].startsWith("* "))) {
         items.push(lines[i].slice(2));
         i++;
       }
       nodes.push(
         <ul key={key++} className="list-disc list-inside space-y-1 my-4 text-ink">
           {items.map((item, idx) => (
-            <li key={idx} className="text-lg leading-relaxed">
-              {renderInline(item)}
-            </li>
+            <li key={idx} className="text-lg leading-relaxed">{renderInline(item)}</li>
           ))}
         </ul>
       );
       continue;
     }
 
-    // Bold lines starting with **X**: (like **Texto**: value) — render as paragraph
     // Regular paragraph
     nodes.push(
       <p key={key++} className="text-ink leading-relaxed text-lg my-4">
@@ -228,37 +252,57 @@ function formatDate(iso: string): string {
 
 function RelatedCard({ post }: { post: BlogPost }) {
   return (
-    <article className="group rounded-2xl overflow-hidden bg-white shadow-sm hover:shadow-md transition-shadow">
-      <div className="relative h-48 overflow-hidden">
-        <Image
-          src={post.heroImage}
-          alt={post.title}
-          fill
-          sizes="(max-width: 768px) 100vw, 33vw"
-          className="object-cover group-hover:scale-105 transition-transform duration-500"
-        />
-      </div>
-      <div className="p-5">
-        <span
-          className={`inline-block font-bold rounded-full px-3 py-1 text-xs uppercase tracking-wide ${CATEGORY_COLORS[post.category]}`}
-        >
-          {post.category}
-        </span>
-        <h3 className="font-heading font-extrabold text-ink text-lg mt-3 mb-2 line-clamp-2 group-hover:text-teal transition-colors leading-snug">
-          {post.title}
-        </h3>
-        <div className="flex items-center justify-between mt-3">
-          <span className="text-xs text-muted">{post.readTime} min</span>
-          <Link
-            href={`/blog/${post.slug}`}
-            className="text-teal font-bold text-sm hover:underline"
-            aria-label={`Leer: ${post.title}`}
+    <Link href={`/blog/${post.slug}`} className="group block">
+      <article className="rounded-2xl overflow-hidden bg-white shadow-sm hover:shadow-lg transition-all duration-300 h-full flex flex-col">
+        {/* Image with category pill overlay */}
+        <div className="relative h-52 overflow-hidden shrink-0">
+          <Image
+            src={post.heroImage}
+            alt={post.title}
+            fill
+            sizes="(max-width: 768px) 100vw, 33vw"
+            className="object-cover group-hover:scale-105 transition-transform duration-500"
+          />
+          <span
+            className={`absolute top-4 left-4 font-bold text-[11px] uppercase tracking-wider rounded-full px-3 py-1.5 ${CATEGORY_COLORS[post.category]}`}
           >
-            Leer →
-          </Link>
+            {post.category}
+          </span>
         </div>
-      </div>
-    </article>
+
+        {/* Teal accent bar */}
+        <div className="h-[3px] w-10 bg-teal mx-5 mt-4 shrink-0" />
+
+        {/* Content */}
+        <div className="px-5 pt-3 pb-5 flex flex-col flex-1">
+          <span className="text-xs text-muted mb-3">{formatDate(post.publishedAt)}</span>
+          <h3 className="font-heading font-extrabold text-ink text-lg leading-snug line-clamp-2 mb-2 group-hover:text-teal transition-colors">
+            {post.title}
+          </h3>
+          <p className="text-muted text-sm line-clamp-3 leading-relaxed flex-1">
+            {post.excerpt}
+          </p>
+          {/* Author */}
+          <div className="flex items-center gap-3 mt-5 pt-4 border-t border-sand/60">
+            <div className="w-9 h-9 rounded-full overflow-hidden shrink-0">
+              <Image
+                src="/manu-avatar.jpg"
+                alt="Manu"
+                width={36}
+                height={36}
+                className="rounded-full object-cover w-full h-full"
+              />
+            </div>
+            <div>
+              <p className="font-bold text-ink text-sm leading-tight">Manu</p>
+              <p className="text-[11px] text-muted leading-tight">
+                Viajero y escritor apasionado por la cultura Brasileña
+              </p>
+            </div>
+          </div>
+        </div>
+      </article>
+    </Link>
   );
 }
 
