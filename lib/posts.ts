@@ -29,6 +29,8 @@ const IMGS = {
   fishing:      U("1760019985787-1626b9d40274"),      // Ribeirão da Ilha / fishing village
   forte:        U("1705669374537-672fa3cb3207"),      // Forte São José da Ponta Grossa
   praiaMole:    U("1615472754517-0c225d6f6aa6"),      // Praia Mole / Campeche area
+  highway:      U("1666868224966-455d7e9d5926"),      // Open scenic highway
+  roadtrip:     U("1585933654851-820691b3740f"),      // Road trip / car travel
   // Hero sizes (1400px wide)
   lagoa1400:    U("1562944278-7a784be568da", 1400),
   hercilio1400: U("1743776868624-4995ac2690ee", 1400),
@@ -45,6 +47,8 @@ const LOCAL = {
   santoAntonio:    "/images/santo-antonio.jpg",      // 900px, Santo Antônio de Lisboa
   rinconesHero:    "/images/rincones-hero.jpg",      // 1400×700, hero 10 rincones post
   playasHero:      "/images/playas-hero.jpg",        // 1400×700, hero playas post
+  autoHero:        "/images/auto-hero.jpg",          // 1400×700, señalética Floripa road signs
+  autoTunel:       "/images/auto-tunel.jpg",         // 900px, tunnel BR101 sul
   gallery: Array.from({ length: 12 }, (_, i) =>
     `/images/lagoa/g${String(i + 1).padStart(2, "0")}.jpg`
   ),
@@ -381,6 +385,129 @@ Las corrientes son fuertes — no es playa para nadar. Es playa para sentarse, c
 | Lagoinha do Leste | Remota / espectacular | Bravo (peligrosa) | Difícil (trekking) | — |
 
 La regla general: a más difícil de llegar, más vale la pena cuando llegás.`,
+  },
+  {
+    slug: "brasil-en-auto-guia-florianopolis",
+    title: "Brasil en auto: guía completa para llegar a Florianópolis",
+    excerpt:
+      "Desde los papeles que necesitas hasta los pasos fronterizos, las reglas de tránsito en Brasil y los consejos de quienes ya hicieron el recorrido. Todo lo que necesitas saber antes de arrancar.",
+    category: "Guías",
+    readTime: 7,
+    publishedAt: "2026-11-28",
+    heroImage: LOCAL.autoHero,
+    galleryImages: [
+      IMGS.lagoa,
+      IMGS.jurere,
+      IMGS.joaquina,
+      IMGS.morro,
+    ],
+    body: `Florianópolis queda a unos 1.800 km de Buenos Aires, 1.500 de Rosario y algo más de 2.000 de Córdoba. No es un viaje corto, pero tampoco es imposible. Y si lo organizas bien, puede ser una de las mejores partes de las vacaciones.
+
+Esta guía reúne todo lo que necesitas saber antes de salir: qué papeles llevar, por dónde cruzar la frontera, cómo manejar dentro de Brasil y algunos consejos de quienes ya hicieron ese recorrido más de una vez.
+
+## ¿Por qué ir en auto?
+
+Florianópolis tiene **más de 42 playas** y cada una tiene su propio perfil: tranquilas para familias, con olas grandes para surfistas, con restaurantes y vida nocturna, o casi desiertas. La isla mide unos 54 km de largo y viven en ella medio millón de personas.
+
+Según el Índice de Desarrollo Humano de la ONU, es la ciudad con mejor calidad de vida de todo Brasil.
+
+Ir en auto tiene una ventaja concreta: **reduce bastante el costo total del viaje**. Sin pasajes de avión ni maletas facturadas, el auto es la opción más económica para familias y grupos. La distancia total ronda los 3.600 km entre ida y vuelta, lo que equivale a unos 400 litros de combustible.
+
+Y hay algo más: muchos viajeros dicen que el viaje en sí tiene valor propio. Paisajes que cambian, ciudades desconocidas, paradas en lugares que no estaban en el plan. Las vacaciones empiezan cuando cierras el maletero.
+
+## Documentación para salir
+
+Antes de revisar el aceite, asegúrate de tener todos estos documentos:
+
+- **DNI vigente** de todos los pasajeros.
+- **Menores de edad:** necesitan documentación que acredite la filiación (los DNI nuevos ya la incluyen; con los anteriores hay que llevar partida de nacimiento o libreta de familia). Si viajan con un solo padre o con adultos que no son sus padres, necesitan **autorización notarial** para salir del país.
+- **Licencia de conducir** vigente.
+- **Seguro internacional** con cobertura en Brasil.
+- **Copia del título del vehículo.**
+- **Cédula verde.**
+- **Cédula azul** (o permiso ante notario) si el dueño del vehículo no viaja.
+- **Cristales grabados** con la patente y el número VIN — es un requisito para salir de Argentina.
+
+![Señalética en Florianópolis: Norte da Ilha, Lagoa da Conceição, Jurerê, Canasvieiras](/images/auto-hero.jpg)
+
+## Los tres pasos fronterizos más usados
+
+| Cruce | Km aprox. | Observaciones |
+|---|---|---|
+| **Paso de los Libres – Uruguayana** | 1.742 | El más transitado. Mejor infraestructura y más servicios en el camino. |
+| **Colón – Paysandú – Rivera** | 1.581 | El más corto: ahorra unos 160 km cruzando Uruguay en diagonal. La Ruta 26 uruguaya fue renovada. Pocas estaciones de servicio — conviene cargar combustible antes de entrar a Uruguay. |
+| **Santo Tomé – São Borja** | 1.990 | Más usada desde el norte. Pasa por zonas con cascadas y reservas naturales interesantes. |
+
+La recomendación general: **Paso de los Libres – Uruguayana** si priorizas comodidad. Si quieres recorrer menos kilómetros y viajas entre semana, el cruce por Uruguay puede ser una buena alternativa.
+
+![Carretera escénica — autopista en el sur de Brasil rumbo a Florianópolis](https://images.unsplash.com/photo-1666868224966-455d7e9d5926?w=900&q=80)
+
+## Circular dentro de Brasil: lo que necesitas saber
+
+Los requisitos de tránsito son similares a los de Argentina:
+
+- Licencia de conducir vigente.
+- DNI o cédula de identidad.
+- Cédula verde del vehículo.
+- Seguro del vehículo.
+- Revisión técnica, si corresponde según la jurisdicción.
+- Cédula amarilla si el vehículo tiene GNC.
+- Poder o cédula azul si conduces un vehículo que no es tuyo.
+
+**Reglas que no se negocian:**
+- **Tolerancia cero al alcohol.** Sin excepciones.
+- Los menores de 7 años deben ir en el asiento trasero con silla de seguridad.
+- **Prohibido manejar con ojotas o sandalias** sin talonera — es infracción con multa.
+
+### Velocidades máximas
+
+**En rutas:**
+- Autos, camionetas y motos: 110 km/h
+- Buses: 90 km/h
+- Otros vehículos: 80 km/h
+
+**En ciudades:**
+- Vías rápidas: 80 km/h
+- Arteriales: 60 km/h
+- Calles locales: 30 km/h
+
+Ojo con los radares: hay muchos fijos en la ruta y en temporada alta también móviles. La mayoría de las multas que reciben los extranjeros en Brasil son por exceso de velocidad. **El vehículo no puede salir del país hasta que estén todas las multas pagadas.**
+
+![Recorrido en auto por Brasil — kilómetros de ruta con paisaje verde del sur](https://images.unsplash.com/photo-1585933654851-820691b3740f?w=900&q=80)
+
+## Consejos para el recorrido
+
+**Divide el viaje en dos días.** El primero conviene hacerlo más largo (unos 900 km o más si puedes), para que el segundo sea más tranquilo. Reserva el alojamiento con anticipación, especialmente en temporada alta.
+
+**El tramo más difícil** son los primeros 300 km desde São Gabriel hacia Florianópolis: un carril por sentido con mucho tráfico de camiones. Se necesita paciencia.
+
+**La BR101** nace cerca de Porto Alegre y conecta directo con Florianópolis en unos 430 km de autopista bien mantenida. Un puente en la zona de Laguna eliminó una espera que antes podía durar hasta tres horas.
+
+**En la ruta no hay zonas de descanso** en las banquinas — son muy angostas. Las estaciones de servicio funcionan como área de pausa. Si tu vehículo usa GNC, busca "Postos de GNV".
+
+**Lleva reales en efectivo** para los peajes y cualquier imprevisto. Las tarjetas funcionan en la mayoría de los lugares, pero no en todos los peajes.
+
+![Túnel de acceso en la BR101 — parte del trayecto final hacia Florianópolis](/images/auto-tunel.jpg)
+
+## Checklist rápido antes de salir
+
+**Documentación:**
+- DNI de todos los pasajeros
+- Autorización notarial de menores (si corresponde)
+- Licencia de conducir
+- Seguro internacional con cobertura en Brasil
+- Copia del título del vehículo
+- Cédula verde (y azul si no viaja el titular)
+- Cristales grabados con patente y VIN
+
+**Para circular en Brasil:**
+- Verificar requisitos sanitarios vigentes antes de salir
+- Reales en efectivo para peajes
+- Sillas de seguridad para menores de 7 años
+- Calzado con talonera para manejar
+- Alojamiento reservado para la noche intermedia
+
+Florianópolis espera al final del camino. Con los papeles en orden y el trayecto bien planificado, llegar hasta allá es ya parte de la experiencia.`,
   },
 ];
 
