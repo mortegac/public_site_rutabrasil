@@ -44,6 +44,7 @@ const LOCAL = {
   sandboard:       "/images/sandboard-joaquina.jpg", // 900px, Dunas de Joaquina sandboarding
   santoAntonio:    "/images/santo-antonio.jpg",      // 900px, Santo Antônio de Lisboa
   rinconesHero:    "/images/rincones-hero.jpg",      // 1400×700, hero 10 rincones post
+  playasHero:      "/images/playas-hero.jpg",        // 1400×700, hero playas post
   gallery: Array.from({ length: 12 }, (_, i) =>
     `/images/lagoa/g${String(i + 1).padStart(2, "0")}.jpg`
   ),
@@ -298,7 +299,7 @@ Este es el punto donde mucha gente se frustra si no viene preparada.
     category: "Playas",
     readTime: 5,
     publishedAt: "2026-11-15",
-    heroImage: IMGS.joaquina1400,
+    heroImage: LOCAL.playasHero,
     galleryImages: [
       IMGS.jurere,
       IMGS.canasvieiras,
