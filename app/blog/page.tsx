@@ -46,36 +46,61 @@ function CategoryPill({
 
 function PostCard({ post }: { post: BlogPost }) {
   return (
-    <article className="group rounded-2xl overflow-hidden bg-white shadow-sm hover:shadow-md transition-shadow">
-      <div className="relative h-52 overflow-hidden">
-        <Image
-          src={post.heroImage}
-          alt={post.title}
-          fill
-          sizes="(max-width: 768px) 100vw, (max-width: 1200px) 50vw, 33vw"
-          className="object-cover group-hover:scale-105 transition-transform duration-500"
-        />
-      </div>
-      <div className="p-6">
-        <CategoryPill category={post.category} />
-        <h3 className="font-heading font-extrabold text-ink text-xl mt-3 mb-2 line-clamp-2 group-hover:text-teal transition-colors leading-snug">
-          {post.title}
-        </h3>
-        <p className="text-muted text-sm line-clamp-2 mb-4 leading-relaxed">
-          {post.excerpt}
-        </p>
-        <div className="flex justify-between items-center">
-          <span className="text-xs text-muted">{post.readTime} min de lectura</span>
-          <Link
-            href={`/blog/${post.slug}`}
-            className="text-teal font-bold text-sm hover:underline transition-colors"
-            aria-label={`Leer artículo: ${post.title}`}
+    <Link href={`/blog/${post.slug}`} className="group block">
+      <article className="rounded-2xl overflow-hidden bg-white shadow-sm hover:shadow-lg transition-all duration-300 h-full flex flex-col">
+        {/* Image with category pill overlay */}
+        <div className="relative h-52 overflow-hidden shrink-0">
+          <Image
+            src={post.heroImage}
+            alt={post.title}
+            fill
+            sizes="(max-width: 768px) 100vw, (max-width: 1200px) 50vw, 33vw"
+            className="object-cover group-hover:scale-105 transition-transform duration-500"
+          />
+          <span
+            className={`absolute top-4 left-4 font-bold text-[11px] uppercase tracking-wider rounded-full px-3 py-1.5 ${CATEGORY_COLORS[post.category]}`}
           >
-            Leer →
-          </Link>
+            {post.category}
+          </span>
         </div>
-      </div>
-    </article>
+
+        {/* Teal accent bar */}
+        <div className="h-[3px] w-10 bg-teal mx-5 mt-4 shrink-0" />
+
+        {/* Content */}
+        <div className="px-5 pt-3 pb-5 flex flex-col flex-1">
+          {/* Date + category pill */}
+          <div className="flex items-center gap-3 mb-3 flex-wrap">
+            <span className="text-xs text-muted">{formatDate(post.publishedAt)}</span>
+            <span
+              className={`font-bold text-[11px] uppercase tracking-wide rounded-full px-3 py-1 ${CATEGORY_COLORS[post.category]}`}
+            >
+              {post.category}
+            </span>
+          </div>
+
+          <h3 className="font-heading font-extrabold text-ink text-lg leading-snug line-clamp-2 mb-2 group-hover:text-teal transition-colors">
+            {post.title}
+          </h3>
+          <p className="text-muted text-sm line-clamp-3 leading-relaxed flex-1">
+            {post.excerpt}
+          </p>
+
+          {/* Author */}
+          <div className="flex items-center gap-3 mt-5 pt-4 border-t border-sand/60">
+            <div className="w-9 h-9 rounded-full bg-brand flex items-center justify-center shrink-0">
+              <span className="text-white font-extrabold text-sm font-heading">M</span>
+            </div>
+            <div>
+              <p className="font-bold text-ink text-sm leading-tight">Manu</p>
+              <p className="text-[11px] text-muted leading-tight">
+                Viajero y escritor apasionado por la cultura Brasileña
+              </p>
+            </div>
+          </div>
+        </div>
+      </article>
+    </Link>
   );
 }
 
