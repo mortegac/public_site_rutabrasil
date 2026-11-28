@@ -2,7 +2,8 @@ import Image from "next/image";
 import Link from "next/link";
 import type { Metadata } from "next";
 import { BLOG_POSTS, type BlogPost } from "@/lib/posts";
-import Heading from "@/components/ui/Heading";
+import Navbar from "@/components/sections/Navbar";
+import BlogSearchForm from "@/components/ui/BlogSearchForm";
 
 export const metadata: Metadata = {
   title: "Blog · Desde el campo",
@@ -110,17 +111,41 @@ export default function BlogIndexPage() {
 
   return (
     <main className="min-h-screen bg-cream">
-      {/* ── Hero header ── */}
-      <header className="bg-brand text-white pt-[150px] pb-20 px-6">
-        <div className="max-w-6xl mx-auto">
-          <p className="eyebrow hero mb-4">Blog · RutaBrasil</p>
-          <Heading as="h1" onDark className="max-w-2xl">
-            Desde el campo
-          </Heading>
-          <p className="text-white/70 font-body text-lg mt-4 max-w-xl leading-relaxed">
-            Historias, guías y descubrimientos de quienes viajan, viven y
-            respiran Brasil.
+      <Navbar />
+
+      {/* ── Hero header — "Brasil sin filtro" ── */}
+      <header
+        className="text-white overflow-hidden"
+        style={{
+          backgroundColor: "#064E3B",
+          backgroundImage:
+            "linear-gradient(90deg,#064E3B 0%,#064E3B 42%,rgba(6,78,59,0.5) 75%,rgba(6,78,59,0.12) 100%),url('/images/blog-hero-bg.jpg')",
+          backgroundPosition: "right center",
+          backgroundSize: "auto 100%",
+          backgroundRepeat: "no-repeat",
+        }}
+      >
+        <div className="max-w-[1200px] mx-auto px-8 pt-[150px] pb-14">
+          {/* Eyebrow */}
+          <p className="text-[11px] font-bold tracking-[0.19em] uppercase mb-3" style={{ color: "#009D91" }}>
+            ▱&nbsp;&nbsp; La revista de rutabrasil.co
           </p>
+
+          {/* Title */}
+          <h1 className="font-heading font-extrabold leading-tight tracking-tight mb-5"
+              style={{ fontSize: "clamp(44px,6vw,78px)" }}>
+            <span className="text-white">Brasil </span>
+            <em className="text-gold italic">sin filtro.</em>
+          </h1>
+
+          {/* Subtitle */}
+          <p className="text-white/70 text-base leading-relaxed mb-8 max-w-[560px]">
+            El Brasil que quieres conocer, contado como realmente es. Historias, destinos y
+            consejos para viajar, explorar y vivir Brasil.
+          </p>
+
+          {/* Search bar */}
+          <BlogSearchForm />
         </div>
       </header>
 
