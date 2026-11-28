@@ -325,39 +325,48 @@ export default async function BlogPostPage({
 
   return (
     <main className="min-h-screen bg-cream">
-      {/* ── Hero section ── */}
-      <header className="relative w-full h-[480px] overflow-hidden">
-        <Image
-          src={post.heroImage}
-          alt={post.title}
-          fill
-          priority
-          sizes="100vw"
-          className="object-cover"
-        />
-        {/* Dark gradient overlay */}
-        <div className="absolute inset-0 bg-gradient-to-t from-black/70 via-black/20 to-transparent" />
-
-        {/* Category + read time — top right */}
-        <div className="absolute top-6 right-6 flex items-center gap-3 mt-[80px]">
-          <span
-            className={`inline-block font-bold rounded-full px-4 py-1.5 text-sm uppercase tracking-wide ${CATEGORY_COLORS[post.category]}`}
-          >
-            {post.category}
-          </span>
-          <span className="bg-black/50 text-white text-xs font-bold rounded-full px-3 py-1.5">
-            {post.readTime} min
-          </span>
-        </div>
-
-        {/* Title — bottom left */}
-        <div className="absolute bottom-0 left-0 right-0 px-6 pb-10 pt-20 bg-gradient-to-t from-black/60 to-transparent">
-          <div className="max-w-3xl mx-auto">
-            <h1 className="font-heading font-extrabold text-white text-[clamp(28px,4vw,48px)] leading-tight tracking-tight">
-              {post.title}
+      {/* ── Hero section — split layout matching home hero ── */}
+      <header className="relative bg-brand text-white overflow-hidden">
+        <div className="max-w-[1440px] mx-auto flex min-h-[520px]">
+          {/* Left text panel */}
+          <div className="w-full md:w-1/2 flex flex-col justify-center pl-[8%] pr-10 pt-[150px] pb-16">
+            {/* Category + read time */}
+            <div className="flex items-center gap-3 mb-5">
+              <span
+                className={`inline-block font-bold rounded-full px-4 py-1.5 text-sm uppercase tracking-wide ${CATEGORY_COLORS[post.category]}`}
+              >
+                {post.category}
+              </span>
+              <span className="text-white/50 text-sm">{post.readTime} min de lectura</span>
+            </div>
+            {/* Title — first line white, rest gold like home */}
+            <h1 className="font-heading font-extrabold text-[clamp(26px,3.2vw,46px)] leading-tight tracking-tight mb-5 max-w-[520px]">
+              <span className="text-white">{post.title.split(":")[0]}</span>
+              {post.title.includes(":") && (
+                <span className="text-gold">:{post.title.split(":").slice(1).join(":")}</span>
+              )}
             </h1>
+            <p className="text-white/70 text-[16px] leading-relaxed mb-6 max-w-[480px]">
+              {post.excerpt}
+            </p>
+            <span className="text-white/40 text-sm">{formatDate(post.publishedAt)}</span>
           </div>
         </div>
+
+        {/* Right image — absolute, fills right half of viewport (identical pattern to Hero) */}
+        <figure
+          className="hidden md:block absolute inset-y-0 right-0 m-0"
+          style={{ left: "50%" }}
+        >
+          <Image
+            src={post.heroImage}
+            alt={post.title}
+            fill
+            priority
+            sizes="50vw"
+            className="object-cover"
+          />
+        </figure>
       </header>
 
       {/* ── Article body ── */}

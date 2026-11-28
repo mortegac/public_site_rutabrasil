@@ -40,7 +40,9 @@ const IMGS = {
 const LOCAL = {
   floripaHero:  "/images/floripa-hero.jpg",          // 1400×700, cropped aerial
   lagoaSection: "/images/lagoa-conceicao.jpg",       // 900px, Lagoa da Conceição
-  costaSection: "/images/costa-da-lagoa.jpg",        // 900px, Costa da Lagoa / Barra da Lagoa
+  costaSection:    "/images/costa-da-lagoa.jpg",     // 900px, Costa da Lagoa / Barra da Lagoa
+  sandboard:       "/images/sandboard-joaquina.jpg", // 900px, Dunas de Joaquina sandboarding
+  santoAntonio:    "/images/santo-antonio.jpg",      // 900px, Santo Antônio de Lisboa
   gallery: Array.from({ length: 12 }, (_, i) =>
     `/images/lagoa/g${String(i + 1).padStart(2, "0")}.jpg`
   ),
@@ -164,14 +166,14 @@ Los precios son notablemente más bajos que en las zonas de moda, la comida es b
 ---
 
 ## 6. Las Dunas de Joaquina — Sandboarding incluido
-![Praia da Joaquina, Florianópolis — olas de campeonato y dunas de arena](${IMGS.joaquina})
+![Sandboarding en las dunas de Joaquina, Florianópolis](${LOCAL.sandboard})
 
 Praia da Joaquina tiene tres cosas que justifican el viaje: olas para campeonato mundial de surf (la WSL la usó como sede de competencias), dunas de arena que suben varios metros sobre el nivel de la playa, y la opción de alquilar una tabla de sandboarding y bajar esas dunas a toda velocidad. Uno de los pocos lugares del mundo donde podés surfear el mar y la arena en el mismo día.
 
 ---
 
 ## 7. Santo Antônio de Lisboa — Atardeceres con historia
-![Santo Antônio de Lisboa, Florianópolis — iglesia colonial azoriana y barcos de pesca](${IMGS.santoAntonio})
+![Santo Antônio de Lisboa, Florianópolis — iglesia azoriana del siglo XVIII](${LOCAL.santoAntonio})
 
 A 15 kilómetros al norte del centro, sobre la Baía Norte, está este pequeño pueblito azoriano fundado entre 1748 y 1754. No tiene playa de surf. Tiene barcos de pesca pintados de colores, una iglesia del siglo XVIII y los atardeceres más lindos de la isla: al mirar hacia el oeste ves el sol bajar exactamente detrás del puente Hercílio Luz.
 
