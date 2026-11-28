@@ -74,7 +74,7 @@ export default function BrazilTeaser() {
                 src={slide.src}
                 alt={slide.alt}
                 fill
-                className="object-cover"
+                className="object-cover object-center"
                 sizes="(max-width: 1440px) 90vw, 1296px"
                 loading="lazy"
               />
