@@ -43,6 +43,7 @@ const LOCAL = {
   costaSection:    "/images/costa-da-lagoa.jpg",     // 900px, Costa da Lagoa / Barra da Lagoa
   sandboard:       "/images/sandboard-joaquina.jpg", // 900px, Dunas de Joaquina sandboarding
   santoAntonio:    "/images/santo-antonio.jpg",      // 900px, Santo Antônio de Lisboa
+  rinconesHero:    "/images/rincones-hero.jpg",      // 1400×700, hero 10 rincones post
   gallery: Array.from({ length: 12 }, (_, i) =>
     `/images/lagoa/g${String(i + 1).padStart(2, "0")}.jpg`
   ),
@@ -108,7 +109,7 @@ Pero ninguna de esas cosas es una razón para no ir. Son razones para ir en el m
     category: "Destinos",
     readTime: 7,
     publishedAt: "2026-11-25",
-    heroImage: IMGS.lagoa1400,
+    heroImage: LOCAL.rinconesHero,
     galleryImages: [
       IMGS.joaquina,
       IMGS.lagoinha,
