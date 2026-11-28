@@ -106,6 +106,57 @@ function PostCard({ post }: { post: BlogPost }) {
   );
 }
 
+const CATEGORY_PILLS = [
+  {
+    cat: "Todos",
+    icon: (
+      <svg width="16" height="16" viewBox="0 0 16 16" fill="none" stroke="currentColor" strokeWidth="1.6" strokeLinecap="round" strokeLinejoin="round" aria-hidden="true">
+        <rect x="1.5" y="1.5" width="5" height="5" rx="1.2"/>
+        <rect x="9.5" y="1.5" width="5" height="5" rx="1.2"/>
+        <rect x="1.5" y="9.5" width="5" height="5" rx="1.2"/>
+        <rect x="9.5" y="9.5" width="5" height="5" rx="1.2"/>
+      </svg>
+    ),
+  },
+  {
+    cat: "Destinos",
+    icon: (
+      <svg width="16" height="16" viewBox="0 0 16 16" fill="none" stroke="currentColor" strokeWidth="1.6" strokeLinecap="round" strokeLinejoin="round" aria-hidden="true">
+        <path d="M8 1.5C5.5 1.5 3.5 3.6 3.5 6.1C3.5 9.6 8 14.5 8 14.5S12.5 9.6 12.5 6.1C12.5 3.6 10.5 1.5 8 1.5Z"/>
+        <circle cx="8" cy="6" r="1.6"/>
+      </svg>
+    ),
+  },
+  {
+    cat: "Guías",
+    icon: (
+      <svg width="16" height="16" viewBox="0 0 16 16" fill="none" stroke="currentColor" strokeWidth="1.6" strokeLinecap="round" strokeLinejoin="round" aria-hidden="true">
+        <path d="M8 3.5C8 3.5 6 2.5 2.5 3V13C6 12.5 8 13.5 8 13.5S10 12.5 13.5 13V3C10 2.5 8 3.5 8 3.5Z"/>
+        <line x1="8" y1="3.5" x2="8" y2="13.5"/>
+      </svg>
+    ),
+  },
+  {
+    cat: "Playas",
+    icon: (
+      <svg width="18" height="16" viewBox="0 0 18 16" fill="none" stroke="currentColor" strokeWidth="1.6" strokeLinecap="round" strokeLinejoin="round" aria-hidden="true">
+        <path d="M1 7C3 5 5 5 7 7S11 9 13 7S15 5 17 7"/>
+        <path d="M1 11C3 9 5 9 7 11S11 13 13 11S15 9 17 11"/>
+      </svg>
+    ),
+  },
+  {
+    cat: "Tips",
+    icon: (
+      <svg width="16" height="16" viewBox="0 0 16 16" fill="none" stroke="currentColor" strokeWidth="1.6" strokeLinecap="round" strokeLinejoin="round" aria-hidden="true">
+        <path d="M6 11C6 11 5 9 5 7C5 4.8 6.3 3 8 3C9.7 3 11 4.8 11 7C11 9 10 11 10 11H6Z"/>
+        <line x1="6.5" y1="12.5" x2="9.5" y2="12.5"/>
+        <line x1="7" y1="14" x2="9" y2="14"/>
+      </svg>
+    ),
+  },
+] as const;
+
 export default function BlogIndexPage() {
   const [featured, ...rest] = BLOG_POSTS;
 
@@ -193,20 +244,19 @@ export default function BlogIndexPage() {
         {/* ── Category filter pills (static) ── */}
         <section aria-label="Categorías">
           <div className="flex flex-wrap gap-3">
-            {(["Todos", "Destinos", "Guías", "Playas", "Tips"] as const).map(
-              (cat) => (
-                <span
-                  key={cat}
-                  className={`inline-block rounded-full px-5 py-2 text-sm border transition-colors cursor-default ${
-                    cat === "Todos"
-                      ? "bg-brand text-white border-brand font-bold"
-                      : "bg-cream text-ink border-zinc-200 font-medium hover:border-teal hover:text-teal"
-                  }`}
-                >
-                  {cat}
-                </span>
-              )
-            )}
+            {CATEGORY_PILLS.map(({ cat, icon }) => (
+              <span
+                key={cat}
+                className={`inline-flex items-center gap-2 rounded-full px-5 py-2 text-sm border transition-colors cursor-default ${
+                  cat === "Todos"
+                    ? "bg-brand text-white border-brand font-bold"
+                    : "bg-cream text-ink border-zinc-200 font-medium hover:border-teal hover:text-teal"
+                }`}
+              >
+                {icon}
+                {cat}
+              </span>
+            ))}
           </div>
         </section>
 
