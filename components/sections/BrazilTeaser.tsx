@@ -48,13 +48,13 @@ export default function BrazilTeaser() {
       className="max-w-[1440px] mx-auto px-[5%] py-20"
       aria-label="Brasil más allá del folleto"
     >
-      {/* Text — centrado arriba como RiaMoney */}
-      <div className="text-center mb-10">
+      {/* Text */}
+      <div className="mb-10">
         <Eyebrow>Brasil más allá del folleto</Eyebrow>
-        <Heading as="h2" className="mt-2 max-w-2xl mx-auto">
+        <Heading as="h2" className="mt-2 w-full">
           El viaje comienza mucho antes del avión.
         </Heading>
-        <p className="text-muted mt-5 leading-relaxed max-w-xl mx-auto">
+        <p className="text-muted mt-4 leading-relaxed max-w-2xl">
           Conoce las mareas, las distancias, la temporada y la logística de cada
           región. No necesitas verlo todo en un solo viaje: necesitas una ruta
           que tenga sentido para ti.
@@ -122,7 +122,7 @@ export default function BrazilTeaser() {
       </div>
 
       {/* CTA */}
-      <div className="mt-8 text-center">
+      <div className="mt-8">
         <Button href="#rutas" variant="primary">
           Encuentra tu itinerario →
         </Button>

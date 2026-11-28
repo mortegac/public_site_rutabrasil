@@ -13,9 +13,9 @@ interface ButtonProps {
 
 const styles: Record<Variant, string> = {
   primary:
-    "inline-flex items-center gap-2 bg-gold text-brand border-0 rounded-[8px] px-[22px] py-[13px] font-bold transition-opacity hover:opacity-90 active:scale-95",
+    "inline-flex items-center gap-2 bg-gold text-brand border-0 rounded-full px-7 py-[14px] font-bold transition-opacity hover:opacity-90 active:scale-95",
   outline:
-    "inline-flex items-center gap-2 border border-current rounded-[8px] px-[20px] py-[12px] font-bold bg-transparent transition-colors hover:bg-white/10 active:scale-95",
+    "inline-flex items-center gap-2 border border-current rounded-full px-7 py-[13px] font-bold bg-transparent transition-colors hover:bg-white/10 active:scale-95",
   ghost:
     "inline-flex items-center gap-2 font-bold underline-offset-4 hover:underline transition-colors",
 };
