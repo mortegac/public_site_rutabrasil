@@ -3,11 +3,11 @@ export interface BlogPost {
   title: string;
   excerpt: string;
   category: "Destinos" | "Guías" | "Playas" | "Tips";
-  readTime: number; // minutes
-  publishedAt: string; // ISO date
-  heroImage: string; // picsum URL
-  galleryImages: string[]; // 5 picsum URLs
-  body: string; // markdown content
+  readTime: number;
+  publishedAt: string;
+  heroImage: string;
+  galleryImages: string[];
+  body: string;
 }
 
 export const BLOG_POSTS: BlogPost[] = [
@@ -15,245 +15,317 @@ export const BLOG_POSTS: BlogPost[] = [
     slug: "florianopolis-isla-de-la-magia",
     title: "Florianópolis: La isla de la magia que nadie te cuenta",
     excerpt:
-      "No es solo playas. Floripa tiene una energía difícil de explicar hasta que la vivís.",
+      "Floripa tiene 42 playas, ostras más frescas que el mar y un tráfico en enero que te va a hacer replantear tus decisiones de vida. La guía honesta que necesitabas.",
     category: "Destinos",
-    readTime: 6,
+    readTime: 5,
     publishedAt: "2026-11-28",
-    heroImage: "https://picsum.photos/seed/floripa-hero/1400/700",
+    heroImage: "https://picsum.photos/seed/floripa-coastline-sunset/1400/700",
     galleryImages: [
-      "https://picsum.photos/seed/floripa-g1/800/600",
-      "https://picsum.photos/seed/floripa-g2/800/600",
-      "https://picsum.photos/seed/floripa-g3/800/600",
-      "https://picsum.photos/seed/floripa-g4/800/600",
-      "https://picsum.photos/seed/floripa-g5/800/600",
+      "https://picsum.photos/seed/floripa-hercilio-bridge/800/600",
+      "https://picsum.photos/seed/floripa-lagoa-aerial/800/600",
+      "https://picsum.photos/seed/floripa-mercado-publico/800/600",
+      "https://picsum.photos/seed/floripa-morro-da-cruz/800/600",
+      "https://picsum.photos/seed/floripa-ribeirao-ilha/800/600",
     ],
-    body: `## La isla que te cambia el chip
+    body: `# Florianópolis: La isla de la magia que nadie te cuenta
 
-Florianópolis no es exactamente lo que esperas cuando escuchas "playa brasileña". No es el Nordeste con su calor aplastante y el azul turquesa de postal. Floripa es otra cosa: más verde, más fresca, más íntima. Una isla conectada al continente por dos puentes que separan dos mundos.
+Hay ciudades que te enamoran despacio y ciudades que te agarran del cuello desde el avión. Florianópolis es de las segundas. Mientras desciendes sobre el aeropuerto Hercílio Luz ves el puente colgante más grande de Brasil cruzando la bahía, el Atlántico de un lado, una laguna de agua salada del otro, y una isla entera que parece diseñada por alguien que no pudo decidir si quería hacer una ciudad o un parque nacional. Y eligió las dos cosas.
 
-La llaman A Ilha da Magia — la isla de la magia — y los locales lo dicen en serio. Hay algo en su geografía que lo justifica: 42 playas repartidas en 54 kilómetros de costa, lagunas de agua dulce pegadas al mar, dunas que parecen sacadas del Sahara y una ciudad universitaria que late con una energía joven y cosmopolita.
+Los florianopolitanos la llaman *Ilha da Magia* — la Isla de la Magia — y no es marketing turístico. Es que el lugar genuinamente te desorienta. En menos de 30 minutos de auto podés pasar de una aldea colonial azoriana del siglo XVIII a una playa con olas para campeonatos mundiales de surf, de ahí a un restaurante con ostras recién sacadas del mar, y cerrar la noche en un bar a la orilla de una laguna escuchando samba en vivo.
 
-## Norte, sur, este, oeste: cada punta es un viaje diferente
+## El número que lo dice todo
 
-La isla no es homogénea. El norte —Jurerê Internacional, Canasvieiras, Ingleses— es el polo de los resorts, los yates y las noches que se extienden hasta el amanecer. Es el Floripa que sale en las revistas de moda y en los perfiles de Instagram de famosos argentinos.
+42 playas en 675 kilómetros cuadrados. No hay otra ciudad en Brasil que concentre tanta diversidad costera en tan poco espacio. Playas de agua mansa para familias, rompientes para surfistas serios, calas sin infraestructura a las que solo se llega caminando una hora por selva, playas de dunas donde puedes hacer sandboarding, playas en bahías abrigadas donde el agua llega a 26 grados en febrero.
 
-El sur es otro universo. Armação, Pantano do Sul, Pântano do Sul: pescadores que todavía salen a las cinco de la mañana, restaurantes sin menú impreso donde el plato del día lo decide el océano. Aquí el tiempo corre distinto.
+La clave está en saber cuál querés, porque ir a Floripa y quedarse en la primera playa que encontrás es como ir a París y no salir del aeropuerto.
 
-El este —Joaquina, Mole, Campeche— es el territorio del surf y la cultura alternativa. Las olas de Joaquina son famosas en todo Brasil y el ambiente de Mole es el preferido de los que buscan la playa sin el circo turístico.
+## El vibe
 
-## La Lagoa da Conceição: el corazón secreto
+Florianópolis es una ciudad universitaria que aprendió a comportarse como destino turístico sin perder del todo su identidad. Los florianopolitanos —los *manezinhos*, como se llaman a sí mismos con orgullo— son descendientes de colonos azorianos del siglo XVIII y tienen esa combinación poco común de relajación de pescadores con la sofisticación de una capital de estado.
 
-Si tuviéramos que elegir un solo lugar para entender Floripa, sería la Lagoa da Conceição. Una laguna de agua salada conectada al mar, rodeada de cerros verdes y con un pueblo lacustre que concentra los mejores bares, restaurantes y hostels de toda la isla.
+El ritmo es de surf, açaí y caipirinhas. La Lagoa da Conceição es el corazón social de la isla: restaurantes con vista al agua, bares donde la noche arranca a las 10 y termina cuando quiere, y una mezcla de locales, argentinos, alemanes del sur de Brasil y nómadas digitales que hace que la conversación en cualquier mesa sea, como mínimo, interesante.
 
-Al atardecer, el sol cae detrás de los cerros y tiñe la laguna de naranja y rosa. Los kitesurfistas vuelven al muelle, los bares sacan las mesas a la calle y el Floripa más auténtico aparece.
+## Cuándo ir (esto es importante)
 
-## Cuándo ir y cuándo evitar
+La respuesta correcta no es "en verano". La respuesta correcta es: **depende de lo que querés vivir**.
 
-**Enero y febrero** son temporada alta total: precios triplicados, playas saturadas, reservas imposibles. Si viajás en ese período, necesitás planificación de al menos tres meses.
+**Diciembre–Febrero**: el agua está a 25-26°C, las playas están vivas, la vida nocturna en Jurerê y la Lagoa llega a su punto más intenso. También es cuando la isla recibe cientos de miles de turistas del Cono Sur al mismo tiempo, la SC-401 registró 136.000 vehículos en un solo día el 1° de enero de 2026, y los precios se duplican. Si vas en enero, reservá todo con 3 a 6 meses de anticipación.
 
-**Diciembre y marzo** son el punto dulce: clima perfecto, playas llenas pero manejables, precios razonables.
+**Marzo–Abril**: este es el sweet spot que nadie te dice. El agua sigue caliente (22-24°C), las multitudes se van, los precios bajan 30-50%, el tráfico vuelve a la normalidad y los locales recuperan sus playas.
 
-**Abril a noviembre**: Floripa baja la guardia. Muchos restaurantes del norte cierran, pero los que quedan son los buenos. Las playas son casi tuyas. El surf es mejor. Y los precios caen a la mitad.`,
+**Noviembre**: otro momento dorado. Pre-temporada, precios razonables, playas calientes sin el caos de diciembre.
+
+**Mayo–Septiembre**: para surfers (las mejores olas llegan en invierno), kiters, mochileros con presupuesto ajustado. El agua baja a 17-18°C.
+
+## Lo que no te van a contar en las guías brillantes
+
+Floripa tiene sus contradicciones. Las mismas playas que son espectaculares en abril se convierten en pesadillas logísticas en enero. El sistema de buses es, para ponerlo gentilmente, una obra en progreso permanente: casi todas las líneas pasan por el terminal central, así que ir de una playa a otra en bus puede llevarte el doble del tiempo que a pie.
+
+Los precios en temporada son reales. Un açaí de 500 gramos que cuesta R$15 en abril sube a R$35 en enero en la misma esquina. Las corrientes en las playas del este (Praia Mole, Joaquina) son peligrosas: son *playas de tombo*, donde la profundidad aumenta abruptamente cerca de la orilla.
+
+Pero ninguna de esas cosas es una razón para no ir. Son razones para ir en el momento correcto, con las expectativas correctas. Y cuando llegás en un martes de abril con el agua a 23°C, sin cola en el restaurante de ostras de Ribeirão da Ilha, mirando el puente Hercílio Luz iluminado sobre la bahía mientras tomás una caipirinha que te costó lo que un café en Buenos Aires, entendés exactamente por qué la llaman la Isla de la Magia.`,
   },
   {
-    slug: "10-rincones-secretos-florianopolis",
-    title: "10 rincones de Floripa que los turistas no encuentran (todavía)",
+    slug: "10-rincones-de-floripa-sin-palabras",
+    title: "Los 10 rincones de Floripa que te van a dejar sin palabras",
     excerpt:
-      "Más allá de Jurerê y la Lagoa. Los lugares que los locales guardan para sí.",
+      "Desde una aldea azoriana con ostras a R$15 la docena hasta el puente colgante más grande de Brasil. Los spots concretos, sin filtros de brochure.",
     category: "Destinos",
-    readTime: 8,
+    readTime: 7,
     publishedAt: "2026-11-25",
-    heroImage: "https://picsum.photos/seed/floripa-secret/1400/700",
+    heroImage: "https://picsum.photos/seed/lagoinha-do-leste-pristine/1400/700",
     galleryImages: [
-      "https://picsum.photos/seed/secret-g1/800/600",
-      "https://picsum.photos/seed/secret-g2/800/600",
-      "https://picsum.photos/seed/secret-g3/800/600",
-      "https://picsum.photos/seed/secret-g4/800/600",
-      "https://picsum.photos/seed/secret-g5/800/600",
+      "https://picsum.photos/seed/lagoa-conceicao-sunset/800/600",
+      "https://picsum.photos/seed/forte-sao-jose-ponta/800/600",
+      "https://picsum.photos/seed/ribeirao-ilha-oysters/800/600",
+      "https://picsum.photos/seed/barra-da-lagoa-canal/800/600",
+      "https://picsum.photos/seed/costa-da-lagoa-village/800/600",
     ],
-    body: `## Los lugares que no salen en TripAdvisor
+    body: `# Los 10 rincones de Floripa que te van a dejar sin palabras
 
-Florianópolis es una de las ciudades más buscadas de Brasil. En temporada alta, sus playas más famosas parecen aeropuertos internacionales. Pero la isla tiene 54 kilómetros de costa y miles de senderos que los mapas no muestran.
+Una isla con 42 playas tiene el problema opuesto al del resto del mundo: el problema no es encontrar algo para hacer, sino elegir qué dejar afuera. Esta es la lista que armamos — no de los lugares más instagrameados, sino de los que genuinamente justifican el vuelo.
 
-Acá van diez lugares que los locales nos pasaron después de varios años viviendo y recorriendo la isla.
+---
 
-## 1. Praia do Saquinho
+## 1. Lagoa da Conceição — El corazón de la isla
 
-Al sur de la isla, antes del Pantano do Sul, hay un camino sin señalizar que baja hacia el mar. Treinta minutos de caminata por mata atlántica y aparece el Saquinho: una playa pequeña, sin estructura, sin kiosco, sin turistas. Solo agua verde y piedras lisas.
+No es una playa. Es una laguna de agua salada de 20 kilómetros cuadrados en el centro geográfico de la isla, rodeada de dunas y Mata Atlántica, con un barrio entero construido a su orilla que concentra lo mejor de la vida social florianopolitana. En la Lagoa están los mejores bares, los mejores restaurantes, los mejores atardeceres y la mayor concentración de windsurf y kitesurf de todo el sur de Brasil.
 
-## 2. Morro da Cruz al amanecer
+Pero lo que hace a la Lagoa irreemplazable es una sola cosa: desde los embarcaderos parten botes hacia **Costa da Lagoa**, un pueblo sin caminos al que solo se llega por agua. No hay rutas, no hay autos, solo una aldea de pescadores entre la selva y el agua. Los restaurantes sirven camarones recién pescados y caipirinhas a orillas del canal.
 
-El mirante del Morro da Cruz tiene vistas 360° de toda la isla. Los turistas llegan al atardecer. Los que saben van al amanecer: la luz es mejor, hay niebla baja sobre la laguna y te encontrás solo con algún corredor local.
+---
 
-## 3. Costa da Lagoa — el camino peatonal
+## 2. Ribeirão da Ilha — Ostras y tiempo detenido
 
-La orilla norte de la Lagoa da Conceição tiene un sendero costero de 7 kilómetros que conecta varios ranchos de pescadores. No hay camino en auto. Solo se llega a pie o en barco. Los restaurants al final del camino sirven el camarão no bafo más fresco de toda la isla.
+Ubicado en el extremo sur de la isla, Ribeirão da Ilha produce más del 90% de las mejores ostras del país. La Rodovia Baldicero Filomeno tiene una fila de restaurantes donde las ostras vienen directamente de los cultivos en la bahía. El precio fuera de temporada: R$15–R$25 la docena.
 
-## 4. Praia da Solidão
+Además de la comida, es uno de los pocos lugares de Floripa donde todavía se puede ver la herencia azoriana intacta: casas coloniales del siglo XVIII, calles de adoquines, la **Igreja de Nossa Senhora da Lapa** (1806) construida con cal y aceite de ballena.
 
-El nombre lo dice todo. Al sur, después de Armação, una bajada empinada lleva a esta playa sin nombre en los mapas turísticos. Frecuentada exclusivamente por los vecinos del barrio.
+---
 
-## 5. Lagoa Pequena
+## 3. Lagoinha do Leste — La playa que hay que ganarse
 
-Frente a la Praia do Campeche, escondida detrás de las dunas, hay una laguna de agua dulce perfecta para los días de viento cuando el mar está imposible. Rodeada de vegetación de restinga, parece un oasis amazónico a cinco minutos del asfalto.
+No hay camino de acceso. No hay quioscos, no hay estacionamiento, no hay señal de celular. Para llegar hay que caminar dos horas por selva o tomar un bote. Del otro lado: una playa pequeña, verde intensa, agua cristalina, sin una sola construcción en el horizonte.
 
-## 6. Alto Ribeirão — el interior de la isla
+**Advertencia importante**: las corrientes son peligrosas. Lagoinha es para sentarse en la arena y mirar, no para nadar. Ir con sol, llevar agua y snacks, y volver antes de que oscurezca.
 
-La parte alta del Ribeirão da Ilha parece el interior de Minas Gerais: casas coloniales azulejadas, engenhos de caña que todavía funcionan, cachaças artesanales que no se exportan ni a Florianópolis centro. Un Brasil que el turismo no ha tocado.
+---
 
-## 7. Praia dos Naufragados
+## 4. Forte de São José da Ponta Grossa — 1740 y contando
 
-El punto más sur de la isla. Se llega en barco o en una caminata de dos horas desde Caieira da Barra do Sul. Hay un faro histórico del siglo XIX y una pequeña playa protegida por arrecifes. El nombre viene de los naufragios que registraron los mapas coloniales portugueses.
+Construido por los portugueses en 1740, este fuerte tiene vistas directas sobre la Baía Norte. Dentro del complejo hay una capilla original, la casa del comandante restaurada, y —esto es lo que a nadie le parece real hasta que lo ve— una señora que enseña encaje de bolillos (*renda de bilro*) a la sombra de un cañón del siglo XVIII. Floripa es así.
 
-## 8. Dunas da Joaquina — de madrugada
+---
 
-Las dunas son un clásico turístico. Pero de madrugada, con luna llena, son otra cosa. El silencio absoluto, la arena blanca bajo la luz lunar y la vista del océano en el horizonte es una de esas experiencias que justifican viajes enteros.
+## 5. Barra da Lagoa — El pueblo que el turismo olvidó (por ahora)
 
-## 9. Passeio de barco pela Baía Norte
+Un pueblo de pescadores con canales, puentes de madera y una atmósfera que recuerda más a los pueblos del interior que a un destino turístico. Tiene hostels económicos, una playa que mezcla surfistas con familias locales jugando vóley, y la **Trilha do Gravatá**: 30 minutos de caminata por el bosque que lleva a pozas naturales en el río.
 
-Los pescadores de Sambaqui hacen paseos en barco artesanal por la Baía Norte. No está en ningún sitio de turismo. Se negocia directamente en el muelle, temprano a la mañana. Por unas pocas decenas de reales te llevan a ver delfines y, con suerte, a ver la captura del día.
+Los precios son notablemente más bajos que en las zonas de moda, la comida es buena y la vibra es auténtica sin ser folclórica.
 
-## 10. Rua Felipe Schmidt a la noche
+---
 
-El centro histórico de Florianópolis tiene vida propia más allá de las playas. La Rua Felipe Schmidt y los alrededores del Mercado Público concentran bares que llevan décadas: boteco con chope gelado, buena música ao vivo y una mezcla social que ya no existe en muchas ciudades brasileñas.`,
+## 6. Las Dunas de Joaquina — Sandboarding incluido
+
+Praia da Joaquina tiene tres cosas que justifican el viaje: olas para campeonato mundial de surf (la WSL la usó como sede de competencias), dunas de arena que suben varios metros sobre el nivel de la playa, y la opción de alquilar una tabla de sandboarding y bajar esas dunas a toda velocidad. Uno de los pocos lugares del mundo donde podés surfear el mar y la arena en el mismo día.
+
+---
+
+## 7. Santo Antônio de Lisboa — Atardeceres con historia
+
+A 15 kilómetros al norte del centro, sobre la Baía Norte, está este pequeño pueblito azoriano fundado entre 1748 y 1754. No tiene playa de surf. Tiene barcos de pesca pintados de colores, una iglesia del siglo XVIII y los atardeceres más lindos de la isla: al mirar hacia el oeste ves el sol bajar exactamente detrás del puente Hercílio Luz.
+
+---
+
+## 8. Ilha do Campeche — Agua de Caribe en el Atlántico Sur
+
+Hay que tomar una lancha desde Praia do Campeche (20 minutos). Lo que encontrás del otro lado es una reserva ecológica con agua turquesa que parece Caribe, arena blanca, petroglifos de la cultura Guaraní de más de 2.000 años, y un número limitado de visitantes diarios para preservar el ecosistema.
+
+---
+
+## 9. Centro Histórico + Puente Hercílio Luz
+
+El **Mercado Público** de 1898 donde se venden mariscos y se toman caipirinhas desde las 10 de la mañana, el **Palácio Cruz e Sousa** del siglo XVIII, la higuera centenaria de 1871 en la Praça XV de Novembro.
+
+Y el **Puente Hercílio Luz**: inaugurado en 1926, el puente colgante más largo de Brasil estuvo cerrado al tráfico desde 1982 y reabrió para peatones en 2019 después de una restauración de décadas. Los fines de semana hay eventos en el puente.
+
+---
+
+## 10. Morro da Cruz — La vista que lo resume todo
+
+A 235 metros sobre el nivel del mar, el Morro da Cruz es el mirador más alto de la isla. Desde arriba se ve el centro, los dos puentes, la Baía Norte, la Baía Sul, el continente, y si el día está claro, hasta las primeras dunas de la costa este. Es el lugar desde donde Floripa te muestra lo que es de una sola vez.`,
   },
   {
-    slug: "guia-practica-florianopolis",
+    slug: "guia-practica-primera-vez-florianopolis",
     title: "Guía práctica para tu primera vez en Florianópolis",
     excerpt:
-      "Todo lo que necesitás saber antes de llegar: cómo moverse, dónde quedarte y en qué no gastar.",
+      "Cómo llegar desde Buenos Aires, dónde quedarte según tu vibe y por qué sin auto estás medio perdido. Todo lo que necesitás saber antes de hacer la valija.",
     category: "Guías",
-    readTime: 10,
+    readTime: 6,
     publishedAt: "2026-11-20",
-    heroImage: "https://picsum.photos/seed/floripa-guide/1400/700",
+    heroImage: "https://picsum.photos/seed/floripa-airport-bridge-aerial/1400/700",
     galleryImages: [
-      "https://picsum.photos/seed/guide-g1/800/600",
-      "https://picsum.photos/seed/guide-g2/800/600",
-      "https://picsum.photos/seed/guide-g3/800/600",
-      "https://picsum.photos/seed/guide-g4/800/600",
-      "https://picsum.photos/seed/guide-g5/800/600",
+      "https://picsum.photos/seed/sc401-traffic-aerial/800/600",
+      "https://picsum.photos/seed/jurerê-beach-club-pool/800/600",
+      "https://picsum.photos/seed/lagoa-conceicao-bars/800/600",
+      "https://picsum.photos/seed/floripa-ticen-terminal/800/600",
+      "https://picsum.photos/seed/campeche-beach-local/800/600",
     ],
-    body: `## Antes de llegar
+    body: `# Guía práctica para tu primera vez en Florianópolis
 
-Florianópolis tiene aeropuerto propio —el Aeroporto Internacional Hercílio Luz— con vuelos directos desde Buenos Aires (Aeroparque y Ezeiza), Montevideo, Santiago y varias ciudades brasileñas. También se llega en bus desde Porto Alegre (5 horas), São Paulo (12 horas) o Buenos Aires (22 horas).
+Floripa es una de esas ciudades que se visita mejor cuando llegás sabiendo qué esperar. No porque sea complicada —no lo es— sino porque las decisiones que tomás antes de llegar (cuándo ir, dónde quedarte, si alquilás auto o no) determinan en gran medida si vas a tener una experiencia increíble o una de "bueno, no fue tan especial".
 
-**Lo primero que hay que saber**: la isla no tiene transporte público eficiente. Si no tenés auto, dependés de apps de taxi o de la ubicación de tu alojamiento. Planificá en función de eso.
+---
 
-## Dónde quedarse según tu estilo
+## Cómo llegar
 
-### Si querés fiesta y vida social: Norte de la isla
+### Desde Buenos Aires
 
-Jurerê Internacional es el polo más exclusivo —y más caro— de toda la isla. Canasvieiras tiene vida nocturna más accesible y una fuerte comunidad argentina. Ingleses es la opción familiar del norte.
+La opción más directa: vuelo a Florianópolis desde Aeroparque (AEP) o Ezeiza (EZE). Duración aproximada: 2 horas 30 minutos. Aerolíneas Argentinas y LATAM operan esta ruta; JetSMART tiene opciones low-cost. Precios en temporada baja: desde USD 130 ida. En enero: podés pagar USD 400–750 o más si comprás tarde.
 
-**Presupuesto orientativo en temporada alta**: desde R$350/noche en hostel compartido hasta R$2.500/noche en casa frente al mar.
+**En bus**: Flecha Bus desde Retiro conecta con Floripa, con trasbordo en la frontera Paso de los Libres–Uruguaiana. Duración: 27-30 horas. Costo: USD 75–170. Los buses de larga distancia en el sur de Brasil son cómodos (asientos reclinables, wifi, aire). Es una opción real si tenés tiempo.
 
-### Si querés tranquilidad y autenticidad: Sur de la isla
+### Desde Santiago de Chile
 
-Pantano do Sul, Armação y Ribeirão da Ilha son para los que buscan la Floripa sin el circo. Aquí los precios son menores, los restaurantes más honestos y el mar más bravo.
+LATAM opera la ruta con escala habitual en São Paulo/Guarulhos. Duración total: alrededor de 4 horas de vuelo más el tiempo de conexión.
 
-### Si querés el punto medio: Lagoa da Conceição
+---
 
-La mejor relación calidad-precio de la isla. Excelentes hostels y pousadas a precios moderados, vida nocturna auténtica y acceso fácil a las playas del este.
+## Dónde quedarte: la guía honesta por zona
 
-## Cómo moverse
+### Norte: Canasvieiras, Ingleses, Jurerê
 
-**App 99 y Uber**: funcionan bien, especialmente fuera de la temporada alta. En enero y febrero los tiempos de espera se multiplican.
+**Canasvieiras** es la opción clásica para familias y grupos del Cono Sur. Agua calmada, buena infraestructura. Desventaja: en enero es literalmente un resort de playa masivo con la SC-401 colapsada en ambas direcciones.
 
-**Alquiler de auto**: muy recomendable para más de 5 días. Las apps de alquiler como Localiza y Movida funcionan bien desde el aeropuerto.
+**Jurerê Internacional** es el lujo made in Brazil: clubes de playa con piletas, DJs internacionales, champagne. Los precios son reales: cover en los clubes R$180–250, habitaciones desde R$500 la noche. **Jurerê Tradicional** (el barrio vecino más antiguo) tiene la misma playa a 40–50% menos.
 
-**Bicicleta**: la parte sur y centro de la isla tiene ciclovías. Para el norte hay que tener cuidado con el tránsito.
+### Centro: Lagoa da Conceição
 
-## Dónde comer sin gastar de más
+La mejor base para la mayoría de los viajeros. Está en el centro geográfico de la isla, a 15–20 minutos en auto de las playas del este y del norte. Tiene el mejor ecosistema gastronómico de la isla, coworkings y kitesurf en la laguna. Hostel dorm: R$70–120. Pousada doble: R$180–300.
 
-Floripa tiene fama de cara. Con razón: en Jurerê y la orla de la Lagoa los precios son europeos. Pero hay formas de comer bien sin romper el presupuesto.
+### Sur: Campeche, Armação, Pântano do Sul
 
-**Mercado Público**: en el centro de Florianópolis, el Mercado Público tiene restaurantes de almuerzos desde R$30-50 el prato feito. Es el secreto mejor guardado de la ciudad para comer bien y barato.
+El sur de la isla es otro país. Menos turismo, calles sin pavimento en partes, playas de surf con carácter serio, vida local intacta. Los precios son los más bajos de la isla. La contra: se necesita auto o moto sí o sí.
 
-**Padarias**: el desayuno brasileño en panadería —pão de queijo, cuscuz, bolo de fubá, café com leite— es una experiencia cultural y cuesta menos de R$20.
+---
 
-**Lanchonetes locales**: lejos de la orla, los lanchonetes sirven marmitex y prato comercial desde R$18-25. La calidad es consistente y la porción es para dos.
+## Moverse por la isla
 
-## En qué no gastar
+Este es el punto donde mucha gente se frustra si no viene preparada.
 
-- **Paseos en buggy por las dunas**: lo venden como imperdible, es una trampa turística. Las dunas son mejores a pie.
-- **Restaurantes sobre la orla de Jurerê**: pagás el metro cuadrado, no la comida.
-- **Tours organizados a las playas del sur**: son accesibles en auto propio o con 99.
+**Uber y 99** funcionan bien en las zonas principales. Un viaje dentro de la isla cuesta USD 5–12. Es la solución ideal para las noches. En zona sur la disponibilidad cae notablemente.
 
-## Presupuesto diario orientativo
+**Auto alquilado**: prácticamente obligatorio si querés explorar. Sin auto, el radio de acción queda muy limitado. El sistema de buses convierte un viaje de 30 minutos en uno de 90. Precio del alquiler: R$80–120 por día (~USD 15–25).
 
-| Estilo | Alojamiento | Comida | Transporte | Total |
-|--------|-------------|--------|------------|-------|
-| Mochilero | R$80 (hostel) | R$80 | R$40 | **~R$200** |
-| Confort | R$250 (pousada) | R$150 | R$60 | **~R$460** |
-| Premium | R$800 (resort) | R$300 | R$100 | **~R$1.200** |
+**El tráfico de verano no es un mito**. La SC-401, la única arteria que conecta el centro con las playas del norte, registró 136.000 vehículos en un solo día el 1° de enero de 2026. En temporada, ir del centro a Canasvieiras puede tomar 1h30–2h. La regla de oro: salir antes de las 8am o después de las 20h.
 
-*Precios en temporada media. En enero multiplica x1.5 a x2.*`,
+---
+
+## Presupuesto orientativo
+
+| Categoría | Mochilero (BRL) | Viajero medio (BRL) | Cómodo (BRL) |
+|---|---|---|---|
+| Alojamiento/noche | R$70–120 | R$200–400 | R$500+ |
+| Comida/día | R$50–80 | R$100–180 | R$200–400 |
+| Transporte/día | R$10–30 | R$30–80 | R$80–150 |
+| **Total estimado/día** | **R$130–230** | **R$330–660** | **R$780+** |
+
+*Precios de temporada baja/media. En enero: multiplicar por 1.5–2 en casi todo.*
+
+---
+
+## Tips que nadie te dice
+
+- **Las corrientes de Praia Mole y Joaquina son peligrosas.** No son playas para bañarse si no sabés leer las olas. Podés disfrutarlas perfectamente sin meterte al agua.
+- **Pix y tarjetas** funcionan en casi todos lados. Algunos lugares remotos del sur solo aceptan efectivo. Llevar siempre R$100–200 en billetes.
+- **El sol del mediodía en enero** es un tema serio: SPF 50, sombrero, hidratación. Las quemaduras en 20 minutos son reales y abundantes.
+- **La pousada típica florianopolitana** no es un hotel con recepción 24hs. Muchas son manejadas por familias. Coordinar llegada tarde con anticipación.`,
   },
   {
-    slug: "playas-florianopolis-segun-tu-estilo",
-    title: "Las playas de Floripa según tu estilo de viaje",
+    slug: "playas-de-floripa-cual-es-la-tuya",
+    title: "Las playas de Floripa: cuál es la tuya según cómo viajes",
     excerpt:
-      "42 playas y ninguna igual. Cuál es la tuya según lo que buscás.",
+      "42 playas en una isla. Algunas para champagne y DJs, otras para caminar dos horas por la selva antes de ver a alguien. La guía para elegir la tuya sin equivocarte.",
     category: "Playas",
-    readTime: 7,
+    readTime: 5,
     publishedAt: "2026-11-15",
-    heroImage: "https://picsum.photos/seed/floripa-beaches/1400/700",
+    heroImage: "https://picsum.photos/seed/praia-mole-surfers-sunset/1400/700",
     galleryImages: [
-      "https://picsum.photos/seed/beach-g1/800/600",
-      "https://picsum.photos/seed/beach-g2/800/600",
-      "https://picsum.photos/seed/beach-g3/800/600",
-      "https://picsum.photos/seed/beach-g4/800/600",
-      "https://picsum.photos/seed/beach-g5/800/600",
+      "https://picsum.photos/seed/joaquina-dunes-surf/800/600",
+      "https://picsum.photos/seed/jurerê-beach-club-aerial/800/600",
+      "https://picsum.photos/seed/canasvieiras-family-beach/800/600",
+      "https://picsum.photos/seed/campeche-surf-local/800/600",
+      "https://picsum.photos/seed/lagoinha-remote-pristine/800/600",
     ],
-    body: `## 42 playas: una por cada cosa que buscás
+    body: `# Las playas de Floripa: cuál es la tuya según cómo viajes
 
-Florianópolis tiene tantas playas que nadie puede decir que las conoce todas. En 54 kilómetros de costa conviven el resort cinco estrellas y la playa sin acceso en auto, la ola perfecta para el surf y el agua quieta para los chicos, el nudismo y el beach club con lista de espera.
+42 playas. No es una metáfora ni un número redondeado — son 42 playas efectivas, con caracteres tan distintos entre sí que decir "voy a la playa en Floripa" sin especificar cuál es como decir "voy a comer en Buenos Aires" sin decir dónde.
 
-La clave es saber cuál es tuya antes de llegar.
+La lógica sigue un mapa claro: el norte tiene bahías abrigadas con agua calmada, perfectas para familias. El este tiene el Atlántico abierto con olas reales y la escena social más activa. El sur tiene las playas más salvajes. El oeste da a la bahía interior, calmado y colonial.
 
-## Para el surf: Joaquina y Praia Mole
+---
 
-**Joaquina** es la playa más famosa del surf brasileño. Las olas son largas, consistentes y bien formadas. Tiene estructura completa —escuelas, alquiler de equipos, vestuarios— y un ambiente que mezcla surfistas locales con turistas. Es el único lugar de la isla donde el viento norte es bienvenido.
+## Si viajás a juntarte y ser visto: Jurerê Internacional
 
-**Praia Mole** es más chica y más tranquila, pero tiene sus propias olas y una identidad muy marcada: es el polo LGBTQ+ de la isla, muy conocido por su ambiente libre y sin etiquetas. Uno de los mejores ambientes de Floripa.
+Hagamos las cosas claras desde el principio: Jurerê Internacional no es una playa. Es un estilo de vida que usa el mar como decorado. Tiene **P12**, uno de los clubes de playa más grandes de Brasil, con piletas, DJs de la tarde a la madrugada, cabanas y un código de vestimenta implícito que todos entienden sin que nadie lo diga.
 
-## Para las familias: Canasvieiras y Daniela
+**Para quién**: el que viene a Floripa a ver y a que lo vean, con billetera disponible.
 
-**Canasvieiras** es la playa familiar por excelencia del norte: agua mansa porque está protegida por una punta, arena larga, infraestructura completa y muchos compatriotas latinos. En enero el 70% de los turistas son argentinos y uruguayos.
+**Contra real**: la playa tiene literalmente 2 metros de ancho en marea alta. La arena es el pretexto, no el producto.
 
-**Praia da Daniela**, justo al lado, es la versión más tranquila de Canasvieiras: mismo mar calmo, menos gente, más fácil estacionar.
+---
 
-## Para la exclusividad: Jurerê Internacional
+## Si viajás a surfear (en serio): Joaquina y Praia Mole
 
-**Jurerê Internacional** no es una playa cualquiera. Es una marca, un estilo de vida, una declaración de intenciones. Los beach clubs de la orla —Laroc', Village, Parador— son famosos en todo Brasil y reciben a los influencers y famosos que vienen a Floripa a "ser vistos". El agua es hermosa, las estructuras impecables, los precios en consecuencia.
+**Joaquina** es la playa de surf institucional de Floripa. Sede de competencias de la WSL, 3 kilómetros de rompiente, olas de 1 a 3 metros en buenos swells. Las dunas a su costado tienen iluminación nocturna, así que si las olas están andando a las 7 de la tarde, seguís surfando.
 
-## Para escapar del turismo: Naufragados y Saquinho
+**Praia Mole** es más corta y más hollow. Las corrientes son potentes — el Cuerpo de Bomberos la clasifica como la playa más peligrosa de Floripa para nadadores inexpertos. El surf es espectacular. No es una playa para turistas que quieren meterse al agua sin saber lo que hacen.
 
-**Praia dos Naufragados**: el punto más sur de la isla. Se llega a pie (2 horas de caminata) o en barco desde Caieira da Barra do Sul. No hay estructura, no hay kioscos, no hay guardarropas. Solo arena, bosque y un faro histórico. Vale absolutamente cada paso de la caminata.
+Praia Mole tiene también la escena más intensa de Floripa después del agua: el sector derecho tiene bares con música hasta tarde, el sector izquierdo es el punto de encuentro LGBT más visible de la isla.
 
-**Praia do Saquinho**: antes de Pantano do Sul, un camino sin señalizar baja hacia el mar. No sale en los mapas turísticos. Frecuentada exclusivamente por quienes viven en los alrededores.
+---
 
-## Para el deporte: Lagoa da Conceição y la costa este
+## Si viajás en familia con chicos: Canasvieiras o Ingleses
 
-La **Lagoa da Conceição** es el paraíso del kitesurf y el windsurf. El vento norte sopla con fuerza y regularidad durante casi todo el año. Hay escuelas certificadas y los niveles van del absoluto principiante al competidor internacional.
+El norte de la isla tiene lo que las familias necesitan: agua calmada, profundidad gradual, infraestructura completa. **Canasvieiras** es el polo histórico del turismo argentino en Floripa. El agua llega a 26°C en febrero, es transparente y queda de rodillas a 50 metros de la orilla.
 
-Las playas del este —**Joaquina, Mole, Campeche, Armação**— tienen olas constantes y una cultura del deporte muy arraigada. Es el corredor del vôlei de praia, del paddle y del SUP.
+**Ingleses** es más grande, más barata y ligeramente menos saturada. El extremo norte tiene algo de surf los días de viento, que da a los adolescentes algo que hacer.
 
-## Para el atardecer: Praia do Forte y Ponta do Coral
+---
 
-El sol cae al oeste y las mejores vistas del atardecer desde la playa son en el norte y el noroeste de la isla. **Praia do Forte**, justo en la entrada de la Baía Norte, tiene una luz dorada que cae sobre el continente y los puentes que conectan la isla al mundo.
+## Si viajás buscando lo auténtico: Barra da Lagoa y Armação
 
-## Tabla resumen
+**Barra da Lagoa** tiene lo que los viajeros con más viajes a la espalda suelen buscar: una identidad propia que el turismo todavía no borró. Canales, puentes de madera, botes de pesca, senderos a pozas naturales.
 
-| Playa | Para quién | Olas | Estructura |
-|-------|-----------|------|-----------|
-| Joaquina | Surfistas | Altas | Buena |
-| Jurerê Internacional | Exclusividad | Bajas | Premium |
-| Canasvieiras | Familias | Bajas | Completa |
-| Praia Mole | Ambiente libre | Medias | Básica |
-| Naufragados | Aventureros | Medias | Ninguna |
-| Lagoa da Conceição | Deportistas | Sin olas | Buena |
-| Campeche | Tranquilidad | Medias | Básica |`,
+**Armação** en el sur es más tranquila aún. Un pueblo pesquero con una iglesia del siglo XVIII y restaurantes de pescado fresco directamente en la playa. La temporada de ballenas jorobadas (julio–noviembre) desde el Morro das Pedras cercano es un bonus que muy pocos turistas conocen.
+
+---
+
+## Si viajás a conquistar el lugar más difícil: Lagoinha do Leste
+
+La promesa: la playa más bonita de Floripa, sin discusión para la mayoría de los que la conocen.
+
+La condición: hay que ganársela. Dos horas de trekking desde Pântano do Sul o Matadeiro, por selva, con subidas. Del otro lado: una playa pequeña con agua verde intensa, sin kioscos, sin infraestructura, sin señal.
+
+Las corrientes son fuertes — no es playa para nadar. Es playa para sentarse, comer lo que trajiste y recordar que el mundo tiene lugares así.
+
+---
+
+## Tabla resumen rápida
+
+| Playa | Vibe | Agua | Dificultad de acceso | Precio zona |
+|---|---|---|---|---|
+| Jurerê Internacional | Lujo / be seen | Calmada (bahía) | Fácil | Alto |
+| Canasvieiras | Familiar / argentina | Calmada (bahía) | Fácil | Medio |
+| Ingleses | Familiar / económica | Calmada | Fácil | Bajo–Medio |
+| Praia Mole | Surf / LGBT / social | Bravo (corrientes) | Medio | Medio |
+| Joaquina | Surf / dunas | Bravo (competencia) | Medio | Medio |
+| Barra da Lagoa | Auténtica / pescadores | Mixta | Fácil | Bajo |
+| Campeche | Surf / ecológica | Bravo | Fácil (auto) | Bajo |
+| Armação | Tranquila / local | Mixta | Fácil (auto) | Bajo |
+| Lagoinha do Leste | Remota / espectacular | Bravo (peligrosa) | Difícil (trekking) | — |
+
+La regla general: a más difícil de llegar, más vale la pena cuando llegás.`,
   },
 ];
 

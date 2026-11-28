@@ -23,13 +23,13 @@ aws sts get-caller-identity --query Account --output text
 ```
 
 Related projects in this ecosystem (routes TBD):
-| Project | Description |
-|---|---|
-| `web` | This site — public-facing Next.js frontend |
-| `admin` | Internal admin panel |
-| `backend` | API / serverless backend |
+| Project | Description | Path | Repository |
+|---|---|---|---|
+| `web` | This site — public-facing Next.js frontend | `/Users/manu/_PROYECTOS/BRASIL/_CODE/public_site_rutabrasil` | https://github.com/mortegac/public_site_rutabrasil |
+| `backend` | API / serverless backend | `/Users/manu/_PROYECTOS/BRASIL/_CODE/rutabrasil-backend` | https://github.com/mortegac/rutabrasil-backend |
+| `admin` | Internal admin panel | `/Users/manu/_PROYECTOS/BRASIL/_CODE/rutabrasil-adminweb` | https://github.com/mortegac/rutabrasil-adminweb |
 
-Do not cross-deploy between projects or accounts without explicit instruction.
+**NEVER push to any remote other than the repositories listed above.** Do not cross-deploy between projects or accounts without explicit instruction.
 
 ## Git workflow
 
@@ -54,7 +54,7 @@ Never push if the build fails.
 ### Component split rule
 - `components/sections/` — full-width page sections (Server Components by default)
 - `components/ui/` — primitives: `Heading`, `Eyebrow`, `Button`, `Badge`
-- Only `Navbar.tsx`, `DestinationsGrid.tsx`, and `Budget.tsx` are `'use client'` (require state/effects)
+- Only `Navbar.tsx`, `BrazilTeaser.tsx`, `DestinationsGrid.tsx`, and `Budget.tsx` are `'use client'` (require state/effects)
 
 ### Data
 All content lives in `lib/destinations.ts` as typed constants (`FEATURED_DESTINATIONS`, `ALL_DESTINATIONS`, `REGIONS`, `ROUTES`, `PLAN_FAQS`). No API calls, no database. When adding destinations, also add their `slug` to `app/sitemap.ts`.
