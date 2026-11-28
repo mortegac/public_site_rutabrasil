@@ -149,9 +149,8 @@ export default function BlogIndexPage() {
                   {featured.excerpt}
                 </p>
                 <div className="flex items-center justify-between">
-                  <div className="text-sm text-muted">
+                  <div className="flex flex-col gap-0.5 text-sm text-muted">
                     <span>{formatDate(featured.publishedAt)}</span>
-                    <span className="mx-2">·</span>
                     <span>{featured.readTime} min de lectura</span>
                   </div>
                   <Link
