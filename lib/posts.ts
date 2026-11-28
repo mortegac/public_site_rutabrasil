@@ -36,6 +36,16 @@ const IMGS = {
   joaquina1400: U("1565574416923-bd4bec527c6f", 1400),
 };
 
+// Local optimized images (vibrance-enhanced, web-ready)
+const LOCAL = {
+  floripaHero:  "/images/floripa-hero.jpg",          // 1400×700, cropped aerial
+  lagoaSection: "/images/lagoa-conceicao.jpg",       // 900px, Lagoa da Conceição
+  costaSection: "/images/costa-da-lagoa.jpg",        // 900px, Costa da Lagoa / Barra da Lagoa
+  gallery: Array.from({ length: 12 }, (_, i) =>
+    `/images/lagoa/g${String(i + 1).padStart(2, "0")}.jpg`
+  ),
+};
+
 export const BLOG_POSTS: BlogPost[] = [
   {
     slug: "florianopolis-isla-de-la-magia",
@@ -45,14 +55,8 @@ export const BLOG_POSTS: BlogPost[] = [
     category: "Destinos",
     readTime: 5,
     publishedAt: "2026-11-28",
-    heroImage: IMGS.lagoa1400,
-    galleryImages: [
-      IMGS.hercilio,
-      IMGS.jurere,
-      IMGS.canasvieiras,
-      IMGS.morro,
-      IMGS.lagoinha,
-    ],
+    heroImage: LOCAL.floripaHero,
+    galleryImages: LOCAL.gallery,
     body: `# Florianópolis: La isla de la magia que nadie te cuenta
 
 Hay ciudades que te enamoran despacio y ciudades que te agarran del cuello desde el avión. Florianópolis es de las segundas. Mientras desciendes sobre el aeropuerto Hercílio Luz ves el puente colgante más grande de Brasil cruzando la bahía, el Atlántico de un lado, una laguna de agua salada del otro, y una isla entera que parece diseñada por alguien que no pudo decidir si quería hacer una ciudad o un parque nacional. Y eligió las dos cosas.
@@ -67,7 +71,7 @@ Los florianopolitanos la llaman *Ilha da Magia* — la Isla de la Magia — y no
 La clave está en saber cuál querés, porque ir a Floripa y quedarse en la primera playa que encontrás es como ir a París y no salir del aeropuerto.
 
 ## El vibe
-![Lagoa da Conceição — el corazón social de la isla](${IMGS.lagoa})
+![Lagoa da Conceição — el corazón social de la isla](${LOCAL.lagoaSection})
 
 Florianópolis es una ciudad universitaria que aprendió a comportarse como destino turístico sin perder del todo su identidad. Los florianopolitanos —los *manezinhos*, como se llaman a sí mismos con orgullo— son descendientes de colonos azorianos del siglo XVIII y tienen esa combinación poco común de relajación de pescadores con la sofisticación de una capital de estado.
 
@@ -117,7 +121,7 @@ Una isla con 42 playas tiene el problema opuesto al del resto del mundo: el prob
 ---
 
 ## 1. Lagoa da Conceição — El corazón de la isla
-![Lagoa da Conceição, Florianópolis — laguna de agua salada en el centro de la isla](${IMGS.lagoa})
+![Lagoa da Conceição, Florianópolis — laguna de agua salada en el centro de la isla](${LOCAL.lagoaSection})
 
 No es una playa. Es una laguna de agua salada de 20 kilómetros cuadrados en el centro geográfico de la isla, rodeada de dunas y Mata Atlántica, con un barrio entero construido a su orilla que concentra lo mejor de la vida social florianopolitana. En la Lagoa están los mejores bares, los mejores restaurantes, los mejores atardeceres y la mayor concentración de windsurf y kitesurf de todo el sur de Brasil.
 
@@ -151,7 +155,7 @@ Construido por los portugueses en 1740, este fuerte tiene vistas directas sobre 
 ---
 
 ## 5. Barra da Lagoa — El pueblo que el turismo olvidó (por ahora)
-![Barra da Lagoa, Florianópolis — canales y puentes de madera en el pueblo de pescadores](${IMGS.barra})
+![Barra da Lagoa / Costa da Lagoa, Florianópolis — canales y pueblo de pescadores](${LOCAL.costaSection})
 
 Un pueblo de pescadores con canales, puentes de madera y una atmósfera que recuerda más a los pueblos del interior que a un destino turístico. Tiene hostels económicos, una playa que mezcla surfistas con familias locales jugando vóley, y la **Trilha do Gravatá**: 30 minutos de caminata por el bosque que lleva a pozas naturales en el río.
 
