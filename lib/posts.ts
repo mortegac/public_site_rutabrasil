@@ -405,6 +405,25 @@ La regla general: a más difícil de llegar, más vale la pena cuando llegás.`,
 
 Esta guía reúne todo lo que necesitas saber antes de salir: qué papeles llevar, por dónde cruzar la frontera, cómo manejar dentro de Brasil y algunos consejos de quienes ya hicieron ese recorrido más de una vez.
 
+## ¿Desde dónde salgo y cuánto hay?
+
+Antes de hablar de rutas, una referencia rápida. Estas son las distancias aproximadas en auto desde las principales ciudades del continente hasta Florianópolis:
+
+| País | Ciudad | Distancia aprox. | Tiempo estimado (sin escalas) |
+|---|---|---|---|
+| **Argentina** | Buenos Aires | 1.800 km | 18–20 h |
+| **Argentina** | Rosario | 1.500 km | 15–17 h |
+| **Argentina** | Córdoba | 2.050 km | 20–22 h |
+| **Uruguay** | Montevideo | 1.650 km | 17–19 h |
+| **Paraguay** | Asunción | 1.550 km | 16–18 h |
+| **Bolivia** | Santa Cruz de la Sierra | 2.900 km | 30–34 h |
+| **Chile** | Santiago | 2.400 km | 24–27 h |
+| **Perú** | Lima | 5.800 km | 60–65 h |
+| **Colombia** | Bogotá | 7.200 km | 75–80 h |
+| **Venezuela** | Caracas | 7.800 km | 80–90 h |
+
+Los tiempos son orientativos y no incluyen paradas, descansos ni trámites en frontera. Para viajes de más de 2.000 km, dividir en etapas es prácticamente obligatorio.
+
 ## ¿Por qué ir en auto?
 
 Florianópolis tiene **más de 42 playas** y cada una tiene su propio perfil: tranquilas para familias, con olas grandes para surfistas, con restaurantes y vida nocturna, o casi desiertas. La isla mide unos 54 km de largo y viven en ella medio millón de personas.
