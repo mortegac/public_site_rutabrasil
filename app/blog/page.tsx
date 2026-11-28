@@ -172,10 +172,10 @@ export default function BlogIndexPage() {
               (cat) => (
                 <span
                   key={cat}
-                  className={`inline-block font-bold rounded-full px-5 py-2 text-sm border transition-colors cursor-default ${
+                  className={`inline-block rounded-full px-5 py-2 text-sm border transition-colors cursor-default ${
                     cat === "Todos"
-                      ? "bg-brand text-white border-brand"
-                      : "bg-white text-ink border-sand hover:border-teal hover:text-teal"
+                      ? "bg-brand text-white border-brand font-bold"
+                      : "bg-cream text-ink border-zinc-200 font-medium hover:border-teal hover:text-teal"
                   }`}
                 >
                   {cat}
