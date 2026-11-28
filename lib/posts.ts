@@ -10,6 +10,32 @@ export interface BlogPost {
   body: string;
 }
 
+// Verified Unsplash CDN URLs for Florianópolis locations (all HTTP 200 confirmed)
+const U = (id: string, w = 900) =>
+  `https://images.unsplash.com/photo-${id}?w=${w}&q=80`;
+
+const IMGS = {
+  lagoa:        U("1562944278-7a784be568da"),        // Lagoa da Conceição
+  lagoinha:     U("1601826387819-231bf0c7d477"),      // Lagoinha do Leste
+  barra:        U("1576642687554-b18584bef98c"),      // Barra da Lagoa
+  joaquina:     U("1565574416923-bd4bec527c6f"),      // Praia da Joaquina / dunas
+  santoAntonio: U("1569626919652-2739b4fd219f"),      // Santo Antônio de Lisboa
+  hercilio:     U("1743776868624-4995ac2690ee"),      // Ponte Hercílio Luz
+  morro:        U("1760019746588-6d0cd7552792"),      // Morro da Cruz
+  jurere:       U("1562456461-9d71ab7c5330"),         // Jurerê Internacional
+  armacao:      U("1778332642782-90c3fcf235b0"),      // Armação beach
+  campeche:     U("1706822065934-f0e058f25075"),      // Campeche / Ilha do Campeche
+  canasvieiras: U("1571165865927-52fa0722aebb"),      // Canasvieiras
+  fishing:      U("1760019985787-1626b9d40274"),      // Ribeirão da Ilha / fishing village
+  forte:        U("1705669374537-672fa3cb3207"),      // Forte São José da Ponta Grossa
+  praiaMole:    U("1615472754517-0c225d6f6aa6"),      // Praia Mole / Campeche area
+  // Hero sizes (1400px wide)
+  lagoa1400:    U("1562944278-7a784be568da", 1400),
+  hercilio1400: U("1743776868624-4995ac2690ee", 1400),
+  jurere1400:   U("1562456461-9d71ab7c5330", 1400),
+  joaquina1400: U("1565574416923-bd4bec527c6f", 1400),
+};
+
 export const BLOG_POSTS: BlogPost[] = [
   {
     slug: "florianopolis-isla-de-la-magia",
@@ -19,13 +45,13 @@ export const BLOG_POSTS: BlogPost[] = [
     category: "Destinos",
     readTime: 5,
     publishedAt: "2026-11-28",
-    heroImage: "https://picsum.photos/seed/floripa-coastline-sunset/1400/700",
+    heroImage: IMGS.lagoa1400,
     galleryImages: [
-      "https://picsum.photos/seed/floripa-hercilio-bridge/800/600",
-      "https://picsum.photos/seed/floripa-lagoa-aerial/800/600",
-      "https://picsum.photos/seed/floripa-mercado-publico/800/600",
-      "https://picsum.photos/seed/floripa-morro-da-cruz/800/600",
-      "https://picsum.photos/seed/floripa-ribeirao-ilha/800/600",
+      IMGS.hercilio,
+      IMGS.jurere,
+      IMGS.canasvieiras,
+      IMGS.morro,
+      IMGS.lagoinha,
     ],
     body: `# Florianópolis: La isla de la magia que nadie te cuenta
 
@@ -34,12 +60,14 @@ Hay ciudades que te enamoran despacio y ciudades que te agarran del cuello desde
 Los florianopolitanos la llaman *Ilha da Magia* — la Isla de la Magia — y no es marketing turístico. Es que el lugar genuinamente te desorienta. En menos de 30 minutos de auto podés pasar de una aldea colonial azoriana del siglo XVIII a una playa con olas para campeonatos mundiales de surf, de ahí a un restaurante con ostras recién sacadas del mar, y cerrar la noche en un bar a la orilla de una laguna escuchando samba en vivo.
 
 ## El número que lo dice todo
+![Canasvieiras, Florianópolis — aguas transparentes de la bahía norte](${IMGS.canasvieiras})
 
 42 playas en 675 kilómetros cuadrados. No hay otra ciudad en Brasil que concentre tanta diversidad costera en tan poco espacio. Playas de agua mansa para familias, rompientes para surfistas serios, calas sin infraestructura a las que solo se llega caminando una hora por selva, playas de dunas donde puedes hacer sandboarding, playas en bahías abrigadas donde el agua llega a 26 grados en febrero.
 
 La clave está en saber cuál querés, porque ir a Floripa y quedarse en la primera playa que encontrás es como ir a París y no salir del aeropuerto.
 
 ## El vibe
+![Lagoa da Conceição — el corazón social de la isla](${IMGS.lagoa})
 
 Florianópolis es una ciudad universitaria que aprendió a comportarse como destino turístico sin perder del todo su identidad. Los florianopolitanos —los *manezinhos*, como se llaman a sí mismos con orgullo— son descendientes de colonos azorianos del siglo XVIII y tienen esa combinación poco común de relajación de pescadores con la sofisticación de una capital de estado.
 
@@ -58,6 +86,7 @@ La respuesta correcta no es "en verano". La respuesta correcta es: **depende de 
 **Mayo–Septiembre**: para surfers (las mejores olas llegan en invierno), kiters, mochileros con presupuesto ajustado. El agua baja a 17-18°C.
 
 ## Lo que no te van a contar en las guías brillantes
+![Ponte Hercílio Luz iluminada — el ícono de Florianópolis](${IMGS.hercilio})
 
 Floripa tiene sus contradicciones. Las mismas playas que son espectaculares en abril se convierten en pesadillas logísticas en enero. El sistema de buses es, para ponerlo gentilmente, una obra en progreso permanente: casi todas las líneas pasan por el terminal central, así que ir de una playa a otra en bus puede llevarte el doble del tiempo que a pie.
 
@@ -73,13 +102,13 @@ Pero ninguna de esas cosas es una razón para no ir. Son razones para ir en el m
     category: "Destinos",
     readTime: 7,
     publishedAt: "2026-11-25",
-    heroImage: "https://picsum.photos/seed/lagoinha-do-leste-pristine/1400/700",
+    heroImage: IMGS.lagoa1400,
     galleryImages: [
-      "https://picsum.photos/seed/lagoa-conceicao-sunset/800/600",
-      "https://picsum.photos/seed/forte-sao-jose-ponta/800/600",
-      "https://picsum.photos/seed/ribeirao-ilha-oysters/800/600",
-      "https://picsum.photos/seed/barra-da-lagoa-canal/800/600",
-      "https://picsum.photos/seed/costa-da-lagoa-village/800/600",
+      IMGS.joaquina,
+      IMGS.lagoinha,
+      IMGS.santoAntonio,
+      IMGS.hercilio,
+      IMGS.morro,
     ],
     body: `# Los 10 rincones de Floripa que te van a dejar sin palabras
 
@@ -88,6 +117,7 @@ Una isla con 42 playas tiene el problema opuesto al del resto del mundo: el prob
 ---
 
 ## 1. Lagoa da Conceição — El corazón de la isla
+![Lagoa da Conceição, Florianópolis — laguna de agua salada en el centro de la isla](${IMGS.lagoa})
 
 No es una playa. Es una laguna de agua salada de 20 kilómetros cuadrados en el centro geográfico de la isla, rodeada de dunas y Mata Atlántica, con un barrio entero construido a su orilla que concentra lo mejor de la vida social florianopolitana. En la Lagoa están los mejores bares, los mejores restaurantes, los mejores atardeceres y la mayor concentración de windsurf y kitesurf de todo el sur de Brasil.
 
@@ -96,6 +126,7 @@ Pero lo que hace a la Lagoa irreemplazable es una sola cosa: desde los embarcade
 ---
 
 ## 2. Ribeirão da Ilha — Ostras y tiempo detenido
+![Ribeirão da Ilha, Florianópolis — pueblo de pescadores y cultivos de ostras](${IMGS.fishing})
 
 Ubicado en el extremo sur de la isla, Ribeirão da Ilha produce más del 90% de las mejores ostras del país. La Rodovia Baldicero Filomeno tiene una fila de restaurantes donde las ostras vienen directamente de los cultivos en la bahía. El precio fuera de temporada: R$15–R$25 la docena.
 
@@ -104,6 +135,7 @@ Además de la comida, es uno de los pocos lugares de Floripa donde todavía se p
 ---
 
 ## 3. Lagoinha do Leste — La playa que hay que ganarse
+![Lagoinha do Leste, Florianópolis — la playa más remota y espectacular de la isla](${IMGS.lagoinha})
 
 No hay camino de acceso. No hay quioscos, no hay estacionamiento, no hay señal de celular. Para llegar hay que caminar dos horas por selva o tomar un bote. Del otro lado: una playa pequeña, verde intensa, agua cristalina, sin una sola construcción en el horizonte.
 
@@ -112,12 +144,14 @@ No hay camino de acceso. No hay quioscos, no hay estacionamiento, no hay señal 
 ---
 
 ## 4. Forte de São José da Ponta Grossa — 1740 y contando
+![Forte de São José da Ponta Grossa, Florianópolis — fortaleza colonial del siglo XVIII](${IMGS.forte})
 
 Construido por los portugueses en 1740, este fuerte tiene vistas directas sobre la Baía Norte. Dentro del complejo hay una capilla original, la casa del comandante restaurada, y —esto es lo que a nadie le parece real hasta que lo ve— una señora que enseña encaje de bolillos (*renda de bilro*) a la sombra de un cañón del siglo XVIII. Floripa es así.
 
 ---
 
 ## 5. Barra da Lagoa — El pueblo que el turismo olvidó (por ahora)
+![Barra da Lagoa, Florianópolis — canales y puentes de madera en el pueblo de pescadores](${IMGS.barra})
 
 Un pueblo de pescadores con canales, puentes de madera y una atmósfera que recuerda más a los pueblos del interior que a un destino turístico. Tiene hostels económicos, una playa que mezcla surfistas con familias locales jugando vóley, y la **Trilha do Gravatá**: 30 minutos de caminata por el bosque que lleva a pozas naturales en el río.
 
@@ -126,24 +160,28 @@ Los precios son notablemente más bajos que en las zonas de moda, la comida es b
 ---
 
 ## 6. Las Dunas de Joaquina — Sandboarding incluido
+![Praia da Joaquina, Florianópolis — olas de campeonato y dunas de arena](${IMGS.joaquina})
 
 Praia da Joaquina tiene tres cosas que justifican el viaje: olas para campeonato mundial de surf (la WSL la usó como sede de competencias), dunas de arena que suben varios metros sobre el nivel de la playa, y la opción de alquilar una tabla de sandboarding y bajar esas dunas a toda velocidad. Uno de los pocos lugares del mundo donde podés surfear el mar y la arena en el mismo día.
 
 ---
 
 ## 7. Santo Antônio de Lisboa — Atardeceres con historia
+![Santo Antônio de Lisboa, Florianópolis — iglesia colonial azoriana y barcos de pesca](${IMGS.santoAntonio})
 
 A 15 kilómetros al norte del centro, sobre la Baía Norte, está este pequeño pueblito azoriano fundado entre 1748 y 1754. No tiene playa de surf. Tiene barcos de pesca pintados de colores, una iglesia del siglo XVIII y los atardeceres más lindos de la isla: al mirar hacia el oeste ves el sol bajar exactamente detrás del puente Hercílio Luz.
 
 ---
 
 ## 8. Ilha do Campeche — Agua de Caribe en el Atlántico Sur
+![Praia do Campeche, Florianópolis — aguas turquesas y arena blanca](${IMGS.campeche})
 
 Hay que tomar una lancha desde Praia do Campeche (20 minutos). Lo que encontrás del otro lado es una reserva ecológica con agua turquesa que parece Caribe, arena blanca, petroglifos de la cultura Guaraní de más de 2.000 años, y un número limitado de visitantes diarios para preservar el ecosistema.
 
 ---
 
 ## 9. Centro Histórico + Puente Hercílio Luz
+![Ponte Hercílio Luz, Florianópolis — el puente colgante más grande de Brasil](${IMGS.hercilio})
 
 El **Mercado Público** de 1898 donde se venden mariscos y se toman caipirinhas desde las 10 de la mañana, el **Palácio Cruz e Sousa** del siglo XVIII, la higuera centenaria de 1871 en la Praça XV de Novembro.
 
@@ -152,6 +190,7 @@ Y el **Puente Hercílio Luz**: inaugurado en 1926, el puente colgante más largo
 ---
 
 ## 10. Morro da Cruz — La vista que lo resume todo
+![Morro da Cruz, Florianópolis — mirador con vista de 360° sobre la isla](${IMGS.morro})
 
 A 235 metros sobre el nivel del mar, el Morro da Cruz es el mirador más alto de la isla. Desde arriba se ve el centro, los dos puentes, la Baía Norte, la Baía Sul, el continente, y si el día está claro, hasta las primeras dunas de la costa este. Es el lugar desde donde Floripa te muestra lo que es de una sola vez.`,
   },
@@ -163,13 +202,13 @@ A 235 metros sobre el nivel del mar, el Morro da Cruz es el mirador más alto de
     category: "Guías",
     readTime: 6,
     publishedAt: "2026-11-20",
-    heroImage: "https://picsum.photos/seed/floripa-airport-bridge-aerial/1400/700",
+    heroImage: IMGS.hercilio1400,
     galleryImages: [
-      "https://picsum.photos/seed/sc401-traffic-aerial/800/600",
-      "https://picsum.photos/seed/jurerê-beach-club-pool/800/600",
-      "https://picsum.photos/seed/lagoa-conceicao-bars/800/600",
-      "https://picsum.photos/seed/floripa-ticen-terminal/800/600",
-      "https://picsum.photos/seed/campeche-beach-local/800/600",
+      IMGS.jurere,
+      IMGS.lagoa,
+      IMGS.canasvieiras,
+      IMGS.armacao,
+      IMGS.barra,
     ],
     body: `# Guía práctica para tu primera vez en Florianópolis
 
@@ -194,16 +233,19 @@ LATAM opera la ruta con escala habitual en São Paulo/Guarulhos. Duración total
 ## Dónde quedarte: la guía honesta por zona
 
 ### Norte: Canasvieiras, Ingleses, Jurerê
+![Jurerê Internacional, Florianópolis — playa de aguas calmadas en la bahía norte](${IMGS.jurere})
 
 **Canasvieiras** es la opción clásica para familias y grupos del Cono Sur. Agua calmada, buena infraestructura. Desventaja: en enero es literalmente un resort de playa masivo con la SC-401 colapsada en ambas direcciones.
 
 **Jurerê Internacional** es el lujo made in Brazil: clubes de playa con piletas, DJs internacionales, champagne. Los precios son reales: cover en los clubes R$180–250, habitaciones desde R$500 la noche. **Jurerê Tradicional** (el barrio vecino más antiguo) tiene la misma playa a 40–50% menos.
 
 ### Centro: Lagoa da Conceição
+![Lagoa da Conceição — la mejor base para explorar la isla](${IMGS.lagoa})
 
 La mejor base para la mayoría de los viajeros. Está en el centro geográfico de la isla, a 15–20 minutos en auto de las playas del este y del norte. Tiene el mejor ecosistema gastronómico de la isla, coworkings y kitesurf en la laguna. Hostel dorm: R$70–120. Pousada doble: R$180–300.
 
 ### Sur: Campeche, Armação, Pântano do Sul
+![Armação, Florianópolis — playa tranquila en el sur de la isla](${IMGS.armacao})
 
 El sur de la isla es otro país. Menos turismo, calles sin pavimento en partes, playas de surf con carácter serio, vida local intacta. Los precios son los más bajos de la isla. La contra: se necesita auto o moto sí o sí.
 
@@ -249,13 +291,13 @@ Este es el punto donde mucha gente se frustra si no viene preparada.
     category: "Playas",
     readTime: 5,
     publishedAt: "2026-11-15",
-    heroImage: "https://picsum.photos/seed/praia-mole-surfers-sunset/1400/700",
+    heroImage: IMGS.joaquina1400,
     galleryImages: [
-      "https://picsum.photos/seed/joaquina-dunes-surf/800/600",
-      "https://picsum.photos/seed/jurerê-beach-club-aerial/800/600",
-      "https://picsum.photos/seed/canasvieiras-family-beach/800/600",
-      "https://picsum.photos/seed/campeche-surf-local/800/600",
-      "https://picsum.photos/seed/lagoinha-remote-pristine/800/600",
+      IMGS.jurere,
+      IMGS.canasvieiras,
+      IMGS.barra,
+      IMGS.lagoinha,
+      IMGS.armacao,
     ],
     body: `# Las playas de Floripa: cuál es la tuya según cómo viajes
 
@@ -266,6 +308,7 @@ La lógica sigue un mapa claro: el norte tiene bahías abrigadas con agua calmad
 ---
 
 ## Si viajás a juntarte y ser visto: Jurerê Internacional
+![Jurerê Internacional, Florianópolis — la playa más exclusiva de la isla](${IMGS.jurere})
 
 Hagamos las cosas claras desde el principio: Jurerê Internacional no es una playa. Es un estilo de vida que usa el mar como decorado. Tiene **P12**, uno de los clubes de playa más grandes de Brasil, con piletas, DJs de la tarde a la madrugada, cabanas y un código de vestimenta implícito que todos entienden sin que nadie lo diga.
 
@@ -276,6 +319,7 @@ Hagamos las cosas claras desde el principio: Jurerê Internacional no es una pla
 ---
 
 ## Si viajás a surfear (en serio): Joaquina y Praia Mole
+![Praia da Joaquina, Florianópolis — olas de campeonato y dunas únicas](${IMGS.joaquina})
 
 **Joaquina** es la playa de surf institucional de Floripa. Sede de competencias de la WSL, 3 kilómetros de rompiente, olas de 1 a 3 metros en buenos swells. Las dunas a su costado tienen iluminación nocturna, así que si las olas están andando a las 7 de la tarde, seguís surfando.
 
@@ -286,6 +330,7 @@ Praia Mole tiene también la escena más intensa de Floripa después del agua: e
 ---
 
 ## Si viajás en familia con chicos: Canasvieiras o Ingleses
+![Canasvieiras, Florianópolis — aguas calmadas perfectas para familias](${IMGS.canasvieiras})
 
 El norte de la isla tiene lo que las familias necesitan: agua calmada, profundidad gradual, infraestructura completa. **Canasvieiras** es el polo histórico del turismo argentino en Floripa. El agua llega a 26°C en febrero, es transparente y queda de rodillas a 50 metros de la orilla.
 
@@ -294,6 +339,7 @@ El norte de la isla tiene lo que las familias necesitan: agua calmada, profundid
 ---
 
 ## Si viajás buscando lo auténtico: Barra da Lagoa y Armação
+![Barra da Lagoa, Florianópolis — canales y pescadores en el sur de la isla](${IMGS.barra})
 
 **Barra da Lagoa** tiene lo que los viajeros con más viajes a la espalda suelen buscar: una identidad propia que el turismo todavía no borró. Canales, puentes de madera, botes de pesca, senderos a pozas naturales.
 
@@ -302,6 +348,7 @@ El norte de la isla tiene lo que las familias necesitan: agua calmada, profundid
 ---
 
 ## Si viajás a conquistar el lugar más difícil: Lagoinha do Leste
+![Lagoinha do Leste, Florianópolis — la playa más remota de la isla, solo accesible a pie](${IMGS.lagoinha})
 
 La promesa: la playa más bonita de Floripa, sin discusión para la mayoría de los que la conocen.
 
