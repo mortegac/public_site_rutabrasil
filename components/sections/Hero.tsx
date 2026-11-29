@@ -11,17 +11,10 @@ export default function Hero({ children }: { children?: ReactNode }) {
       className="relative bg-brand text-white"
       aria-labelledby="hero-title"
     >
-      {/* Trip planner form slot — renders above main hero content */}
-      {children && (
-        <div className="relative z-10 max-w-[1440px] mx-auto px-[5%] pt-[160px] pb-2">
-          {children}
-        </div>
-      )}
-
       {/* Content wrapper — identical to other sections: max-w-[1440px] mx-auto */}
       <div className="max-w-[1440px] mx-auto flex min-h-[570px]">
         {/* Green text panel: left half, pl-[10%] = 5% of full content width → aligns with px-[5%] below */}
-        <div className={`w-full md:w-1/2 flex flex-col justify-center pl-[10%] pr-10 ${children ? 'pt-10' : 'pt-[150px]'} pb-20`}>
+        <div className="w-full md:w-1/2 flex flex-col justify-center pl-[10%] pr-10 pt-[150px] pb-20">
           <Eyebrow onDark>Brasil sin rodeos · Tu guía en español</Eyebrow>
           <Heading as="h1" id="hero-title" onDark className="mb-6">
             Brasil te espera.{" "}
@@ -41,6 +34,13 @@ export default function Hero({ children }: { children?: ReactNode }) {
           </div>
         </div>
       </div>
+
+      {/* Trip planner form slot — centered below hero content */}
+      {children && (
+        <div className="relative z-10 max-w-[1440px] mx-auto px-[5%] pb-12">
+          {children}
+        </div>
+      )}
 
       {/* Image: absolute, from 50vw to right viewport edge — always fills right half regardless of max-width */}
       <figure

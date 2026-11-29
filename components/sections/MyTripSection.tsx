@@ -9,8 +9,9 @@ const featureLinks = [
 
 export default function MyTripSection() {
   return (
-    <section id="mi-viaje" className="bg-brand py-16 px-[5%]">
-      <div className="max-w-[1440px] mx-auto flex flex-col md:flex-row gap-12 items-center">
+    <section id="mi-viaje" className="bg-cream py-16 px-[5%]">
+      <div className="max-w-[1440px] mx-auto">
+      <div className="bg-brand rounded-3xl px-[8%] py-14 flex flex-col md:flex-row gap-12 items-center">
 
         {/* LEFT COLUMN */}
         <div className="flex-1">
@@ -56,6 +57,7 @@ export default function MyTripSection() {
           </div>
         </div>
 
+      </div>
       </div>
     </section>
   );

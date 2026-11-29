@@ -141,9 +141,9 @@ export default function SolutionsSection() {
   return (
     <section>
       {/* PART A — Tu viaje desde Chile banner */}
-      <div className="bg-[#e8f3ee]">
+      <div className="bg-[#fffdf8]">
         <div className="max-w-[1440px] mx-auto px-[5%] pt-8 pb-4">
-          <div className="w-full rounded-2xl px-8 py-5 flex flex-col sm:flex-row items-start sm:items-center justify-between gap-4">
+          <div className="w-full bg-[#e8f3ee] rounded-2xl px-8 py-5 flex flex-col sm:flex-row items-start sm:items-center justify-between gap-4">
             <div>
               <p className="font-heading font-bold text-ink text-lg">Tu viaje desde Chile</p>
               <p className="text-muted text-sm mt-1">
