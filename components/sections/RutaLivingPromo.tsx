@@ -26,8 +26,8 @@ export default function RutaLivingPromo() {
 
           <div className="flex-1 self-stretch min-h-[240px] relative hidden md:block">
             <Image
-              src="https://picsum.photos/seed/florianopolis-aerial/800/500"
-              alt="Vista aérea de Brasil"
+              src="/images/floripa-15.jpg"
+              alt="Vista aérea de Florianópolis"
               fill
               className="object-cover"
             />

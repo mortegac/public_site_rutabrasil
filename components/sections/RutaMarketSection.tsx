@@ -1,6 +1,13 @@
 import Image from "next/image";
 
-const experiences = [
+const experiences: {
+  tag: string;
+  title: string;
+  desc: string;
+  seed: string;
+  image?: string;
+  href: string;
+}[] = [
   {
     tag: "ACTIVIDADES",
     title: "Piscinas naturales",
@@ -13,6 +20,7 @@ const experiences = [
     title: "Explora la isla",
     desc: "Descubre opciones de recorridos.",
     seed: "isla-brasil",
+    image: "/images/floripa-07.webp",
     href: "#herramientas",
   },
   {
@@ -52,7 +60,7 @@ export default function RutaMarketSection() {
               className="bg-white rounded-2xl overflow-hidden border border-gray-100 hover:shadow-md transition-shadow"
             >
               <Image
-                src={`https://picsum.photos/seed/${experience.seed}/800/450`}
+                src={experience.image ?? `https://picsum.photos/seed/${experience.seed}/800/450`}
                 alt={experience.title}
                 width={800}
                 height={450}

@@ -1,7 +1,14 @@
 import Image from "next/image";
 import Link from "next/link";
 
-const articles = [
+const articles: {
+  tag: string;
+  title: string;
+  desc: string;
+  seed: string;
+  image?: string;
+  href: string;
+}[] = [
   {
     tag: "TEMPORADAS",
     title: "Maragogi: cuándo viajar",
@@ -14,6 +21,7 @@ const articles = [
     title: "Florianópolis por primera vez",
     desc: "Consejos para organizar tu estadía.",
     seed: "floripa-first",
+    image: "/images/floripa-04.jpg",
     href: "/blog",
   },
   {
@@ -56,7 +64,7 @@ export default function BlogPreviewSection() {
               className="bg-white rounded-2xl overflow-hidden border border-gray-100 hover:shadow-md transition-shadow"
             >
               <Image
-                src={`https://picsum.photos/seed/${article.seed}/800/450`}
+                src={article.image ?? `https://picsum.photos/seed/${article.seed}/800/450`}
                 alt={article.title}
                 width={800}
                 height={450}
