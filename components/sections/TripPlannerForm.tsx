@@ -23,7 +23,7 @@ export default function TripPlannerForm() {
   return (
     <form
       onSubmit={handleSubmit}
-      className="bg-white rounded-2xl shadow-lg px-6 py-5 flex flex-col md:flex-row md:items-end gap-4"
+      className="bg-white rounded-2xl shadow-[0_25px_50px_-12px_rgba(6,78,59,0.35),0_8px_20px_-6px_rgba(0,0,0,0.12)] border-2 border-gray-400/60 px-6 py-5 flex flex-col md:flex-row md:items-end gap-4"
       aria-label="Planificador de viaje"
     >
       {/* Origen */}

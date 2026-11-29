@@ -1,21 +1,3 @@
-'use client';
-
-import { useState } from 'react';
-
-const ORIGINS = [
-  'Argentina',
-  'Chile',
-  'Uruguay',
-  'Paraguay',
-  'Bolivia',
-  'Perú',
-  'Colombia',
-  'Ecuador',
-  'Venezuela',
-  'México',
-  'España',
-];
-
 const TOOLS = [
   {
     product: 'RutaBudget',
@@ -136,38 +118,10 @@ function ToolIcon({ icon }: { icon: string }) {
 }
 
 export default function SolutionsSection() {
-  const [origin, setOrigin] = useState('Chile');
-
   return (
     <section>
-      {/* PART A — Tu viaje desde Chile banner */}
-      <div className="bg-[#fffdf8]">
-        <div className="max-w-[1440px] mx-auto px-[5%] pt-8 pb-4">
-          <div className="w-full bg-[#e8f3ee] rounded-2xl px-8 py-5 flex flex-col sm:flex-row items-start sm:items-center justify-between gap-4">
-            <div>
-              <p className="font-heading font-bold text-ink text-lg">Tu viaje desde Chile</p>
-              <p className="text-muted text-sm mt-1">
-                Organiza tu presupuesto, vuelos y documentación según tu país.
-              </p>
-            </div>
-            <div className="flex flex-col gap-1 sm:items-end">
-              <span className="text-xs text-muted uppercase tracking-wide">Mercado de origen</span>
-              <select
-                value={origin}
-                onChange={(e) => setOrigin(e.target.value)}
-                className="border border-gray-200 rounded-lg px-3 py-2 text-sm text-ink bg-white focus:outline-none focus:ring-2 focus:ring-teal-500"
-              >
-                {ORIGINS.map((o) => (
-                  <option key={o} value={o}>{o}</option>
-                ))}
-              </select>
-            </div>
-          </div>
-        </div>
-      </div>
-
-      {/* PART B — Tools grid */}
-      <div className="bg-[#fffdf8]">
+      {/* Tools grid */}
+      <div className="bg-white md:pt-[122px]">
         <div className="max-w-[1440px] mx-auto px-[5%] py-16">
           {/* Header row */}
           <div className="flex items-end justify-between gap-8 mb-10">
