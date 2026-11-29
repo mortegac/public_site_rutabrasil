@@ -5,11 +5,11 @@ import Image from "next/image";
 import Link from "next/link";
 
 const NAV_LINKS = [
-  { label: "Destinos", href: "/#destinos" },
-  { label: "Rutas", href: "/#rutas" },
-  { label: "Presupuesto", href: "/#presupuesto" },
-  { label: "Vivir en Brasil", href: "/#vivir-en-brasil" },
-  { label: "Blog", href: "/blog" },
+  { label: "Destinos",       href: "/#destinos" },
+  { label: "Herramientas",   href: "/#herramientas" },
+  { label: "Guías",          href: "/#guias" },
+  { label: "Vivir en Brasil",href: "/#vivir-en-brasil" },
+  { label: "Blog",           href: "/blog" },
 ];
 
 const LANGS: Record<string, string> = { es: "Español", pt: "Português", en: "English" };
@@ -212,10 +212,10 @@ export default function Navbar() {
 
             {/* CTA */}
             <Link
-              href="#plan"
-              className="hidden sm:inline-flex items-center gap-1 bg-gold text-brand font-bold text-[14px] px-5 py-[11px] rounded-full hover:opacity-90 transition-opacity"
+              href="#mi-viaje"
+              className="hidden sm:inline-flex items-center gap-1 bg-brand text-white font-bold text-[14px] px-5 py-[11px] rounded-full hover:opacity-90 transition-opacity"
             >
-              Planifica tu viaje ↗
+              Mi viaje →
             </Link>
 
             {/* Mobile hamburger */}
@@ -247,11 +247,11 @@ export default function Navbar() {
               ))}
             </ul>
             <Link
-              href="#plan"
-              className="mt-3 flex items-center justify-center bg-gold text-brand font-bold text-[14px] px-5 py-3 rounded-full hover:opacity-90 transition-opacity"
+              href="#mi-viaje"
+              className="mt-3 flex items-center justify-center bg-brand text-white font-bold text-[14px] px-5 py-3 rounded-full hover:opacity-90 transition-opacity"
               onClick={() => setMobileOpen(false)}
             >
-              Planifica tu viaje ↗
+              Mi viaje →
             </Link>
           </div>
         )}
