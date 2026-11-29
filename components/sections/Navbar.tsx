@@ -97,7 +97,7 @@ export default function Navbar() {
         >
           {/* Brand */}
           <Link
-            href="#inicio"
+            href="/"
             className="flex items-center gap-2 font-heading font-extrabold text-[20px] text-brand whitespace-nowrap"
             aria-label="rutabrasil.co — inicio"
           >

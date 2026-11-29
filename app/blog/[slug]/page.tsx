@@ -3,6 +3,7 @@ import Link from "next/link";
 import { notFound } from "next/navigation";
 import type { Metadata } from "next";
 import { BLOG_POSTS, getPostBySlug, getRelatedPosts, type BlogPost } from "@/lib/posts";
+import Navbar from "@/components/sections/Navbar";
 
 /* ══════════════════════════════════════════════
    STATIC PARAMS
@@ -325,6 +326,8 @@ export default async function BlogPostPage({
 
   return (
     <main className="min-h-screen bg-cream">
+      <Navbar />
+
       {/* ── Hero section — split layout matching home hero ── */}
       <header className="relative bg-brand text-white overflow-hidden">
         <div className="max-w-[1440px] mx-auto flex min-h-[520px]">
@@ -419,6 +422,25 @@ export default async function BlogPostPage({
             </div>
           </section>
         )}
+
+        {/* ── Author block ── */}
+        <div className="mt-16 pt-8 border-t border-sand flex items-center gap-4">
+          <div className="w-14 h-14 rounded-full overflow-hidden shrink-0">
+            <Image
+              src="/manu-avatar.jpg"
+              alt="Manu"
+              width={56}
+              height={56}
+              className="rounded-full object-cover w-full h-full"
+            />
+          </div>
+          <div>
+            <p className="font-bold text-ink text-base leading-tight">Manu</p>
+            <p className="text-muted text-sm leading-snug mt-0.5">
+              Viajero y escritor apasionado por la cultura Brasileña
+            </p>
+          </div>
+        </div>
       </article>
 
       {/* ── Related posts ── */}
