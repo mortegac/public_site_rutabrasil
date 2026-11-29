@@ -5,10 +5,11 @@ import Image from "next/image";
 import Link from "next/link";
 
 const NAV_LINKS = [
-  { label: "Destinos", href: "#destinos" },
-  { label: "Rutas", href: "#rutas" },
-  { label: "Presupuesto", href: "#presupuesto" },
-  { label: "Vivir en Brasil", href: "#vivir-en-brasil" },
+  { label: "Destinos", href: "/#destinos" },
+  { label: "Rutas", href: "/#rutas" },
+  { label: "Presupuesto", href: "/#presupuesto" },
+  { label: "Vivir en Brasil", href: "/#vivir-en-brasil" },
+  { label: "Blog", href: "/blog" },
 ];
 
 const LANGS: Record<string, string> = { es: "Español", pt: "Português", en: "English" };
