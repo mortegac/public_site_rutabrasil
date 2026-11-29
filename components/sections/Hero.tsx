@@ -55,9 +55,9 @@ export default function Hero({ children }: { children?: ReactNode }) {
         </figure>
       </div>
 
-      {/* Form slot — below both columns, full content width, dark green padding around */}
+      {/* Form slot — inside hero at bottom, card floats on dark green */}
       {children && (
-        <div className="relative z-10 max-w-[1440px] mx-auto px-[5%] pb-10 pt-2">
+        <div className="relative z-10 max-w-[1440px] mx-auto px-[5%] pt-8 pb-5">
           {children}
         </div>
       )}
