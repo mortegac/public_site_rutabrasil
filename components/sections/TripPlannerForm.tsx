@@ -1,0 +1,97 @@
+'use client';
+
+import { useState } from 'react';
+import { ALL_DESTINATIONS } from '@/lib/destinations';
+
+const ORIGINS = [
+  'Argentina', 'Chile', 'Uruguay', 'Paraguay', 'Bolivia',
+  'Perú', 'Colombia', 'Ecuador', 'Venezuela', 'México',
+  'España', 'Otro',
+];
+
+export default function TripPlannerForm() {
+  const [origin, setOrigin] = useState('Chile');
+  const [destination, setDestination] = useState('maragogi');
+  const [days, setDays] = useState(7);
+
+  function handleSubmit(e: React.FormEvent) {
+    e.preventDefault();
+    // ponytail: wire to planner route when backend is ready
+    window.location.href = `#planificar?desde=${encodeURIComponent(origin)}&destino=${destination}&dias=${days}`;
+  }
+
+  return (
+    <form
+      onSubmit={handleSubmit}
+      className="bg-white rounded-2xl shadow-lg px-6 py-5 flex flex-col md:flex-row md:items-end gap-4"
+      aria-label="Planificador de viaje"
+    >
+      {/* Origen */}
+      <div className="flex-1 min-w-0">
+        <label
+          htmlFor="trip-origin"
+          className="block text-xs font-semibold text-muted uppercase tracking-wide mb-1.5"
+        >
+          ¿Desde dónde viajas?
+        </label>
+        <select
+          id="trip-origin"
+          value={origin}
+          onChange={e => setOrigin(e.target.value)}
+          className="w-full border border-gray-200 rounded-lg px-3 py-2.5 text-ink bg-white text-sm focus:outline-none focus:ring-2 focus:ring-teal appearance-none cursor-pointer"
+        >
+          {ORIGINS.map(o => (
+            <option key={o} value={o}>{o}</option>
+          ))}
+        </select>
+      </div>
+
+      {/* Destino */}
+      <div className="flex-1 min-w-0">
+        <label
+          htmlFor="trip-destination"
+          className="block text-xs font-semibold text-muted uppercase tracking-wide mb-1.5"
+        >
+          Destino
+        </label>
+        <select
+          id="trip-destination"
+          value={destination}
+          onChange={e => setDestination(e.target.value)}
+          className="w-full border border-gray-200 rounded-lg px-3 py-2.5 text-ink bg-white text-sm focus:outline-none focus:ring-2 focus:ring-teal appearance-none cursor-pointer"
+        >
+          {ALL_DESTINATIONS.map(d => (
+            <option key={d.slug} value={d.slug}>{d.name}</option>
+          ))}
+        </select>
+      </div>
+
+      {/* Duración */}
+      <div className="w-full md:w-44 shrink-0">
+        <label
+          htmlFor="trip-days"
+          className="block text-xs font-semibold text-muted uppercase tracking-wide mb-1.5"
+        >
+          Duración (días)
+        </label>
+        <input
+          id="trip-days"
+          type="number"
+          min={1}
+          max={60}
+          value={days}
+          onChange={e => setDays(Math.max(1, Number(e.target.value)))}
+          className="w-full border border-gray-200 rounded-lg px-3 py-2.5 text-ink text-sm focus:outline-none focus:ring-2 focus:ring-teal"
+        />
+      </div>
+
+      {/* CTA */}
+      <button
+        type="submit"
+        className="shrink-0 bg-brand text-white font-semibold rounded-xl px-7 py-3 hover:bg-brand-dark transition-colors whitespace-nowrap text-sm cursor-pointer"
+      >
+        Planificar gratis →
+      </button>
+    </form>
+  );
+}

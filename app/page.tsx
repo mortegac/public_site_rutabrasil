@@ -1,4 +1,5 @@
 import Navbar from "@/components/sections/Navbar";
+import TripPlannerForm from "@/components/sections/TripPlannerForm";
 import Hero from "@/components/sections/Hero";
 import Features from "@/components/sections/Features";
 import FeaturedDestinations from "@/components/sections/FeaturedDestinations";
@@ -18,7 +19,9 @@ export default function Home() {
     <>
       <Navbar />
       <main>
-        <Hero />
+        <Hero>
+          <TripPlannerForm />
+        </Hero>
         <Features />
         <FeaturedDestinations />
         <Editorial />
