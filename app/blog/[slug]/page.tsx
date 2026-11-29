@@ -4,6 +4,7 @@ import { notFound } from "next/navigation";
 import type { Metadata } from "next";
 import { BLOG_POSTS, getPostBySlug, getRelatedPosts, type BlogPost } from "@/lib/posts";
 import Navbar from "@/components/sections/Navbar";
+import Footer from "@/components/sections/Footer";
 
 /* ══════════════════════════════════════════════
    STATIC PARAMS
@@ -459,6 +460,8 @@ export default async function BlogPostPage({
           </div>
         </section>
       )}
+
+      <Footer />
     </main>
   );
 }

@@ -5,32 +5,32 @@ const COLS = [
   {
     title: "Destinos",
     links: [
-      { label: "Nordeste", href: "#destinos" },
-      { label: "Sudeste", href: "#destinos" },
-      { label: "Sul", href: "#destinos" },
-      { label: "Centro-Oeste", href: "#destinos" },
-      { label: "Amazonia", href: "#destinos" },
-      { label: "Todos los destinos", href: "#destinos" },
+      { label: "Nordeste", href: "/#destinos" },
+      { label: "Sudeste", href: "/#destinos" },
+      { label: "Sul", href: "/#destinos" },
+      { label: "Centro-Oeste", href: "/#destinos" },
+      { label: "Amazonia", href: "/#destinos" },
+      { label: "Todos los destinos", href: "/#destinos" },
     ],
   },
   {
     title: "La guía",
     links: [
-      { label: "Rutas probadas", href: "#rutas" },
-      { label: "Presupuestos", href: "#presupuesto" },
-      { label: "Logística", href: "#logistica" },
-      { label: "Vivir en Brasil", href: "#vivir-en-brasil" },
+      { label: "Rutas probadas", href: "/#rutas" },
+      { label: "Presupuestos", href: "/#presupuesto" },
+      { label: "Logística", href: "/#logistica" },
+      { label: "Vivir en Brasil", href: "/#vivir-en-brasil" },
       { label: "Mapa interactivo", href: "https://www.google.com/maps/search/?api=1&query=Brasil", external: true },
     ],
   },
   {
     title: "Recursos",
     links: [
-      { label: "Pix para extranjeros", href: "#preguntas" },
+      { label: "Pix para extranjeros", href: "/#preguntas" },
       { label: "Cómo sacar el CPF", href: "https://www.gov.br/pt-br/servicos/inscrever-no-cpf", external: true },
-      { label: "Apps esenciales", href: "#preguntas" },
-      { label: "Visas y residencia", href: "#vivir-en-brasil" },
-      { label: "Costo de vida", href: "#vivir-en-brasil" },
+      { label: "Apps esenciales", href: "/#preguntas" },
+      { label: "Visas y residencia", href: "/#vivir-en-brasil" },
+      { label: "Costo de vida", href: "/#vivir-en-brasil" },
     ],
   },
 ];
@@ -51,7 +51,7 @@ export default function Footer() {
         >
           {/* Brand */}
           <div className="flex flex-col items-start gap-3">
-            <Link href="#inicio" aria-label="rutabrasil.co, inicio">
+            <Link href="/" aria-label="rutabrasil.co, inicio">
               <Image
                 src="/logo.png"
                 alt="Tucán y ruta aérea de rutabrasil.co"
@@ -61,7 +61,7 @@ export default function Footer() {
               />
             </Link>
             <Link
-              href="#inicio"
+              href="/"
               className="font-heading font-bold text-[29px] leading-tight tracking-[-1.3px] text-white hover:opacity-90"
             >
               rutabrasil<span style={{ color: "#FFC928" }}>.co</span>
@@ -116,7 +116,7 @@ export default function Footer() {
               Español
             </span>
             <Link
-              href="#inicio"
+              href="#"
               className="font-bold hover:opacity-80 transition-opacity"
               style={{ color: "#FFC928" }}
             >
