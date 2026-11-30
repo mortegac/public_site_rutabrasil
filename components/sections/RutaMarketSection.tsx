@@ -37,7 +37,7 @@ export default function RutaMarketSection() {
     <section id="herramientas" className="bg-cream py-16 px-[5%]">
       <div className="max-w-[1440px] mx-auto">
 
-        <div className="flex items-start justify-between gap-8 mb-10">
+        <div className="flex flex-col md:flex-row md:items-start md:justify-between gap-4 md:gap-8 mb-10">
           <div>
             <p className="text-teal text-xs font-bold tracking-widest uppercase mb-3">
               RUTAMARKET
@@ -47,7 +47,7 @@ export default function RutaMarketSection() {
             </h2>
           </div>
           <div>
-            <p className="text-muted text-sm max-w-xs">
+            <p className="text-muted text-sm md:max-w-xs">
               Solicita información sobre actividades y traslados. Red de proveedores en desarrollo.
             </p>
           </div>
@@ -76,7 +76,7 @@ export default function RutaMarketSection() {
                 <p className="text-muted text-sm mb-5">{experience.desc}</p>
                 <a
                   href={experience.href}
-                  className="inline-block border border-gray-300 rounded-full px-5 py-2 text-sm font-semibold text-ink hover:border-brand hover:text-brand transition-colors"
+                  className="block text-center md:inline-block md:w-auto border border-gray-300 rounded-full px-5 py-2.5 text-sm font-semibold text-ink hover:border-brand hover:text-brand transition-colors"
                 >
                   Conocer más →
                 </a>

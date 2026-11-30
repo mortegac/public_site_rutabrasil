@@ -39,7 +39,7 @@ export default function BlogPreviewSection() {
       <div className="max-w-[1440px] mx-auto">
 
         {/* Header */}
-        <div className="flex items-end justify-between gap-8 mb-10">
+        <div className="flex flex-col md:flex-row md:items-end md:justify-between gap-4 md:gap-8 mb-10">
           <div>
             <p className="text-teal text-xs font-bold tracking-widest uppercase mb-3">
               LA REVISTA DE RUTABRASIL.CO
@@ -50,7 +50,7 @@ export default function BlogPreviewSection() {
           </div>
           <Link
             href="/blog"
-            className="border border-gray-300 rounded-full px-6 py-3 text-sm font-semibold text-ink hover:border-brand hover:text-brand transition-colors"
+            className="self-start border border-gray-300 rounded-full px-6 py-3 text-sm font-semibold text-ink hover:border-brand hover:text-brand transition-colors"
           >
             Visitar blog →
           </Link>
@@ -80,7 +80,7 @@ export default function BlogPreviewSection() {
                 <p className="text-muted text-sm mb-5">{article.desc}</p>
                 <Link
                   href={article.href}
-                  className="inline-block border border-gray-300 rounded-full px-5 py-2 text-sm font-semibold text-ink hover:border-brand hover:text-brand transition-colors"
+                  className="block text-center md:inline-block md:w-auto border border-gray-300 rounded-full px-5 py-2.5 text-sm font-semibold text-ink hover:border-brand hover:text-brand transition-colors"
                 >
                   Conocer más →
                 </Link>

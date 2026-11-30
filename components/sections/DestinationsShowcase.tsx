@@ -29,7 +29,7 @@ export default function DestinationsShowcase() {
   return (
     <section id="destinos" className="bg-cream py-16 px-[5%]">
       <div className="max-w-[1440px] mx-auto">
-        <div className="flex items-end justify-between gap-8 mb-10">
+        <div className="flex flex-col md:flex-row md:items-end md:justify-between gap-4 md:gap-8 mb-10">
           <div>
             <p className="text-teal text-xs font-bold tracking-widest uppercase mb-3">
               EXPLORA BRASIL
@@ -38,7 +38,7 @@ export default function DestinationsShowcase() {
               Destinos que enamoran.
             </h2>
           </div>
-          <p className="text-muted text-sm text-right max-w-xs">
+          <p className="text-muted text-sm md:text-right md:max-w-xs">
             Encuentra inspiración para tu próxima ruta.
           </p>
         </div>

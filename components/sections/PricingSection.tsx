@@ -46,7 +46,7 @@ export default function PricingSection() {
       <div className="max-w-[1440px] mx-auto">
 
         {/* Header */}
-        <div className="flex items-start justify-between gap-8 mb-10">
+        <div className="flex flex-col md:flex-row md:items-start md:justify-between gap-4 md:gap-8 mb-10">
           <div>
             <p className="text-teal text-xs font-bold tracking-widest uppercase mb-3">
               PLANES POR VIAJE
@@ -55,7 +55,7 @@ export default function PricingSection() {
               Elige cómo quieres viajar.
             </h2>
           </div>
-          <p className="text-muted text-sm max-w-xs">
+          <p className="text-muted text-sm md:max-w-xs">
             Precios propuestos para validar el servicio. Sin suscripción mensual al viajero.
           </p>
         </div>

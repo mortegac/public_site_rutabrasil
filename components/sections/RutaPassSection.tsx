@@ -23,7 +23,7 @@ export default function RutaPassSection() {
     <section id="guias" className="bg-cream py-16 px-[5%]">
       <div className="max-w-[1440px] mx-auto">
 
-        <div className="flex items-start justify-between gap-8 mb-10">
+        <div className="flex flex-col md:flex-row md:items-start md:justify-between gap-4 md:gap-8 mb-10">
           <div>
             <p className="text-teal text-xs font-bold tracking-widest uppercase mb-3">
               RUTAPASS · GUÍAS DIGITALES
@@ -32,7 +32,7 @@ export default function RutaPassSection() {
               Viaja con todo preparado.
             </h2>
           </div>
-          <p className="text-muted text-sm max-w-xs">
+          <p className="text-muted text-sm md:max-w-xs">
             Mapas, frases en portugués, listas de viaje y recomendaciones en un solo kit.
           </p>
         </div>
