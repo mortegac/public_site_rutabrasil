@@ -25,7 +25,7 @@ export default function MyTripSection() {
             Organiza tu ruta, controla tus gastos y descubre experiencias. Tu espacio personal para viajar con mayor confianza.
           </p>
           <a
-            href="#"
+            href="/planner"
             className="bg-gold text-brand font-bold px-7 py-3 rounded-full hover:opacity-90 transition-opacity inline-block"
           >
             Comienza a planificar →

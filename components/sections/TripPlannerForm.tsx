@@ -16,8 +16,22 @@ export default function TripPlannerForm() {
 
   function handleSubmit(e: React.FormEvent) {
     e.preventDefault();
-    // ponytail: wire to planner route when backend is ready
-    window.location.href = `#planificar?desde=${encodeURIComponent(origin)}&destino=${destination}&dias=${days}`;
+    // Pre-seed the planner's saved state so it opens with these choices
+    const PLANNER_COUNTRIES = ['Chile', 'Argentina', 'Uruguay', 'Paraguay', 'Perú', 'Colombia', 'México'];
+    const PLANNER_DESTINATIONS = ['Maragogi', 'Porto de Galinhas', 'Florianópolis', 'Río de Janeiro', 'Búzios'];
+    const destName = ALL_DESTINATIONS.find(d => d.slug === destination)?.name ?? '';
+    try {
+      const prev = JSON.parse(localStorage.getItem('ruta-explorador-v1') ?? '{}');
+      if (!prev.created) {
+        localStorage.setItem('ruta-explorador-v1', JSON.stringify({
+          ...prev,
+          country: PLANNER_COUNTRIES.includes(origin) ? origin : 'Otro país',
+          destination: PLANNER_DESTINATIONS.includes(destName) ? destName : 'Aún no lo sé',
+          days,
+        }));
+      }
+    } catch { /* corrupt storage — planner will use its defaults */ }
+    window.location.href = '/planner';
   }
 
   return (
