@@ -12,6 +12,10 @@ npm run lint     # ESLint
 
 There are no tests. TypeScript errors surface via `npm run build` — always run it after changes.
 
+## Agents & Skills
+
+**ALWAYS use agents and /skills.** For every task, pick the most suitable skill/agent for the job — e.g. `frontend-design` for UI/UX work, `code-reviewer` after writing code, `planner` for complex features, `build-error-resolver` when builds fail, `security-reviewer` for sensitive code. Launch independent agents in parallel.
+
 ## ⚠️ CRITICAL — AWS Deployment
 
 **NEVER deploy to any AWS account other than `rutabrasil`.**
