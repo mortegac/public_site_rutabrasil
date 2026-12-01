@@ -69,14 +69,14 @@ export const BLOG_POSTS: BlogPost[] = [
 
 Hay ciudades que te enamoran despacio y ciudades que te agarran del cuello desde el avión. Florianópolis es de las segundas. Mientras desciendes sobre el aeropuerto Hercílio Luz ves el puente colgante más grande de Brasil cruzando la bahía, el Atlántico de un lado, una laguna de agua salada del otro, y una isla entera que parece diseñada por alguien que no pudo decidir si quería hacer una ciudad o un parque nacional. Y eligió las dos cosas.
 
-Los florianopolitanos la llaman *Ilha da Magia* — la Isla de la Magia — y no es marketing turístico. Es que el lugar genuinamente te desorienta. En menos de 30 minutos de auto podés pasar de una aldea colonial azoriana del siglo XVIII a una playa con olas para campeonatos mundiales de surf, de ahí a un restaurante con ostras recién sacadas del mar, y cerrar la noche en un bar a la orilla de una laguna escuchando samba en vivo.
+Los florianopolitanos la llaman *Ilha da Magia* — la Isla de la Magia — y no es marketing turístico. Es que el lugar genuinamente te desorienta. En menos de 30 minutos de auto puedes pasar de una aldea colonial azoriana del siglo XVIII a una playa con olas para campeonatos mundiales de surf, de ahí a un restaurante con ostras recién sacadas del mar, y cerrar la noche en un bar a la orilla de una laguna escuchando samba en vivo.
 
 ## El número que lo dice todo
 ![Canasvieiras, Florianópolis — aguas transparentes de la bahía norte](${IMGS.canasvieiras})
 
 42 playas en 675 kilómetros cuadrados. No hay otra ciudad en Brasil que concentre tanta diversidad costera en tan poco espacio. Playas de agua mansa para familias, rompientes para surfistas serios, calas sin infraestructura a las que solo se llega caminando una hora por selva, playas de dunas donde puedes hacer sandboarding, playas en bahías abrigadas donde el agua llega a 26 grados en febrero.
 
-La clave está en saber cuál querés, porque ir a Floripa y quedarse en la primera playa que encontrás es como ir a París y no salir del aeropuerto.
+La clave está en saber cuál quieres, porque ir a Floripa y quedarse en la primera playa que encuentras es como ir a París y no salir del aeropuerto.
 
 ## El vibe
 ![Lagoa da Conceição — el corazón social de la isla](${LOCAL.lagoaSection})
@@ -87,9 +87,9 @@ El ritmo es de surf, açaí y caipirinhas. La Lagoa da Conceição es el corazó
 
 ## Cuándo ir (esto es importante)
 
-La respuesta correcta no es "en verano". La respuesta correcta es: **depende de lo que querés vivir**.
+La respuesta correcta no es "en verano". La respuesta correcta es: **depende de lo que quieres vivir**.
 
-**Diciembre–Febrero**: el agua está a 25-26°C, las playas están vivas, la vida nocturna en Jurerê y la Lagoa llega a su punto más intenso. También es cuando la isla recibe cientos de miles de turistas del Cono Sur al mismo tiempo, la SC-401 registró 136.000 vehículos en un solo día el 1° de enero de 2026, y los precios se duplican. Si vas en enero, reservá todo con 3 a 6 meses de anticipación.
+**Diciembre–Febrero**: el agua está a 25-26°C, las playas están vivas, la vida nocturna en Jurerê y la Lagoa llega a su punto más intenso. También es cuando la isla recibe cientos de miles de turistas del Cono Sur al mismo tiempo, la SC-401 registró 136.000 vehículos en un solo día el 1° de enero de 2026, y los precios se duplican. Si vas en enero, reserva todo con 3 a 6 meses de anticipación.
 
 **Marzo–Abril**: este es el sweet spot que nadie te dice. El agua sigue caliente (22-24°C), las multitudes se van, los precios bajan 30-50%, el tráfico vuelve a la normalidad y los locales recuperan sus playas.
 
@@ -174,7 +174,7 @@ Los precios son notablemente más bajos que en las zonas de moda, la comida es b
 ## 6. Las Dunas de Joaquina — Sandboarding incluido
 ![Sandboarding en las dunas de Joaquina, Florianópolis](${LOCAL.sandboard})
 
-Praia da Joaquina tiene tres cosas que justifican el viaje: olas para campeonato mundial de surf (la WSL la usó como sede de competencias), dunas de arena que suben varios metros sobre el nivel de la playa, y la opción de alquilar una tabla de sandboarding y bajar esas dunas a toda velocidad. Uno de los pocos lugares del mundo donde podés surfear el mar y la arena en el mismo día.
+Praia da Joaquina tiene tres cosas que justifican el viaje: olas para campeonato mundial de surf (la WSL la usó como sede de competencias), dunas de arena que suben varios metros sobre el nivel de la playa, y la opción de alquilar una tabla de sandboarding y bajar esas dunas a toda velocidad. Uno de los pocos lugares del mundo donde puedes surfear el mar y la arena en el mismo día.
 
 ---
 
@@ -188,7 +188,7 @@ A 15 kilómetros al norte del centro, sobre la Baía Norte, está este pequeño 
 ## 8. Ilha do Campeche — Agua de Caribe en el Atlántico Sur
 ![Praia do Campeche, Florianópolis — aguas turquesas y arena blanca](${IMGS.campeche})
 
-Hay que tomar una lancha desde Praia do Campeche (20 minutos). Lo que encontrás del otro lado es una reserva ecológica con agua turquesa que parece Caribe, arena blanca, petroglifos de la cultura Guaraní de más de 2.000 años, y un número limitado de visitantes diarios para preservar el ecosistema.
+Hay que tomar una lancha desde Praia do Campeche (20 minutos). Lo que encuentras del otro lado es una reserva ecológica con agua turquesa que parece Caribe, arena blanca, petroglifos de la cultura Guaraní de más de 2.000 años, y un número limitado de visitantes diarios para preservar el ecosistema.
 
 ---
 
@@ -210,7 +210,7 @@ A 235 metros sobre el nivel del mar, el Morro da Cruz es el mirador más alto de
     slug: "guia-practica-primera-vez-florianopolis",
     title: "Guía práctica para tu primera vez en Florianópolis",
     excerpt:
-      "Cómo llegar desde Buenos Aires, dónde quedarte según tu vibe y por qué sin auto estás medio perdido. Todo lo que necesitás saber antes de hacer la valija.",
+      "Cómo llegar desde Buenos Aires, dónde quedarte según tu vibe y por qué sin auto estás medio perdido. Todo lo que necesitas saber antes de hacer la maleta.",
     category: "Guías",
     readTime: 6,
     publishedAt: "2026-11-20",
@@ -232,9 +232,9 @@ Floripa es una de esas ciudades que se visita mejor cuando llegás sabiendo qué
 
 ### Desde Buenos Aires
 
-La opción más directa: vuelo a Florianópolis desde Aeroparque (AEP) o Ezeiza (EZE). Duración aproximada: 2 horas 30 minutos. Aerolíneas Argentinas y LATAM operan esta ruta; JetSMART tiene opciones low-cost. Precios en temporada baja: desde USD 130 ida. En enero: podés pagar USD 400–750 o más si comprás tarde.
+La opción más directa: vuelo a Florianópolis desde Aeroparque (AEP) o Ezeiza (EZE). Duración aproximada: 2 horas 30 minutos. Aerolíneas Argentinas y LATAM operan esta ruta; JetSMART tiene opciones low-cost. Precios en temporada baja: desde USD 130 ida. En enero: puedes pagar USD 400–750 o más si compras tarde.
 
-**En bus**: Flecha Bus desde Retiro conecta con Floripa, con trasbordo en la frontera Paso de los Libres–Uruguaiana. Duración: 27-30 horas. Costo: USD 75–170. Los buses de larga distancia en el sur de Brasil son cómodos (asientos reclinables, wifi, aire). Es una opción real si tenés tiempo.
+**En bus**: Flecha Bus desde Retiro conecta con Floripa, con trasbordo en la frontera Paso de los Libres–Uruguaiana. Duración: 27-30 horas. Costo: USD 75–170. Los buses de larga distancia en el sur de Brasil son cómodos (asientos reclinables, wifi, aire). Es una opción real si tienes tiempo.
 
 ### Desde Santiago de Chile
 
@@ -269,7 +269,7 @@ Este es el punto donde mucha gente se frustra si no viene preparada.
 
 **Uber y 99** funcionan bien en las zonas principales. Un viaje dentro de la isla cuesta USD 5–12. Es la solución ideal para las noches. En zona sur la disponibilidad cae notablemente.
 
-**Auto alquilado**: prácticamente obligatorio si querés explorar. Sin auto, el radio de acción queda muy limitado. El sistema de buses convierte un viaje de 30 minutos en uno de 90. Precio del alquiler: R$80–120 por día (~USD 15–25).
+**Auto alquilado**: prácticamente obligatorio si quieres explorar. Sin auto, el radio de acción queda muy limitado. El sistema de buses convierte un viaje de 30 minutos en uno de 90. Precio del alquiler: R$80–120 por día (~USD 15–25).
 
 **El tráfico de verano no es un mito**. La SC-401, la única arteria que conecta el centro con las playas del norte, registró 136.000 vehículos en un solo día el 1° de enero de 2026. En temporada, ir del centro a Canasvieiras puede tomar 1h30–2h. La regla de oro: salir antes de las 8am o después de las 20h.
 
@@ -290,7 +290,7 @@ Este es el punto donde mucha gente se frustra si no viene preparada.
 
 ## Tips que nadie te dice
 
-- **Las corrientes de Praia Mole y Joaquina son peligrosas.** No son playas para bañarse si no sabés leer las olas. Podés disfrutarlas perfectamente sin meterte al agua.
+- **Las corrientes de Praia Mole y Joaquina son peligrosas.** No son playas para bañarse si no sabes leer las olas. Puedes disfrutarlas perfectamente sin meterte al agua.
 - **Pix y tarjetas** funcionan en casi todos lados. Algunos lugares remotos del sur solo aceptan efectivo. Llevar siempre R$100–200 en billetes.
 - **El sol del mediodía en enero** es un tema serio: SPF 50, sombrero, hidratación. Las quemaduras en 20 minutos son reales y abundantes.
 - **La pousada típica florianopolitana** no es un hotel con recepción 24hs. Muchas son manejadas por familias. Coordinar llegada tarde con anticipación.`,
@@ -540,16 +540,16 @@ Florianópolis espera al final del camino. Con los papeles en orden y el trayect
     galleryImages: [IMGS.canasvieiras, IMGS.campeche, IMGS.armacao],
     body: `# El agua se ve perfecta. El Estado dice que no te metas: cómo leer el mapa de balneabilidad de Santa Catarina
 
-Imaginá esto: llegaste a Florianópolis, el agua está turquesa, hace 30 grados y la playa parece una postal. Lo que tus ojos no pueden ver es la concentración de *Escherichia coli* por cada 100 mililitros de esa agua. La bacteria no cambia el color del mar. No huele. Y es la diferencia entre unas vacaciones perfectas y tres días encerrado en el baño del hotel con gastroenteritis.
+Imagina esto: llegaste a Florianópolis, el agua está turquesa, hace 30 grados y la playa parece una postal. Lo que tus ojos no pueden ver es la concentración de *Escherichia coli* por cada 100 mililitros de esa agua. La bacteria no cambia el color del mar. No huele. Y es la diferencia entre unas vacaciones perfectas y tres días encerrado en el baño del hotel con gastroenteritis.
 
-La buena noticia: **no necesitás adivinarlo**. El gobierno de Santa Catarina analiza el agua de más de 230 puntos de la costa todas las semanas y publica los resultados gratis, en un mapa que cualquiera puede leer. Se llama **balneabilidade.ima.sc.gov.br** y debería ser la primera pestaña que abras antes de elegir playa.
+La buena noticia: **no necesitas adivinarlo**. El gobierno de Santa Catarina analiza el agua de más de 230 puntos de la costa todas las semanas y publica los resultados gratis, en un mapa que cualquiera puede leer. Se llama [balneabilidade.ima.sc.gov.br](https://balneabilidade.ima.sc.gov.br/) y debería ser la primera pestaña que abras antes de elegir playa.
 
 El problema es que casi ningún turista extranjero la conoce. Y los que la encuentran, no siempre saben interpretarla. Esta guía resuelve las dos cosas.
 
-## Qué es y por qué podés confiar en ella
+## Qué es y por qué puedes confiar en ella
 ![Canasvieiras — bahía norte de Florianópolis](${IMGS.canasvieiras})
 
-La página la mantiene el **IMA (Instituto do Meio Ambiente de Santa Catarina)**, el organismo ambiental oficial del estado. No es una app de reseñas ni un ranking de influencers: son análisis de laboratorio sobre muestras de agua reales, con una metodología que el estado aplica hace más de 40 años.
+La página la mantiene el [IMA (Instituto do Meio Ambiente de Santa Catarina)](https://www.ima.sc.gov.br/), el organismo ambiental oficial del estado. No es una app de reseñas ni un ranking de influencers: son análisis de laboratorio sobre muestras de agua reales, con una metodología que el estado aplica hace más de 40 años.
 
 Los números del programa:
 
@@ -560,28 +560,28 @@ Los números del programa:
 
 En otras palabras: cuando el mapa dice que una playa no está apta, no es una opinión. Es un cultivo de laboratorio.
 
-## Los tres colores que tenés que conocer
+## Los tres colores que tienes que conocer
 
 Todo el sistema se reduce a una bandera por punto de muestreo:
 
-**🔵 Azul — "Próprio" (apta).** El agua cumple los límites de la norma brasileña. Podés bañarte tranquilo.
+**🔵 Azul — "Próprio" (apta).** El agua cumple los límites de la norma brasileña. Puedes bañarte tranquilo.
 
-**🔴 Rojo — "Impróprio" (no apta).** La concentración de bacterias fecales superó el límite legal. No es una sugerencia estética: meterse igual aumenta el riesgo real de gastroenteritis, otitis, conjuntivitis e infecciones en la piel. Los niños, embarazadas y adultos mayores son los más vulnerables.
+**🔴 Rojo — "Impróprio" (no apta).** La concentración de bacterias fecales superó el límite legal. No es una sugerencia estética: meterse de todos modos aumenta el riesgo real de gastroenteritis, otitis, conjuntivitis e infecciones en la piel. Los niños, las embarazadas y los adultos mayores son los más vulnerables.
 
-**⚪ Gris — "Indeterminado".** No hay datos suficientes en ese punto (muestra no recolectada o en análisis). Tratalo como un "no sé": si hay una playa azul cerca, preferila.
+**⚪ Gris — "Indeterminado".** No hay datos suficientes en ese punto (muestra no recolectada o en análisis). Trátalo como un "no sé": si hay una playa azul cerca, prefiérela.
 
 La trampa en la que caen todos: **el rojo no se ve**. Una playa "imprópria" puede tener el agua más cristalina de la costa. La contaminación fecal es invisible a simple vista — por eso existe el monitoreo.
 
 ## Cómo usar la página en 2 minutos
-![Praia do Campeche — mar abierto, aguas que renuevan rápido](${IMGS.campeche})
+![Praia do Campeche — mar abierto, aguas que se renuevan rápido](${IMGS.campeche})
 
-1. **Entrá a balneabilidade.ima.sc.gov.br** desde el celular (funciona bien en pantalla chica, no necesita app).
-2. **Abrí el mapa interactivo** o tocá "Minha Localização" si ya estás en la costa: te muestra los puntos de muestreo alrededor tuyo.
-3. **Filtrá por municipio y playa** — por ejemplo, "Florianópolis → Praia de Canasvieiras". Una playa larga puede tener varios puntos: fijate en el que está más cerca de donde pensás instalarte.
-4. **Mirá la fecha del último informe.** Los análisis se publican más o menos cada 7 días. Un dato de esta semana vale; uno del mes pasado, menos.
-5. **Decidí con el color.** Azul: adelante. Rojo: hay docenas de playas azules a minutos de distancia — cambiá de playa, no de planes.
+1. **Entra a [balneabilidade.ima.sc.gov.br](https://balneabilidade.ima.sc.gov.br/)** desde el celular (funciona bien en pantalla pequeña, no necesita app).
+2. **Abre el mapa interactivo** o toca "Minha Localização" si ya estás en la costa: te muestra los puntos de muestreo a tu alrededor.
+3. **Filtra por municipio y playa** — por ejemplo, "Florianópolis → Praia de Canasvieiras". Una playa larga puede tener varios puntos: fíjate en el que está más cerca de donde piensas instalarte.
+4. **Mira la fecha del último informe.** Los análisis se publican aproximadamente cada 7 días. Un dato de esta semana vale; uno del mes pasado, menos.
+5. **Decide con el color.** Azul: adelante. Rojo: hay docenas de playas azules a minutos de distancia — cambia de playa, no de planes.
 
-¿Querés profundizar? La misma página tiene el **histórico por playa y por año**: podés ver si un punto es "rojo crónico" o si fue un episodio puntual después de una lluvia.
+¿Quieres profundizar? La misma página tiene el **histórico por playa y por año**: puedes ver si un punto es "rojo crónico" o si fue un episodio puntual después de una lluvia.
 
 ## Qué significa "impróprio" técnicamente (sin doctorado)
 
@@ -593,41 +593,41 @@ La lógica simplificada:
 - Si las últimas mediciones se mantienen bajas, la playa es **própria** (la norma incluso distingue niveles: excelente, muy buena y satisfactoria).
 - Si las muestras recientes superan los límites —o una sola medición se dispara muy por encima— el punto pasa a **impróprio** hasta que los valores bajen.
 
-No necesitás memorizar números. Necesitás entender la consecuencia: **el estado de una playa cambia de semana a semana**. La playa que era roja en diciembre puede ser azul en enero, y al revés. Por eso se chequea antes de ir, no una vez por viaje.
+No necesitas memorizar números. Necesitas entender la consecuencia: **el estado de una playa cambia de semana a semana**. La playa que era roja en diciembre puede ser azul en enero, y al revés. Por eso se revisa antes de ir, no una vez por viaje.
 
 ## La regla de oro que el mapa no te dice: la lluvia
-![Armação — después de una lluvia fuerte, esperá 24-48 horas](${IMGS.armacao})
+![Armação — después de una lluvia fuerte, espera 24-48 horas](${IMGS.armacao})
 
-Si hay un solo consejo para tatuarse de este artículo, es este: **después de una lluvia fuerte, esperá 24 a 48 horas antes de meterte al mar**, incluso en playas con bandera azul.
+Si hay un solo consejo para grabarse de este artículo, es este: **después de una lluvia fuerte, espera 24 a 48 horas antes de meterte al mar**, incluso en playas con bandera azul.
 
 ¿Por qué? La lluvia arrastra al mar todo lo que estaba en la calle y en los canales: materia orgánica, desagües desbordados, escorrentía urbana. Los picos de contaminación ocurren justo después de las tormentas de verano — y el análisis semanal puede haberse tomado *antes* de la lluvia.
 
 Tres reglas complementarias:
 
-- **Evitá las desembocaduras.** Ríos, arroyos y canales que cruzan la arena son la vía de entrada de la contaminación. Alejate al menos 100-200 metros de cualquier boca de agua dulce.
-- **Mar abierto renueva más rápido que bahía cerrada.** Las playas oceánicas (Campeche, Joaquina, Mole) tienden a recuperarse antes que las aguas calmas y protegidas, donde el agua circula menos.
-- **Si el punto es gris y llovió, asumí rojo.** Mejor perder una hora de playa que tres días de viaje.
+- **Evita las desembocaduras.** Ríos, arroyos y canales que cruzan la arena son la vía de entrada de la contaminación. Aléjate al menos 100-200 metros de cualquier boca de agua dulce.
+- **El mar abierto se renueva más rápido que una bahía cerrada.** Las playas oceánicas (Campeche, Joaquina, Mole) tienden a recuperarse antes que las aguas calmas y protegidas, donde el agua circula menos.
+- **Si el punto es gris y llovió, asume rojo.** Mejor perder una hora de playa que tres días de viaje.
 
 ## Chequeo exprés antes de salir del hotel
 
-La rutina completa toma menos de lo que tardás en ponerte protector:
+La rutina completa toma menos de lo que tardas en ponerte protector solar:
 
-- ✅ Abrir balneabilidade.ima.sc.gov.br
+- ✅ Abrir [balneabilidade.ima.sc.gov.br](https://balneabilidade.ima.sc.gov.br/)
 - ✅ Buscar tu playa (o usar la geolocalización)
 - ✅ Confirmar bandera azul en el punto más cercano
 - ✅ Verificar que el informe sea de esta semana
 - ✅ ¿Llovió fuerte en las últimas 24-48 h? → elegir playa oceánica o esperar
 - ✅ Instalarse lejos de ríos y canales
 
-Seis checks, dos minutos, cero sorpresas.
+Seis pasos, dos minutos, cero sorpresas.
 
-## El dato que cambia cómo elegís playa
+## El dato que cambia cómo eliges playa
 
-Acá está el giro que casi nadie aprovecha: la mayoría usa el mapa para *descartar* playas. Los viajeros inteligentes lo usan para *descubrirlas*.
+Aquí está el giro que casi nadie aprovecha: la mayoría usa el mapa para *descartar* playas. Los viajeros inteligentes lo usan para *descubrirlas*.
 
 El histórico del IMA te muestra qué playas se mantienen azules temporada tras temporada. Esas playas de "azul crónico" — muchas veces las menos masivas, las que exigen una caminata o quedan fuera del circuito de postales — son exactamente donde el mar está más limpio y la experiencia es mejor. El mapa de balneabilidad es, leído al revés, un mapa de tesoros.
 
-Santa Catarina tiene una de las costas más espectaculares de Sudamérica y uno de los sistemas de monitoreo más serios de Brasil. Usarlo no es paranoia: es viajar con la misma información con la que los locales deciden dónde llevan a sus hijos.
+Santa Catarina tiene una de las costas más espectaculares de Sudamérica y uno de los sistemas de monitoreo más serios de Brasil. Usarlo no es paranoia: es viajar con la misma información con la que los locales deciden a dónde llevan a sus hijos.
 
 El mar no avisa. El IMA sí.`,
   },
