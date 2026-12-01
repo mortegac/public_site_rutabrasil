@@ -528,6 +528,109 @@ Ojo con los radares: hay muchos fijos en la ruta y en temporada alta también m�
 
 Florianópolis espera al final del camino. Con los papeles en orden y el trayecto bien planificado, llegar hasta allá es ya parte de la experiencia.`,
   },
+  {
+    slug: "como-leer-balneabilidade-santa-catarina",
+    title: "El agua se ve perfecta. El Estado dice que no te metas: cómo leer el mapa de balneabilidad de Santa Catarina",
+    excerpt:
+      "Santa Catarina publica cada semana qué playas están aptas para el baño y cuáles no. La mayoría de los turistas no sabe que existe. Guía completa para leerla en 2 minutos antes de elegir playa.",
+    category: "Playas",
+    readTime: 6,
+    publishedAt: "2026-12-01",
+    heroImage: LOCAL.playasHero,
+    galleryImages: [IMGS.canasvieiras, IMGS.campeche, IMGS.armacao],
+    body: `# El agua se ve perfecta. El Estado dice que no te metas: cómo leer el mapa de balneabilidad de Santa Catarina
+
+Imaginá esto: llegaste a Florianópolis, el agua está turquesa, hace 30 grados y la playa parece una postal. Lo que tus ojos no pueden ver es la concentración de *Escherichia coli* por cada 100 mililitros de esa agua. La bacteria no cambia el color del mar. No huele. Y es la diferencia entre unas vacaciones perfectas y tres días encerrado en el baño del hotel con gastroenteritis.
+
+La buena noticia: **no necesitás adivinarlo**. El gobierno de Santa Catarina analiza el agua de más de 230 puntos de la costa todas las semanas y publica los resultados gratis, en un mapa que cualquiera puede leer. Se llama **balneabilidade.ima.sc.gov.br** y debería ser la primera pestaña que abras antes de elegir playa.
+
+El problema es que casi ningún turista extranjero la conoce. Y los que la encuentran, no siempre saben interpretarla. Esta guía resuelve las dos cosas.
+
+## Qué es y por qué podés confiar en ella
+![Canasvieiras — bahía norte de Florianópolis](${IMGS.canasvieiras})
+
+La página la mantiene el **IMA (Instituto do Meio Ambiente de Santa Catarina)**, el organismo ambiental oficial del estado. No es una app de reseñas ni un ranking de influencers: son análisis de laboratorio sobre muestras de agua reales, con una metodología que el estado aplica hace más de 40 años.
+
+Los números del programa:
+
+- **27 municipios costeros** monitoreados, de Itapoá a Passo de Torres
+- **Más de 230 puntos de muestreo** en más de 100 playas
+- **Recolección semanal** durante la temporada de verano
+- Resultados publicados en informes con fecha, descargables en PDF y CSV
+
+En otras palabras: cuando el mapa dice que una playa no está apta, no es una opinión. Es un cultivo de laboratorio.
+
+## Los tres colores que tenés que conocer
+
+Todo el sistema se reduce a una bandera por punto de muestreo:
+
+**🔵 Azul — "Próprio" (apta).** El agua cumple los límites de la norma brasileña. Podés bañarte tranquilo.
+
+**🔴 Rojo — "Impróprio" (no apta).** La concentración de bacterias fecales superó el límite legal. No es una sugerencia estética: meterse igual aumenta el riesgo real de gastroenteritis, otitis, conjuntivitis e infecciones en la piel. Los niños, embarazadas y adultos mayores son los más vulnerables.
+
+**⚪ Gris — "Indeterminado".** No hay datos suficientes en ese punto (muestra no recolectada o en análisis). Tratalo como un "no sé": si hay una playa azul cerca, preferila.
+
+La trampa en la que caen todos: **el rojo no se ve**. Una playa "imprópria" puede tener el agua más cristalina de la costa. La contaminación fecal es invisible a simple vista — por eso existe el monitoreo.
+
+## Cómo usar la página en 2 minutos
+![Praia do Campeche — mar abierto, aguas que renuevan rápido](${IMGS.campeche})
+
+1. **Entrá a balneabilidade.ima.sc.gov.br** desde el celular (funciona bien en pantalla chica, no necesita app).
+2. **Abrí el mapa interactivo** o tocá "Minha Localização" si ya estás en la costa: te muestra los puntos de muestreo alrededor tuyo.
+3. **Filtrá por municipio y playa** — por ejemplo, "Florianópolis → Praia de Canasvieiras". Una playa larga puede tener varios puntos: fijate en el que está más cerca de donde pensás instalarte.
+4. **Mirá la fecha del último informe.** Los análisis se publican más o menos cada 7 días. Un dato de esta semana vale; uno del mes pasado, menos.
+5. **Decidí con el color.** Azul: adelante. Rojo: hay docenas de playas azules a minutos de distancia — cambiá de playa, no de planes.
+
+¿Querés profundizar? La misma página tiene el **histórico por playa y por año**: podés ver si un punto es "rojo crónico" o si fue un episodio puntual después de una lluvia.
+
+## Qué significa "impróprio" técnicamente (sin doctorado)
+
+La clasificación sigue la **Resolución CONAMA 274/2000**, la norma federal brasileña de balneabilidad. El indicador principal es la bacteria *Escherichia coli*, que señala presencia de contaminación fecal — en general por desagües cloacales que llegan al mar.
+
+La lógica simplificada:
+
+- El laboratorio cuenta cuántas *E. coli* hay en 100 ml de agua, semana a semana.
+- Si las últimas mediciones se mantienen bajas, la playa es **própria** (la norma incluso distingue niveles: excelente, muy buena y satisfactoria).
+- Si las muestras recientes superan los límites —o una sola medición se dispara muy por encima— el punto pasa a **impróprio** hasta que los valores bajen.
+
+No necesitás memorizar números. Necesitás entender la consecuencia: **el estado de una playa cambia de semana a semana**. La playa que era roja en diciembre puede ser azul en enero, y al revés. Por eso se chequea antes de ir, no una vez por viaje.
+
+## La regla de oro que el mapa no te dice: la lluvia
+![Armação — después de una lluvia fuerte, esperá 24-48 horas](${IMGS.armacao})
+
+Si hay un solo consejo para tatuarse de este artículo, es este: **después de una lluvia fuerte, esperá 24 a 48 horas antes de meterte al mar**, incluso en playas con bandera azul.
+
+¿Por qué? La lluvia arrastra al mar todo lo que estaba en la calle y en los canales: materia orgánica, desagües desbordados, escorrentía urbana. Los picos de contaminación ocurren justo después de las tormentas de verano — y el análisis semanal puede haberse tomado *antes* de la lluvia.
+
+Tres reglas complementarias:
+
+- **Evitá las desembocaduras.** Ríos, arroyos y canales que cruzan la arena son la vía de entrada de la contaminación. Alejate al menos 100-200 metros de cualquier boca de agua dulce.
+- **Mar abierto renueva más rápido que bahía cerrada.** Las playas oceánicas (Campeche, Joaquina, Mole) tienden a recuperarse antes que las aguas calmas y protegidas, donde el agua circula menos.
+- **Si el punto es gris y llovió, asumí rojo.** Mejor perder una hora de playa que tres días de viaje.
+
+## Chequeo exprés antes de salir del hotel
+
+La rutina completa toma menos de lo que tardás en ponerte protector:
+
+- ✅ Abrir balneabilidade.ima.sc.gov.br
+- ✅ Buscar tu playa (o usar la geolocalización)
+- ✅ Confirmar bandera azul en el punto más cercano
+- ✅ Verificar que el informe sea de esta semana
+- ✅ ¿Llovió fuerte en las últimas 24-48 h? → elegir playa oceánica o esperar
+- ✅ Instalarse lejos de ríos y canales
+
+Seis checks, dos minutos, cero sorpresas.
+
+## El dato que cambia cómo elegís playa
+
+Acá está el giro que casi nadie aprovecha: la mayoría usa el mapa para *descartar* playas. Los viajeros inteligentes lo usan para *descubrirlas*.
+
+El histórico del IMA te muestra qué playas se mantienen azules temporada tras temporada. Esas playas de "azul crónico" — muchas veces las menos masivas, las que exigen una caminata o quedan fuera del circuito de postales — son exactamente donde el mar está más limpio y la experiencia es mejor. El mapa de balneabilidad es, leído al revés, un mapa de tesoros.
+
+Santa Catarina tiene una de las costas más espectaculares de Sudamérica y uno de los sistemas de monitoreo más serios de Brasil. Usarlo no es paranoia: es viajar con la misma información con la que los locales deciden dónde llevan a sus hijos.
+
+El mar no avisa. El IMA sí.`,
+  },
 ];
 
 export function getPostBySlug(slug: string): BlogPost | undefined {
