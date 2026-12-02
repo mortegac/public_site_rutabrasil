@@ -29,7 +29,7 @@ export async function generateMetadata({
     return { title: "Viaje no encontrado | Ruta Brasil" };
   }
 
-  const title = `Mi viaje a ${trip.destino} · ${trip.dias} días | Ruta Brasil`;
+  const title = `Mi viaje a ${trip.destino} · ${trip.dias} días`;
   const description = `Itinerario día a día por ${trip.destino}${
     trip.presupuestoTotalBRL
       ? ` con presupuesto estimado de ${formatBRL(trip.presupuestoTotalBRL)}`
