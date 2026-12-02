@@ -16,6 +16,10 @@ There are no tests. TypeScript errors surface via `npm run build` — always run
 
 **ALWAYS use agents and /skills.** For every task, pick the most suitable skill/agent for the job — e.g. `frontend-design` for UI/UX work, `code-reviewer` after writing code, `planner` for complex features, `build-error-resolver` when builds fail, `security-reviewer` for sensitive code. Launch independent agents in parallel.
 
+## Icons
+
+Extract icons from **SVG Repo** (e.g. https://www.svgrepo.com/vectors/lock/). Always pick the **minimal outline/line style**: ~2px stroke, rounded caps/joins, no fills, simple geometry (like a stroked padlock outline). Inline the SVG in the markup and color it via `stroke`/`fill` with brand tokens — never use emoji as icons in UI.
+
 ## Content & copy rules
 
 - **All site and blog copy must be written in neutral Spanish (español neutro).** Never use regional variants — no Argentine voseo ("podés", "querés", "mirá", "entrá"), no local slang. Use "tú" forms: "puedes", "quieres", "mira", "entra".
