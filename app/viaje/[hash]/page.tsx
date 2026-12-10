@@ -173,8 +173,8 @@ export default async function SharedTripPage({
                               {a.cost > 0 ? (
                                 formatBRL(a.cost)
                               ) : (
-                                <span className="inline-block bg-[#e1f2e9] text-brand border border-[#b9e0cb] font-extrabold text-[10.5px] tracking-wider px-2 py-px rounded-full align-[1px]">
-                                  FREE
+                                <span className="inline-block bg-[#faf1f1] text-[#bf8080] border border-[#b9e0cb] font-medium text-[10.5px] tracking-[.8px] px-2 py-px rounded-xl align-[1px]">
+                                  GRATIS
                                 </span>
                               )}
                               {a.note ? ` · ${a.note}` : ""}
