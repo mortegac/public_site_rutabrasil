@@ -24,6 +24,7 @@ Extract icons from **SVG Repo** (e.g. https://www.svgrepo.com/vectors/lock/). Al
 
 - **All site and blog copy must be written in neutral Spanish (español neutro).** Never use regional variants — no Argentine voseo ("podés", "querés", "mirá", "entrá"), no local slang. Use "tú" forms: "puedes", "quieres", "mira", "entra".
 - **Every web page or site mentioned in content must be a clickable link** that opens in a new tab: markdown `[label](url)` in post bodies (the blog renderer adds `target="_blank" rel="noopener noreferrer"` to external links automatically).
+- **Validation errors must be field-specific.** Name the exact field, what is wrong and how to fix it (one line per field). Never show generic messages like "Revisa tu nombre, correo y aceptación".
 
 ## ⚠️ CRITICAL — AWS Deployment
 
