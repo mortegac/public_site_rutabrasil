@@ -10,7 +10,7 @@ export default function FeaturedDestinations() {
 
   return (
     <section
-      id="donde-ir"
+      id="destinos"
       className="max-w-[1440px] mx-auto px-[5%] py-20"
       aria-labelledby="featured-title"
     >
@@ -27,7 +27,9 @@ export default function FeaturedDestinations() {
           </p>
         </div>
         <Link
-          href="#regiones"
+          href="https://www.google.com/maps/search/?api=1&query=Brasil"
+          target="_blank"
+          rel="noopener noreferrer"
           className="shrink-0 text-sm font-bold text-brand border-b-2 border-gold pb-0.5 hover:border-teal transition-colors"
         >
           Explorar mapa de Brasil →

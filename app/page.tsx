@@ -4,7 +4,7 @@ import Hero from "@/components/sections/Hero";
 import SolutionsSection from "@/components/sections/SolutionsSection";
 import MyTripSection from "@/components/sections/MyTripSection";
 import RutaPassSection from "@/components/sections/RutaPassSection";
-import DestinationsShowcase from "@/components/sections/DestinationsShowcase";
+import FeaturedDestinations from "@/components/sections/FeaturedDestinations";
 import PricingSection from "@/components/sections/PricingSection";
 import RutaMarketSection from "@/components/sections/RutaMarketSection";
 import RutaLivingPromo from "@/components/sections/RutaLivingPromo";
@@ -13,7 +13,6 @@ import B2BBanner from "@/components/sections/B2BBanner";
 import Footer from "@/components/sections/Footer";
 
 // import Features from "@/components/sections/Features";
-// import FeaturedDestinations from "@/components/sections/FeaturedDestinations";
 // import Editorial from "@/components/sections/Editorial";
 // import BrazilTeaser from "@/components/sections/BrazilTeaser";
 // import Regions from "@/components/sections/Regions";
@@ -35,7 +34,7 @@ export default function Home() {
         <SolutionsSection />
         <MyTripSection />
         <RutaPassSection />
-        <DestinationsShowcase />
+        <FeaturedDestinations />
         <PricingSection />
         <RutaMarketSection />
         <RutaLivingPromo />
