@@ -6,6 +6,10 @@ import { BLOG_POSTS, getPostBySlug, getRelatedPosts, type BlogPost } from "@/lib
 import Navbar from "@/components/sections/Navbar";
 import Footer from "@/components/sections/Footer";
 
+// Página estática por slug; lee params (dato de URL) fuera de Suspense.
+// Permitimos ruta bloqueante para evitar el aviso de navegación instantánea (PPR).
+export const instant = false;
+
 /* ══════════════════════════════════════════════
    STATIC PARAMS
 ══════════════════════════════════════════════ */

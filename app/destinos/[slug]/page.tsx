@@ -13,6 +13,10 @@ import {
   type CatalogActivity,
 } from "@/lib/destinationCatalog";
 
+// Lee params (dato de URL) fuera de Suspense; ruta bloqueante para evitar el
+// aviso de navegación instantánea (PPR) de Next 16.
+export const instant = false;
+
 export function generateStaticParams() {
   return ALL_DESTINATIONS.map((d) => ({ slug: d.slug }));
 }
