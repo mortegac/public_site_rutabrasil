@@ -216,9 +216,11 @@ function renderMarkdown(markdown: string): React.ReactNode[] {
   return nodes;
 }
 
-/** Render inline markdown: **bold**, *italic* */
+/** Render inline markdown: **bold**, [label](url) links */
+const LINK_RE = /^\[([^\]]+)\]\(([^)]+)\)$/;
+
 function renderInline(text: string): React.ReactNode {
-  const parts = text.split(/(\*\*[^*]+\*\*)/g);
+  const parts = text.split(/(\*\*[^*]+\*\*|\[[^\]]+\]\([^)]+\))/g);
   if (parts.length === 1) return text;
 
   return parts.map((part, idx) => {
@@ -227,6 +229,21 @@ function renderInline(text: string): React.ReactNode {
         <strong key={idx} className="text-brand font-bold">
           {part.slice(2, -2)}
         </strong>
+      );
+    }
+    const link = part.match(LINK_RE);
+    if (link) {
+      const [, label, href] = link;
+      const external = href.startsWith("http");
+      return (
+        <a
+          key={idx}
+          href={href}
+          {...(external ? { target: "_blank", rel: "noopener noreferrer" } : {})}
+          className="text-teal font-semibold underline underline-offset-2 hover:text-brand transition-colors"
+        >
+          {label}
+        </a>
       );
     }
     return part;

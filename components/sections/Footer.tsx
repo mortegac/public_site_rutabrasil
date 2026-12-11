@@ -43,12 +43,9 @@ export default function Footer() {
       role="contentinfo"
       aria-label="Pie de página"
     >
-      <div className="max-w-[1440px] mx-auto px-12 pt-[76px] pb-[26px]">
+      <div className="max-w-[1440px] mx-auto px-6 md:px-12 pt-[76px] pb-[26px]">
         {/* Grid */}
-        <div
-          className="grid gap-12 items-start mb-14"
-          style={{ gridTemplateColumns: "1.45fr 1fr 1fr 1fr" }}
-        >
+        <div className="grid gap-10 md:gap-12 items-start mb-14 grid-cols-1 sm:grid-cols-2 lg:grid-cols-[1.45fr_1fr_1fr_1fr]">
           {/* Brand */}
           <div className="flex flex-col items-start gap-3">
             <Link href="/" aria-label="rutabrasil.co, inicio">

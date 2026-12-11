@@ -10,7 +10,7 @@ export default function FeaturedDestinations() {
 
   return (
     <section
-      id="donde-ir"
+      id="destinos"
       className="max-w-[1440px] mx-auto px-[5%] py-20"
       aria-labelledby="featured-title"
     >
@@ -27,7 +27,9 @@ export default function FeaturedDestinations() {
           </p>
         </div>
         <Link
-          href="#regiones"
+          href="https://www.google.com/maps/search/?api=1&query=Brasil"
+          target="_blank"
+          rel="noopener noreferrer"
           className="shrink-0 text-sm font-bold text-brand border-b-2 border-gold pb-0.5 hover:border-teal transition-colors"
         >
           Explorar mapa de Brasil →
@@ -57,9 +59,8 @@ function DestCard({ dest, large }: DestCardProps) {
   return (
     <article
       className={[
-        "relative rounded-[12px] overflow-hidden group cursor-pointer",
-        "shadow-[0_4px_16px_rgba(0,0,0,.12)] hover:shadow-[0_12px_32px_rgba(0,0,0,.2)]",
-        "transition-shadow duration-200",
+        "relative rounded-[12px] overflow-hidden",
+        "shadow-[0_4px_16px_rgba(0,0,0,.12)]",
         large ? "sm:col-span-2 lg:col-span-1 aspect-[3/4]" : "aspect-[3/4]",
       ].join(" ")}
     >
@@ -68,7 +69,7 @@ function DestCard({ dest, large }: DestCardProps) {
         src={dest.image}
         alt={`${dest.name}, ${dest.state} — ${dest.tagline}`}
         fill
-        className="object-cover group-hover:scale-105 transition-transform duration-500"
+        className="object-cover"
         sizes="(max-width: 640px) 100vw, (max-width: 1024px) 50vw, 33vw"
       />
 
@@ -95,7 +96,7 @@ function DestCard({ dest, large }: DestCardProps) {
         </p>
         <div className="flex gap-2 flex-wrap">
           <Badge variant="price">{dest.price}</Badge>
-          <Badge variant="days">{dest.days} días</Badge>
+          <Badge variant="daysOnDark">{dest.days} días</Badge>
         </div>
       </div>
     </article>
