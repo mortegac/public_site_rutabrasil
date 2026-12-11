@@ -59,9 +59,8 @@ function DestCard({ dest, large }: DestCardProps) {
   return (
     <article
       className={[
-        "relative rounded-[12px] overflow-hidden group cursor-pointer",
-        "shadow-[0_4px_16px_rgba(0,0,0,.12)] hover:shadow-[0_12px_32px_rgba(0,0,0,.2)]",
-        "transition-shadow duration-200",
+        "relative rounded-[12px] overflow-hidden",
+        "shadow-[0_4px_16px_rgba(0,0,0,.12)]",
         large ? "sm:col-span-2 lg:col-span-1 aspect-[3/4]" : "aspect-[3/4]",
       ].join(" ")}
     >
@@ -70,7 +69,7 @@ function DestCard({ dest, large }: DestCardProps) {
         src={dest.image}
         alt={`${dest.name}, ${dest.state} — ${dest.tagline}`}
         fill
-        className="object-cover group-hover:scale-105 transition-transform duration-500"
+        className="object-cover"
         sizes="(max-width: 640px) 100vw, (max-width: 1024px) 50vw, 33vw"
       />
 
@@ -97,7 +96,7 @@ function DestCard({ dest, large }: DestCardProps) {
         </p>
         <div className="flex gap-2 flex-wrap">
           <Badge variant="price">{dest.price}</Badge>
-          <Badge variant="days">{dest.days} días</Badge>
+          <Badge variant="daysOnDark">{dest.days} días</Badge>
         </div>
       </div>
     </article>
