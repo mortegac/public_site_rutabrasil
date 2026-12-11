@@ -1,0 +1,2 @@
+[    3186ms] [ERROR] The request has been aborted. @ https://www.magnific.com/es/vector-premium/mapa-america-latina_2717482.htm#fromView=keyword&page=1&position=0&uuid=3e318395-e163-44c3-8585-05e5df520bcd&track=ais_hybrid&query=Mapa+america+sur:1
+[    3187ms] [ERROR] [GSI_LOGGER]: FedCM get() rejects with AbortError: signal is aborted without reason @ https://accounts.google.com/gsi/client:89

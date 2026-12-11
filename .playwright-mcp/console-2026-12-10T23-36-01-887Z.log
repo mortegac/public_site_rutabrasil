@@ -1,0 +1,4 @@
+[   42869ms] [ERROR] Failed to load resource: the server responded with a status of 404 () @ https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcSc9dGptcXYv-lO65btbn_qoVOVwqoJdiTB1-RajkyIbSErcLjzTMPf-GQ&s:1
+[   63297ms] [ERROR] Failed to load resource: the server responded with a status of 404 () @ https://encrypted-tbn1.gstatic.com/faviconV2?url=https://www.casadosmapas.com.br&client=IMAGE_SEARCH&size=16&type=FAVICON&fallback_opts=TYPE,SIZE,URL:1
+[  111883ms] [ERROR] Failed to load resource: the server responded with a status of 404 () @ https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcTL9mCRB6SvdFheV5wdsVRYY9ol7xm2wyQbFCtWR6RkzYS4QfFLpTATddk&s:1
+[  118842ms] [ERROR] Failed to load resource: the server responded with a status of 404 () @ https://encrypted-tbn0.gstatic.com/faviconV2?url=https://www.mapasbr.com.br&client=IMAGE_SEARCH&size=16&type=FAVICON&fallback_opts=TYPE,SIZE,URL:1

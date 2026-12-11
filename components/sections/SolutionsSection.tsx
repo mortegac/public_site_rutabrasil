@@ -4,14 +4,14 @@ const TOOLS = [
     title: '¿Cuánto voy a gastar?',
     desc: 'Calcula alojamiento, comida y transporte.',
     icon: 'wallet',
-    href: '#presupuesto',
+    href: '/planner',
   },
   {
     product: 'RutaPlanner',
     title: 'Crear mi ruta',
     desc: 'Organiza tus días según tus intereses.',
     icon: 'map',
-    href: '#rutas',
+    href: '/planner',
   },
   {
     product: 'RutaPay',

@@ -17,7 +17,7 @@ export default function B2BBanner() {
             </p>
           </div>
           <Link
-            href="#partners"
+            href="/partners"
             className="bg-brand text-white font-semibold rounded-full px-7 py-3 text-sm hover:bg-brand-dark transition-colors whitespace-nowrap"
           >
             Conocer programa →

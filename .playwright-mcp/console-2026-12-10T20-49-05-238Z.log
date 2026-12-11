@@ -1,0 +1,37 @@
+[    4308ms] [WARNING] messages.init() has been deprecated. Messages for user registration feedback are handled automatically. Other hashes are ignored @ https://http2.mlstatic.com/frontend-assets/ml-web-navigation/widgets/7.56.0/messages-plus.js:1
+[    4357ms] [INFO] undefined @ :1
+[    4358ms] [INFO] undefined @ :1
+[    4359ms] [INFO] undefined @ :1
+[    4359ms] [INFO] undefined @ :1
+[    4360ms] [INFO] undefined @ :1
+[    4361ms] [INFO] undefined @ :1
+[    4473ms] [INFO] undefined @ :1
+[    4474ms] [INFO] undefined @ :1
+[    4475ms] [INFO] undefined @ :1
+[    4475ms] [INFO] undefined @ :1
+[    4480ms] [INFO] undefined @ :1
+[    4481ms] [INFO] undefined @ :1
+[    4482ms] [INFO] undefined @ :1
+[    4483ms] [INFO] undefined @ :1
+[    4484ms] [INFO] undefined @ :1
+[    4485ms] [INFO] undefined @ :1
+[    4486ms] [INFO] undefined @ :1
+[   52486ms] SecurityError: Failed to read a named property 'hostname' from 'Location': Blocked a frame with origin "https://www.mercadolibre.cl" from accessing a cross-origin frame.
+    at https://http2.mlstatic.com/frontend-assets/snoopy-generation-web/latest/snoopy-matt.js:2:93005
+    at https://http2.mlstatic.com/frontend-assets/snoopy-generation-web/latest/snoopy-matt.js:2:93149
+[  123087ms] [WARNING] [Meta Pixel] - You are sending a non-standard event 'VIP-CategoryPath'. The preferred way to send these events is using trackCustom. See 'https://developers.facebook.com/docs/ads-for-websites/pixel-events/#events' for more information. @ https://connect.facebook.net/en_US/fbevents.js:210
+[  123099ms] [WARNING] [Meta Pixel] - Invalid parameter format for currency. Please refer https://developers.facebook.com/docs/meta-pixel/reference/ for valid parameter specifications. @ https://connect.facebook.net/en_US/fbevents.js:210
+[  123404ms] [WARNING] [TikTok Pixel] - Missing 'content_id' paramter
+Issue: The 'content_id' parameter isn't being received. This is required for Video Shopping Ads (VSA).
+Suggestion: Include the 'content_id' parameter in your source code. This is required for Video Shopping Ads (VSA). See https://ads.tiktok.com/help/article/standard-events-parameters?redirected=2 for more information. @ https://analytics.tiktok.com/i18n/pixel/static/main.MWMwZGVhOGMzMQ.js:1
+[  123407ms] [WARNING] [TikTok Pixel] - Missing 'content_id' paramter
+Issue: The 'content_id' parameter isn't being received. This is required for Video Shopping Ads (VSA).
+Suggestion: Include the 'content_id' parameter in your source code. This is required for Video Shopping Ads (VSA). See https://ads.tiktok.com/help/article/standard-events-parameters?redirected=2 for more information. @ https://analytics.tiktok.com/i18n/pixel/static/main.MWMwZGVhOGMzMQ.js:1
+[  123434ms] [INFO]  @ https://s.pinimg.com/ct/lib/main.5f86658a.js:1
+[  123434ms] [ERROR] Failed to load resource: net::ERR_NAME_NOT_RESOLVED @ https://a6.pinterest.com/pcv/v1/:1
+[  123570ms] [WARNING] The language detection model was required but not available. @ https://articulo.mercadolibre.cl/MLC-1978120055-tina-de-bano-rectangular-blanca-de-acero-enlozado-_JM?searchVariation=195498902556#polycard_client=search-desktop&searchVariation=195498902556&be_origin=backend&overlay_label=not_apply&search_layout=grid&position=2&type=item&tracking_id=756dc271-5343-4a7b-89ee-8fef236d4879&overlay_label_capability=not_apply&sid=search:1
+[  123581ms] [ERROR] Failed to load resource: net::ERR_FAILED @ chrome-extension://invalid/:1
+[  130553ms] [WARNING] The resource https://http2.mlstatic.com/D_Q_NP_2X_701023-MLC112383431879_052026-R.webp was preloaded using link preload but not used within a few seconds from the window's load event. Please make sure it has an appropriate `as` value and it is preloaded intentionally. @ https://articulo.mercadolibre.cl/MLC-1978120055-tina-de-bano-rectangular-blanca-de-acero-enlozado-_JM?searchVariation=195498902556#polycard_client=search-desktop&searchVariation=195498902556&be_origin=backend&overlay_label=not_apply&search_layout=grid&position=2&type=item&tracking_id=756dc271-5343-4a7b-89ee-8fef236d4879&overlay_label_capability=not_apply&sid=search:1
+[  130553ms] [WARNING] The resource https://http2.mlstatic.com/D_Q_NP_2X_827965-MLC118848542695_102026-R.webp was preloaded using link preload but not used within a few seconds from the window's load event. Please make sure it has an appropriate `as` value and it is preloaded intentionally. @ https://articulo.mercadolibre.cl/MLC-1978120055-tina-de-bano-rectangular-blanca-de-acero-enlozado-_JM?searchVariation=195498902556#polycard_client=search-desktop&searchVariation=195498902556&be_origin=backend&overlay_label=not_apply&search_layout=grid&position=2&type=item&tracking_id=756dc271-5343-4a7b-89ee-8fef236d4879&overlay_label_capability=not_apply&sid=search:1
+[  137025ms] [WARNING] The resource https://http2.mlstatic.com/D_Q_NP_2X_701023-MLC112383431879_052026-R.webp was preloaded using link preload but not used within a few seconds from the window's load event. Please make sure it has an appropriate `as` value and it is preloaded intentionally. @ https://articulo.mercadolibre.cl/MLC-1978120055-tina-de-bano-rectangular-blanca-de-acero-enlozado-_JM?searchVariation=195498902556#polycard_client=search-desktop&searchVariation=195498902556&be_origin=backend&overlay_label=not_apply&search_layout=grid&position=2&type=item&tracking_id=756dc271-5343-4a7b-89ee-8fef236d4879&overlay_label_capability=not_apply&sid=search:1
+[  137025ms] [WARNING] The resource https://http2.mlstatic.com/D_Q_NP_2X_827965-MLC118848542695_102026-R.webp was preloaded using link preload but not used within a few seconds from the window's load event. Please make sure it has an appropriate `as` value and it is preloaded intentionally. @ https://articulo.mercadolibre.cl/MLC-1978120055-tina-de-bano-rectangular-blanca-de-acero-enlozado-_JM?searchVariation=195498902556#polycard_client=search-desktop&searchVariation=195498902556&be_origin=backend&overlay_label=not_apply&search_layout=grid&position=2&type=item&tracking_id=756dc271-5343-4a7b-89ee-8fef236d4879&overlay_label_capability=not_apply&sid=search:1

@@ -631,6 +631,113 @@ Santa Catarina tiene una de las costas más espectaculares de Sudamérica y uno 
 
 El mar no avisa. El IMA sí.`,
   },
+  {
+    slug: "maragogi-cuando-viajar",
+    title: "Maragogi: cuándo viajar y cómo leer las mareas",
+    excerpt:
+      "Las piscinas naturales de las Galés solo valen la pena con marea baja. Aquí tienes cómo elegir fechas, leer la tabla de mareas y evitar el error más común.",
+    category: "Guías",
+    readTime: 5,
+    publishedAt: "2026-12-05",
+    heroImage: "https://picsum.photos/seed/maragogi-hero/1400/700",
+    galleryImages: Array.from({ length: 6 }, (_, i) => `https://picsum.photos/seed/maragogi-g${i + 1}/900/600`),
+    body: `# Maragogi: cuándo viajar y cómo leer las mareas
+
+Maragogi es el "Caribe brasileño" de Alagoas, pero su gran atractivo —las piscinas naturales de las Galés, a 6 km de la costa— depende por completo de una variable que mucha gente ignora al reservar: la marea.
+
+## El error más común
+
+Llegar a Maragogi con fechas fijas y descubrir que, justo esos días, la marea baja ocurre de noche o al amanecer. Sin marea baja durante el día, el arrecife queda cubierto y el paseo en catamarán se convierte en un simple baño de mar. La belleza de las piscinas transparentes solo aparece cuando el agua se retira.
+
+## Cómo leer la tabla de mareas
+
+Antes de comprar pasajes, revisa la tabla de mareas de Maragogi para tu mes. Busca días en que la **marea baja (baixa-mar)** caiga entre las 9:00 y las 15:00, que es cuando salen los catamaranes. Cuanto más baja sea la marea (menos de 0,3 m es ideal), más grandes y claras quedan las piscinas.
+
+## Mejor época del año
+
+- **Marzo a noviembre (temporada baja):** menos gente, precios más amables y mar generalmente calmo. El catamarán a las Galés sale desde R$130 pagando con Pix.
+- **Diciembre a febrero (temporada alta):** sol asegurado pero más caro y lleno; reserva alojamiento y paseos con anticipación.
+
+## Consejos prácticos
+
+- Lleva protector solar biodegradable: en el área de preservación no se permite el común.
+- El chaleco salvavidas es obligatorio en el arrecife.
+- Suma la tasa de embarque y lleva efectivo o Pix; los cajeros del pueblo son limitados.
+
+Planifica tus días con marea baja y Maragogi te devolverá una de las postales más lindas de Brasil.`,
+  },
+  {
+    slug: "florianopolis-por-primera-vez",
+    title: "Florianópolis por primera vez: cómo organizar tu estadía",
+    excerpt:
+      "La isla tiene 42 playas repartidas en norte, este y sur, cada una con su personalidad. Aquí tienes cómo elegir dónde alojarte y armar tu primera visita sin perder tiempo.",
+    category: "Destinos",
+    readTime: 6,
+    publishedAt: "2026-12-04",
+    heroImage: "/images/floripa-04.jpg",
+    galleryImages: Array.from({ length: 6 }, (_, i) => `https://picsum.photos/seed/floripa-first-${i + 1}/900/600`),
+    body: `# Florianópolis por primera vez
+
+Florianópolis no es una ciudad de playa: es una isla entera con 42 playas, y elegir mal dónde alojarte puede costarte una hora de tráfico cada vez que quieras cambiar de arena. La clave para tu primera visita es entender sus tres zonas.
+
+## Las tres zonas de la isla
+
+- **Norte (Jurerê, Canasvieiras, Ingleses):** mar calmo y tibio, ideal para familias y para quienes quieren comodidad y vida nocturna. Base histórica de los turistas de Argentina y Chile.
+- **Este (Lagoa da Conceição, Joaquina, Mole):** olas, dunas, surf y la movida bohemia alrededor de la laguna. La mejor base si buscas naturaleza y ambiente joven.
+- **Sur (Campeche, Armação, Pântano do Sul):** pueblos de pescadores, playas más tranquilas y senderos como el de Lagoinha do Leste.
+
+## Dónde alojarte
+
+Si es tu primera vez y quieres equilibrio, la **Lagoa da Conceição** es la mejor base: queda a minutos de las playas del este y del centro, con gastronomía y transporte. Para familias con niños, el **norte**. Para desconectar, el **sur**.
+
+## Qué no te puedes perder
+
+- Atardecer en la **Lagoa da Conceição** y ostras en **Santo Antônio de Lisboa** (Floripa produce la mayoría de las ostras de Brasil).
+- Sandboard en las **dunas de la Joaquina**.
+- Pastel de camarón en el **Mercado Público** del centro histórico.
+- Si tienes energía, la trilha a **Lagoinha do Leste**, una de las playas más lindas del país.
+
+## Un consejo sobre enero
+
+Enero multiplica precios y tráfico. Si puedes, viaja entre marzo y mayo o en octubre-noviembre: la isla sigue preciosa y la disfrutas sin colas.
+
+Arma tu itinerario día a día, con presupuesto en tu moneda, en el planificador de RutaBrasil.`,
+  },
+  {
+    slug: "presupuesto-de-playa",
+    title: "Presupuesto de playa: cuánto cuestan unas vacaciones en Brasil",
+    excerpt:
+      "Alojamiento, comida, transporte y paseos: cómo estimar el costo real de una semana de playa en Brasil y en qué se va de verdad tu dinero.",
+    category: "Guías",
+    readTime: 5,
+    publishedAt: "2026-12-03",
+    heroImage: "/images/playas-hero.jpg",
+    galleryImages: Array.from({ length: 6 }, (_, i) => `https://picsum.photos/seed/beach-budget-${i + 1}/900/600`),
+    body: `# Presupuesto de playa: cuánto cuestan unas vacaciones en Brasil
+
+"¿Es caro viajar a Brasil?" La respuesta honesta es: depende de la zona y de la temporada. Aquí tienes cómo estimar el costo real de una semana de playa y dónde se va de verdad el dinero.
+
+## Los cuatro grandes gastos
+
+1. **Alojamiento.** Es el mayor gasto. En destinos consolidados (Río, Florianópolis, Maragogi) una posada cómoda ronda R$250–500 por noche; en temporada alta puede duplicarse.
+2. **Alimentación.** Comer bien en Brasil es accesible: los restaurantes "por kilo" al mediodía permiten comer completo por R$35–60. Reserva lo caro para las cenas especiales.
+3. **Transporte.** Vuelos internos, traslados aeropuerto-playa y los desplazamientos entre playas. En islas y pueblos sin auto, suma barcos, buggys y barco-taxis.
+4. **Paseos y actividades.** El rubro que más se subestima: catamaranes, buceo, parques y entradas. Un solo paseo estrella puede costar R$150–400 por persona.
+
+## Cómo estimarlo
+
+Multiplica: (noches × alojamiento) + (días × comida × personas) + (días × transporte) + la suma de los paseos que de verdad quieres hacer. Agrega un 10% de imprevistos. Ese número, no el del pasaje, es tu presupuesto real.
+
+## Dónde ahorrar sin sufrir
+
+- Viaja entre **marzo y noviembre**: alojamiento y paseos bajan con fuerza frente a enero.
+- Muchas playas y miradores son **gratuitos**; equilibra los paseos pagos con días de playa libre.
+- Paga en **Pix** cuando puedas: suele tener mejor precio que tarjeta.
+
+## Hazlo con números reales
+
+En el planificador de RutaBrasil cada actividad trae su precio real en reales, y el total se convierte a tu moneda (CLP, ARS, etc.) con la tasa del día. Así sabes cuánto cuesta tu viaje antes de salir de casa.`,
+  },
 ];
 
 export function getPostBySlug(slug: string): BlogPost | undefined {

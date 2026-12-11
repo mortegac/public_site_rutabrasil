@@ -1,0 +1,676 @@
+[     952ms] [LOG] assistantHelperTheme: {primary: #0072CE, primarySoft: #C2DDF3, secondary: #343E49, text: #0D151C, foreground: #FFFFFF} @ https://static.falabella.io/product-b2c-ui/450cb007/_next/static/chunks/pages/_app-68788af49fae21cc.js:8
+[    1057ms] [LOG] assistantHelperTheme: {primary: #0072CE, primarySoft: #C2DDF3, secondary: #343E49, text: #0D151C, foreground: #FFFFFF} @ https://static.falabella.io/product-b2c-ui/450cb007/_next/static/chunks/pages/_app-68788af49fae21cc.js:8
+[    1102ms] Uncaught Error: Minified React error #418; visit https://reactjs.org/docs/error-decoder.html?invariant=418 for the full message or use the non-minified dev environment for full errors and additional helpful warnings.
+    at lR (https://static.falabella.io/product-b2c-ui/450cb007/_next/static/chunks/framework-663f14bc8ac481eb.js:9:47102)
+    at i (https://static.falabella.io/product-b2c-ui/450cb007/_next/static/chunks/framework-663f14bc8ac481eb.js:9:121372)
+    at o2 (https://static.falabella.io/product-b2c-ui/450cb007/_next/static/chunks/framework-663f14bc8ac481eb.js:9:107116)
+    at o0 (https://static.falabella.io/product-b2c-ui/450cb007/_next/static/chunks/framework-663f14bc8ac481eb.js:9:107044)
+    at oJ (https://static.falabella.io/product-b2c-ui/450cb007/_next/static/chunks/framework-663f14bc8ac481eb.js:9:106907)
+    at oA (https://static.falabella.io/product-b2c-ui/450cb007/_next/static/chunks/framework-663f14bc8ac481eb.js:9:102021)
+    at x (https://static.falabella.io/product-b2c-ui/450cb007/_next/static/chunks/framework-663f14bc8ac481eb.js:33:1374)
+    at T (https://static.falabella.io/product-b2c-ui/450cb007/_next/static/chunks/framework-663f14bc8ac481eb.js:33:1904)
+[    1102ms] Uncaught Error: Minified React error #418; visit https://reactjs.org/docs/error-decoder.html?invariant=418 for the full message or use the non-minified dev environment for full errors and additional helpful warnings.
+    at lR (https://static.falabella.io/product-b2c-ui/450cb007/_next/static/chunks/framework-663f14bc8ac481eb.js:9:47102)
+    at i (https://static.falabella.io/product-b2c-ui/450cb007/_next/static/chunks/framework-663f14bc8ac481eb.js:9:121549)
+    at o2 (https://static.falabella.io/product-b2c-ui/450cb007/_next/static/chunks/framework-663f14bc8ac481eb.js:9:107116)
+    at o0 (https://static.falabella.io/product-b2c-ui/450cb007/_next/static/chunks/framework-663f14bc8ac481eb.js:9:107044)
+    at oJ (https://static.falabella.io/product-b2c-ui/450cb007/_next/static/chunks/framework-663f14bc8ac481eb.js:9:106907)
+    at oA (https://static.falabella.io/product-b2c-ui/450cb007/_next/static/chunks/framework-663f14bc8ac481eb.js:9:102021)
+    at x (https://static.falabella.io/product-b2c-ui/450cb007/_next/static/chunks/framework-663f14bc8ac481eb.js:33:1374)
+    at T (https://static.falabella.io/product-b2c-ui/450cb007/_next/static/chunks/framework-663f14bc8ac481eb.js:33:1904)
+[    1102ms] Uncaught Error: Minified React error #418; visit https://reactjs.org/docs/error-decoder.html?invariant=418 for the full message or use the non-minified dev environment for full errors and additional helpful warnings.
+    at lR (https://static.falabella.io/product-b2c-ui/450cb007/_next/static/chunks/framework-663f14bc8ac481eb.js:9:47102)
+    at i (https://static.falabella.io/product-b2c-ui/450cb007/_next/static/chunks/framework-663f14bc8ac481eb.js:9:121372)
+    at o2 (https://static.falabella.io/product-b2c-ui/450cb007/_next/static/chunks/framework-663f14bc8ac481eb.js:9:107116)
+    at o0 (https://static.falabella.io/product-b2c-ui/450cb007/_next/static/chunks/framework-663f14bc8ac481eb.js:9:107044)
+    at oJ (https://static.falabella.io/product-b2c-ui/450cb007/_next/static/chunks/framework-663f14bc8ac481eb.js:9:106907)
+    at oA (https://static.falabella.io/product-b2c-ui/450cb007/_next/static/chunks/framework-663f14bc8ac481eb.js:9:102021)
+    at x (https://static.falabella.io/product-b2c-ui/450cb007/_next/static/chunks/framework-663f14bc8ac481eb.js:33:1374)
+    at T (https://static.falabella.io/product-b2c-ui/450cb007/_next/static/chunks/framework-663f14bc8ac481eb.js:33:1904)
+[    1102ms] Uncaught Error: Minified React error #418; visit https://reactjs.org/docs/error-decoder.html?invariant=418 for the full message or use the non-minified dev environment for full errors and additional helpful warnings.
+    at lR (https://static.falabella.io/product-b2c-ui/450cb007/_next/static/chunks/framework-663f14bc8ac481eb.js:9:47102)
+    at i (https://static.falabella.io/product-b2c-ui/450cb007/_next/static/chunks/framework-663f14bc8ac481eb.js:9:121372)
+    at o2 (https://static.falabella.io/product-b2c-ui/450cb007/_next/static/chunks/framework-663f14bc8ac481eb.js:9:107116)
+    at o0 (https://static.falabella.io/product-b2c-ui/450cb007/_next/static/chunks/framework-663f14bc8ac481eb.js:9:107044)
+    at oJ (https://static.falabella.io/product-b2c-ui/450cb007/_next/static/chunks/framework-663f14bc8ac481eb.js:9:106907)
+    at oA (https://static.falabella.io/product-b2c-ui/450cb007/_next/static/chunks/framework-663f14bc8ac481eb.js:9:102021)
+    at x (https://static.falabella.io/product-b2c-ui/450cb007/_next/static/chunks/framework-663f14bc8ac481eb.js:33:1374)
+    at T (https://static.falabella.io/product-b2c-ui/450cb007/_next/static/chunks/framework-663f14bc8ac481eb.js:33:1904)
+[    1102ms] Uncaught Error: Minified React error #418; visit https://reactjs.org/docs/error-decoder.html?invariant=418 for the full message or use the non-minified dev environment for full errors and additional helpful warnings.
+    at lR (https://static.falabella.io/product-b2c-ui/450cb007/_next/static/chunks/framework-663f14bc8ac481eb.js:9:47102)
+    at i (https://static.falabella.io/product-b2c-ui/450cb007/_next/static/chunks/framework-663f14bc8ac481eb.js:9:121372)
+    at o2 (https://static.falabella.io/product-b2c-ui/450cb007/_next/static/chunks/framework-663f14bc8ac481eb.js:9:107116)
+    at o0 (https://static.falabella.io/product-b2c-ui/450cb007/_next/static/chunks/framework-663f14bc8ac481eb.js:9:107044)
+    at oJ (https://static.falabella.io/product-b2c-ui/450cb007/_next/static/chunks/framework-663f14bc8ac481eb.js:9:106907)
+    at oA (https://static.falabella.io/product-b2c-ui/450cb007/_next/static/chunks/framework-663f14bc8ac481eb.js:9:102021)
+    at x (https://static.falabella.io/product-b2c-ui/450cb007/_next/static/chunks/framework-663f14bc8ac481eb.js:33:1374)
+    at T (https://static.falabella.io/product-b2c-ui/450cb007/_next/static/chunks/framework-663f14bc8ac481eb.js:33:1904)
+[    1102ms] Uncaught Error: Minified React error #418; visit https://reactjs.org/docs/error-decoder.html?invariant=418 for the full message or use the non-minified dev environment for full errors and additional helpful warnings.
+    at lR (https://static.falabella.io/product-b2c-ui/450cb007/_next/static/chunks/framework-663f14bc8ac481eb.js:9:47102)
+    at i (https://static.falabella.io/product-b2c-ui/450cb007/_next/static/chunks/framework-663f14bc8ac481eb.js:9:121372)
+    at o2 (https://static.falabella.io/product-b2c-ui/450cb007/_next/static/chunks/framework-663f14bc8ac481eb.js:9:107116)
+    at o0 (https://static.falabella.io/product-b2c-ui/450cb007/_next/static/chunks/framework-663f14bc8ac481eb.js:9:107044)
+    at oJ (https://static.falabella.io/product-b2c-ui/450cb007/_next/static/chunks/framework-663f14bc8ac481eb.js:9:106907)
+    at oA (https://static.falabella.io/product-b2c-ui/450cb007/_next/static/chunks/framework-663f14bc8ac481eb.js:9:102021)
+    at x (https://static.falabella.io/product-b2c-ui/450cb007/_next/static/chunks/framework-663f14bc8ac481eb.js:33:1374)
+    at T (https://static.falabella.io/product-b2c-ui/450cb007/_next/static/chunks/framework-663f14bc8ac481eb.js:33:1904)
+[    1102ms] Uncaught Error: Minified React error #418; visit https://reactjs.org/docs/error-decoder.html?invariant=418 for the full message or use the non-minified dev environment for full errors and additional helpful warnings.
+    at lR (https://static.falabella.io/product-b2c-ui/450cb007/_next/static/chunks/framework-663f14bc8ac481eb.js:9:47102)
+    at i (https://static.falabella.io/product-b2c-ui/450cb007/_next/static/chunks/framework-663f14bc8ac481eb.js:9:121372)
+    at o2 (https://static.falabella.io/product-b2c-ui/450cb007/_next/static/chunks/framework-663f14bc8ac481eb.js:9:107116)
+    at o0 (https://static.falabella.io/product-b2c-ui/450cb007/_next/static/chunks/framework-663f14bc8ac481eb.js:9:107044)
+    at oJ (https://static.falabella.io/product-b2c-ui/450cb007/_next/static/chunks/framework-663f14bc8ac481eb.js:9:106907)
+    at oA (https://static.falabella.io/product-b2c-ui/450cb007/_next/static/chunks/framework-663f14bc8ac481eb.js:9:102021)
+    at x (https://static.falabella.io/product-b2c-ui/450cb007/_next/static/chunks/framework-663f14bc8ac481eb.js:33:1374)
+    at T (https://static.falabella.io/product-b2c-ui/450cb007/_next/static/chunks/framework-663f14bc8ac481eb.js:33:1904)
+[    1102ms] Uncaught Error: Minified React error #418; visit https://reactjs.org/docs/error-decoder.html?invariant=418 for the full message or use the non-minified dev environment for full errors and additional helpful warnings.
+    at lR (https://static.falabella.io/product-b2c-ui/450cb007/_next/static/chunks/framework-663f14bc8ac481eb.js:9:47102)
+    at i (https://static.falabella.io/product-b2c-ui/450cb007/_next/static/chunks/framework-663f14bc8ac481eb.js:9:121372)
+    at o2 (https://static.falabella.io/product-b2c-ui/450cb007/_next/static/chunks/framework-663f14bc8ac481eb.js:9:107116)
+    at o0 (https://static.falabella.io/product-b2c-ui/450cb007/_next/static/chunks/framework-663f14bc8ac481eb.js:9:107044)
+    at oJ (https://static.falabella.io/product-b2c-ui/450cb007/_next/static/chunks/framework-663f14bc8ac481eb.js:9:106907)
+    at oA (https://static.falabella.io/product-b2c-ui/450cb007/_next/static/chunks/framework-663f14bc8ac481eb.js:9:102021)
+    at x (https://static.falabella.io/product-b2c-ui/450cb007/_next/static/chunks/framework-663f14bc8ac481eb.js:33:1374)
+    at T (https://static.falabella.io/product-b2c-ui/450cb007/_next/static/chunks/framework-663f14bc8ac481eb.js:33:1904)
+[    1102ms] Uncaught Error: Minified React error #418; visit https://reactjs.org/docs/error-decoder.html?invariant=418 for the full message or use the non-minified dev environment for full errors and additional helpful warnings.
+    at lR (https://static.falabella.io/product-b2c-ui/450cb007/_next/static/chunks/framework-663f14bc8ac481eb.js:9:47102)
+    at i (https://static.falabella.io/product-b2c-ui/450cb007/_next/static/chunks/framework-663f14bc8ac481eb.js:9:121372)
+    at o2 (https://static.falabella.io/product-b2c-ui/450cb007/_next/static/chunks/framework-663f14bc8ac481eb.js:9:107116)
+    at o0 (https://static.falabella.io/product-b2c-ui/450cb007/_next/static/chunks/framework-663f14bc8ac481eb.js:9:107044)
+    at oJ (https://static.falabella.io/product-b2c-ui/450cb007/_next/static/chunks/framework-663f14bc8ac481eb.js:9:106907)
+    at oA (https://static.falabella.io/product-b2c-ui/450cb007/_next/static/chunks/framework-663f14bc8ac481eb.js:9:102021)
+    at x (https://static.falabella.io/product-b2c-ui/450cb007/_next/static/chunks/framework-663f14bc8ac481eb.js:33:1374)
+    at T (https://static.falabella.io/product-b2c-ui/450cb007/_next/static/chunks/framework-663f14bc8ac481eb.js:33:1904)
+[    1102ms] Uncaught Error: Minified React error #418; visit https://reactjs.org/docs/error-decoder.html?invariant=418 for the full message or use the non-minified dev environment for full errors and additional helpful warnings.
+    at lR (https://static.falabella.io/product-b2c-ui/450cb007/_next/static/chunks/framework-663f14bc8ac481eb.js:9:47102)
+    at i (https://static.falabella.io/product-b2c-ui/450cb007/_next/static/chunks/framework-663f14bc8ac481eb.js:9:121372)
+    at o2 (https://static.falabella.io/product-b2c-ui/450cb007/_next/static/chunks/framework-663f14bc8ac481eb.js:9:107116)
+    at o0 (https://static.falabella.io/product-b2c-ui/450cb007/_next/static/chunks/framework-663f14bc8ac481eb.js:9:107044)
+    at oJ (https://static.falabella.io/product-b2c-ui/450cb007/_next/static/chunks/framework-663f14bc8ac481eb.js:9:106907)
+    at oA (https://static.falabella.io/product-b2c-ui/450cb007/_next/static/chunks/framework-663f14bc8ac481eb.js:9:102021)
+    at x (https://static.falabella.io/product-b2c-ui/450cb007/_next/static/chunks/framework-663f14bc8ac481eb.js:33:1374)
+    at T (https://static.falabella.io/product-b2c-ui/450cb007/_next/static/chunks/framework-663f14bc8ac481eb.js:33:1904)
+[    1102ms] Uncaught Error: Minified React error #418; visit https://reactjs.org/docs/error-decoder.html?invariant=418 for the full message or use the non-minified dev environment for full errors and additional helpful warnings.
+    at lR (https://static.falabella.io/product-b2c-ui/450cb007/_next/static/chunks/framework-663f14bc8ac481eb.js:9:47102)
+    at i (https://static.falabella.io/product-b2c-ui/450cb007/_next/static/chunks/framework-663f14bc8ac481eb.js:9:121372)
+    at o2 (https://static.falabella.io/product-b2c-ui/450cb007/_next/static/chunks/framework-663f14bc8ac481eb.js:9:107116)
+    at o0 (https://static.falabella.io/product-b2c-ui/450cb007/_next/static/chunks/framework-663f14bc8ac481eb.js:9:107044)
+    at oJ (https://static.falabella.io/product-b2c-ui/450cb007/_next/static/chunks/framework-663f14bc8ac481eb.js:9:106907)
+    at oA (https://static.falabella.io/product-b2c-ui/450cb007/_next/static/chunks/framework-663f14bc8ac481eb.js:9:102021)
+    at x (https://static.falabella.io/product-b2c-ui/450cb007/_next/static/chunks/framework-663f14bc8ac481eb.js:33:1374)
+    at T (https://static.falabella.io/product-b2c-ui/450cb007/_next/static/chunks/framework-663f14bc8ac481eb.js:33:1904)
+[    1102ms] Uncaught Error: Minified React error #418; visit https://reactjs.org/docs/error-decoder.html?invariant=418 for the full message or use the non-minified dev environment for full errors and additional helpful warnings.
+    at lR (https://static.falabella.io/product-b2c-ui/450cb007/_next/static/chunks/framework-663f14bc8ac481eb.js:9:47102)
+    at i (https://static.falabella.io/product-b2c-ui/450cb007/_next/static/chunks/framework-663f14bc8ac481eb.js:9:121372)
+    at o2 (https://static.falabella.io/product-b2c-ui/450cb007/_next/static/chunks/framework-663f14bc8ac481eb.js:9:107116)
+    at o0 (https://static.falabella.io/product-b2c-ui/450cb007/_next/static/chunks/framework-663f14bc8ac481eb.js:9:107044)
+    at oJ (https://static.falabella.io/product-b2c-ui/450cb007/_next/static/chunks/framework-663f14bc8ac481eb.js:9:106907)
+    at oA (https://static.falabella.io/product-b2c-ui/450cb007/_next/static/chunks/framework-663f14bc8ac481eb.js:9:102021)
+    at x (https://static.falabella.io/product-b2c-ui/450cb007/_next/static/chunks/framework-663f14bc8ac481eb.js:33:1374)
+    at T (https://static.falabella.io/product-b2c-ui/450cb007/_next/static/chunks/framework-663f14bc8ac481eb.js:33:1904)
+[    1102ms] Uncaught Error: Minified React error #418; visit https://reactjs.org/docs/error-decoder.html?invariant=418 for the full message or use the non-minified dev environment for full errors and additional helpful warnings.
+    at lR (https://static.falabella.io/product-b2c-ui/450cb007/_next/static/chunks/framework-663f14bc8ac481eb.js:9:47102)
+    at i (https://static.falabella.io/product-b2c-ui/450cb007/_next/static/chunks/framework-663f14bc8ac481eb.js:9:121372)
+    at o2 (https://static.falabella.io/product-b2c-ui/450cb007/_next/static/chunks/framework-663f14bc8ac481eb.js:9:107116)
+    at o0 (https://static.falabella.io/product-b2c-ui/450cb007/_next/static/chunks/framework-663f14bc8ac481eb.js:9:107044)
+    at oJ (https://static.falabella.io/product-b2c-ui/450cb007/_next/static/chunks/framework-663f14bc8ac481eb.js:9:106907)
+    at oA (https://static.falabella.io/product-b2c-ui/450cb007/_next/static/chunks/framework-663f14bc8ac481eb.js:9:102021)
+    at x (https://static.falabella.io/product-b2c-ui/450cb007/_next/static/chunks/framework-663f14bc8ac481eb.js:33:1374)
+    at T (https://static.falabella.io/product-b2c-ui/450cb007/_next/static/chunks/framework-663f14bc8ac481eb.js:33:1904)
+[    1102ms] Uncaught Error: Minified React error #418; visit https://reactjs.org/docs/error-decoder.html?invariant=418 for the full message or use the non-minified dev environment for full errors and additional helpful warnings.
+    at lR (https://static.falabella.io/product-b2c-ui/450cb007/_next/static/chunks/framework-663f14bc8ac481eb.js:9:47102)
+    at i (https://static.falabella.io/product-b2c-ui/450cb007/_next/static/chunks/framework-663f14bc8ac481eb.js:9:121372)
+    at o2 (https://static.falabella.io/product-b2c-ui/450cb007/_next/static/chunks/framework-663f14bc8ac481eb.js:9:107116)
+    at o0 (https://static.falabella.io/product-b2c-ui/450cb007/_next/static/chunks/framework-663f14bc8ac481eb.js:9:107044)
+    at oJ (https://static.falabella.io/product-b2c-ui/450cb007/_next/static/chunks/framework-663f14bc8ac481eb.js:9:106907)
+    at oA (https://static.falabella.io/product-b2c-ui/450cb007/_next/static/chunks/framework-663f14bc8ac481eb.js:9:102021)
+    at x (https://static.falabella.io/product-b2c-ui/450cb007/_next/static/chunks/framework-663f14bc8ac481eb.js:33:1374)
+    at T (https://static.falabella.io/product-b2c-ui/450cb007/_next/static/chunks/framework-663f14bc8ac481eb.js:33:1904)
+[    1102ms] Uncaught Error: Minified React error #418; visit https://reactjs.org/docs/error-decoder.html?invariant=418 for the full message or use the non-minified dev environment for full errors and additional helpful warnings.
+    at lR (https://static.falabella.io/product-b2c-ui/450cb007/_next/static/chunks/framework-663f14bc8ac481eb.js:9:47102)
+    at i (https://static.falabella.io/product-b2c-ui/450cb007/_next/static/chunks/framework-663f14bc8ac481eb.js:9:121372)
+    at o2 (https://static.falabella.io/product-b2c-ui/450cb007/_next/static/chunks/framework-663f14bc8ac481eb.js:9:107116)
+    at o0 (https://static.falabella.io/product-b2c-ui/450cb007/_next/static/chunks/framework-663f14bc8ac481eb.js:9:107044)
+    at oJ (https://static.falabella.io/product-b2c-ui/450cb007/_next/static/chunks/framework-663f14bc8ac481eb.js:9:106907)
+    at oA (https://static.falabella.io/product-b2c-ui/450cb007/_next/static/chunks/framework-663f14bc8ac481eb.js:9:102021)
+    at x (https://static.falabella.io/product-b2c-ui/450cb007/_next/static/chunks/framework-663f14bc8ac481eb.js:33:1374)
+    at T (https://static.falabella.io/product-b2c-ui/450cb007/_next/static/chunks/framework-663f14bc8ac481eb.js:33:1904)
+[    1102ms] Uncaught Error: Minified React error #418; visit https://reactjs.org/docs/error-decoder.html?invariant=418 for the full message or use the non-minified dev environment for full errors and additional helpful warnings.
+    at lR (https://static.falabella.io/product-b2c-ui/450cb007/_next/static/chunks/framework-663f14bc8ac481eb.js:9:47102)
+    at i (https://static.falabella.io/product-b2c-ui/450cb007/_next/static/chunks/framework-663f14bc8ac481eb.js:9:121372)
+    at o2 (https://static.falabella.io/product-b2c-ui/450cb007/_next/static/chunks/framework-663f14bc8ac481eb.js:9:107116)
+    at o0 (https://static.falabella.io/product-b2c-ui/450cb007/_next/static/chunks/framework-663f14bc8ac481eb.js:9:107044)
+    at oJ (https://static.falabella.io/product-b2c-ui/450cb007/_next/static/chunks/framework-663f14bc8ac481eb.js:9:106907)
+    at oA (https://static.falabella.io/product-b2c-ui/450cb007/_next/static/chunks/framework-663f14bc8ac481eb.js:9:102021)
+    at x (https://static.falabella.io/product-b2c-ui/450cb007/_next/static/chunks/framework-663f14bc8ac481eb.js:33:1374)
+    at T (https://static.falabella.io/product-b2c-ui/450cb007/_next/static/chunks/framework-663f14bc8ac481eb.js:33:1904)
+[    1102ms] Uncaught Error: Minified React error #418; visit https://reactjs.org/docs/error-decoder.html?invariant=418 for the full message or use the non-minified dev environment for full errors and additional helpful warnings.
+    at lR (https://static.falabella.io/product-b2c-ui/450cb007/_next/static/chunks/framework-663f14bc8ac481eb.js:9:47102)
+    at i (https://static.falabella.io/product-b2c-ui/450cb007/_next/static/chunks/framework-663f14bc8ac481eb.js:9:121372)
+    at o2 (https://static.falabella.io/product-b2c-ui/450cb007/_next/static/chunks/framework-663f14bc8ac481eb.js:9:107116)
+    at o0 (https://static.falabella.io/product-b2c-ui/450cb007/_next/static/chunks/framework-663f14bc8ac481eb.js:9:107044)
+    at oJ (https://static.falabella.io/product-b2c-ui/450cb007/_next/static/chunks/framework-663f14bc8ac481eb.js:9:106907)
+    at oA (https://static.falabella.io/product-b2c-ui/450cb007/_next/static/chunks/framework-663f14bc8ac481eb.js:9:102021)
+    at x (https://static.falabella.io/product-b2c-ui/450cb007/_next/static/chunks/framework-663f14bc8ac481eb.js:33:1374)
+    at T (https://static.falabella.io/product-b2c-ui/450cb007/_next/static/chunks/framework-663f14bc8ac481eb.js:33:1904)
+[    1103ms] Uncaught Error: Minified React error #418; visit https://reactjs.org/docs/error-decoder.html?invariant=418 for the full message or use the non-minified dev environment for full errors and additional helpful warnings.
+    at lR (https://static.falabella.io/product-b2c-ui/450cb007/_next/static/chunks/framework-663f14bc8ac481eb.js:9:47102)
+    at i (https://static.falabella.io/product-b2c-ui/450cb007/_next/static/chunks/framework-663f14bc8ac481eb.js:9:121372)
+    at o2 (https://static.falabella.io/product-b2c-ui/450cb007/_next/static/chunks/framework-663f14bc8ac481eb.js:9:107116)
+    at o0 (https://static.falabella.io/product-b2c-ui/450cb007/_next/static/chunks/framework-663f14bc8ac481eb.js:9:107044)
+    at oJ (https://static.falabella.io/product-b2c-ui/450cb007/_next/static/chunks/framework-663f14bc8ac481eb.js:9:106907)
+    at oA (https://static.falabella.io/product-b2c-ui/450cb007/_next/static/chunks/framework-663f14bc8ac481eb.js:9:102021)
+    at x (https://static.falabella.io/product-b2c-ui/450cb007/_next/static/chunks/framework-663f14bc8ac481eb.js:33:1374)
+    at T (https://static.falabella.io/product-b2c-ui/450cb007/_next/static/chunks/framework-663f14bc8ac481eb.js:33:1904)
+[    1103ms] Uncaught Error: Minified React error #418; visit https://reactjs.org/docs/error-decoder.html?invariant=418 for the full message or use the non-minified dev environment for full errors and additional helpful warnings.
+    at lR (https://static.falabella.io/product-b2c-ui/450cb007/_next/static/chunks/framework-663f14bc8ac481eb.js:9:47102)
+    at i (https://static.falabella.io/product-b2c-ui/450cb007/_next/static/chunks/framework-663f14bc8ac481eb.js:9:121372)
+    at o2 (https://static.falabella.io/product-b2c-ui/450cb007/_next/static/chunks/framework-663f14bc8ac481eb.js:9:107116)
+    at o0 (https://static.falabella.io/product-b2c-ui/450cb007/_next/static/chunks/framework-663f14bc8ac481eb.js:9:107044)
+    at oJ (https://static.falabella.io/product-b2c-ui/450cb007/_next/static/chunks/framework-663f14bc8ac481eb.js:9:106907)
+    at oA (https://static.falabella.io/product-b2c-ui/450cb007/_next/static/chunks/framework-663f14bc8ac481eb.js:9:102021)
+    at x (https://static.falabella.io/product-b2c-ui/450cb007/_next/static/chunks/framework-663f14bc8ac481eb.js:33:1374)
+    at T (https://static.falabella.io/product-b2c-ui/450cb007/_next/static/chunks/framework-663f14bc8ac481eb.js:33:1904)
+[    1103ms] Uncaught Error: Minified React error #418; visit https://reactjs.org/docs/error-decoder.html?invariant=418 for the full message or use the non-minified dev environment for full errors and additional helpful warnings.
+    at lR (https://static.falabella.io/product-b2c-ui/450cb007/_next/static/chunks/framework-663f14bc8ac481eb.js:9:47102)
+    at i (https://static.falabella.io/product-b2c-ui/450cb007/_next/static/chunks/framework-663f14bc8ac481eb.js:9:121372)
+    at o2 (https://static.falabella.io/product-b2c-ui/450cb007/_next/static/chunks/framework-663f14bc8ac481eb.js:9:107116)
+    at o0 (https://static.falabella.io/product-b2c-ui/450cb007/_next/static/chunks/framework-663f14bc8ac481eb.js:9:107044)
+    at oJ (https://static.falabella.io/product-b2c-ui/450cb007/_next/static/chunks/framework-663f14bc8ac481eb.js:9:106907)
+    at oA (https://static.falabella.io/product-b2c-ui/450cb007/_next/static/chunks/framework-663f14bc8ac481eb.js:9:102021)
+    at x (https://static.falabella.io/product-b2c-ui/450cb007/_next/static/chunks/framework-663f14bc8ac481eb.js:33:1374)
+    at T (https://static.falabella.io/product-b2c-ui/450cb007/_next/static/chunks/framework-663f14bc8ac481eb.js:33:1904)
+[    1103ms] Uncaught Error: Minified React error #418; visit https://reactjs.org/docs/error-decoder.html?invariant=418 for the full message or use the non-minified dev environment for full errors and additional helpful warnings.
+    at lR (https://static.falabella.io/product-b2c-ui/450cb007/_next/static/chunks/framework-663f14bc8ac481eb.js:9:47102)
+    at i (https://static.falabella.io/product-b2c-ui/450cb007/_next/static/chunks/framework-663f14bc8ac481eb.js:9:121372)
+    at o2 (https://static.falabella.io/product-b2c-ui/450cb007/_next/static/chunks/framework-663f14bc8ac481eb.js:9:107116)
+    at o0 (https://static.falabella.io/product-b2c-ui/450cb007/_next/static/chunks/framework-663f14bc8ac481eb.js:9:107044)
+    at oJ (https://static.falabella.io/product-b2c-ui/450cb007/_next/static/chunks/framework-663f14bc8ac481eb.js:9:106907)
+    at oA (https://static.falabella.io/product-b2c-ui/450cb007/_next/static/chunks/framework-663f14bc8ac481eb.js:9:102021)
+    at x (https://static.falabella.io/product-b2c-ui/450cb007/_next/static/chunks/framework-663f14bc8ac481eb.js:33:1374)
+    at T (https://static.falabella.io/product-b2c-ui/450cb007/_next/static/chunks/framework-663f14bc8ac481eb.js:33:1904)
+[    1103ms] Uncaught Error: Minified React error #418; visit https://reactjs.org/docs/error-decoder.html?invariant=418 for the full message or use the non-minified dev environment for full errors and additional helpful warnings.
+    at lR (https://static.falabella.io/product-b2c-ui/450cb007/_next/static/chunks/framework-663f14bc8ac481eb.js:9:47102)
+    at i (https://static.falabella.io/product-b2c-ui/450cb007/_next/static/chunks/framework-663f14bc8ac481eb.js:9:121372)
+    at o2 (https://static.falabella.io/product-b2c-ui/450cb007/_next/static/chunks/framework-663f14bc8ac481eb.js:9:107116)
+    at o0 (https://static.falabella.io/product-b2c-ui/450cb007/_next/static/chunks/framework-663f14bc8ac481eb.js:9:107044)
+    at oJ (https://static.falabella.io/product-b2c-ui/450cb007/_next/static/chunks/framework-663f14bc8ac481eb.js:9:106907)
+    at oA (https://static.falabella.io/product-b2c-ui/450cb007/_next/static/chunks/framework-663f14bc8ac481eb.js:9:102021)
+    at x (https://static.falabella.io/product-b2c-ui/450cb007/_next/static/chunks/framework-663f14bc8ac481eb.js:33:1374)
+    at T (https://static.falabella.io/product-b2c-ui/450cb007/_next/static/chunks/framework-663f14bc8ac481eb.js:33:1904)
+[    1103ms] Uncaught Error: Minified React error #418; visit https://reactjs.org/docs/error-decoder.html?invariant=418 for the full message or use the non-minified dev environment for full errors and additional helpful warnings.
+    at lR (https://static.falabella.io/product-b2c-ui/450cb007/_next/static/chunks/framework-663f14bc8ac481eb.js:9:47102)
+    at i (https://static.falabella.io/product-b2c-ui/450cb007/_next/static/chunks/framework-663f14bc8ac481eb.js:9:121372)
+    at o2 (https://static.falabella.io/product-b2c-ui/450cb007/_next/static/chunks/framework-663f14bc8ac481eb.js:9:107116)
+    at o0 (https://static.falabella.io/product-b2c-ui/450cb007/_next/static/chunks/framework-663f14bc8ac481eb.js:9:107044)
+    at oJ (https://static.falabella.io/product-b2c-ui/450cb007/_next/static/chunks/framework-663f14bc8ac481eb.js:9:106907)
+    at oA (https://static.falabella.io/product-b2c-ui/450cb007/_next/static/chunks/framework-663f14bc8ac481eb.js:9:102021)
+    at x (https://static.falabella.io/product-b2c-ui/450cb007/_next/static/chunks/framework-663f14bc8ac481eb.js:33:1374)
+    at T (https://static.falabella.io/product-b2c-ui/450cb007/_next/static/chunks/framework-663f14bc8ac481eb.js:33:1904)
+[    1103ms] Uncaught Error: Minified React error #418; visit https://reactjs.org/docs/error-decoder.html?invariant=418 for the full message or use the non-minified dev environment for full errors and additional helpful warnings.
+    at lR (https://static.falabella.io/product-b2c-ui/450cb007/_next/static/chunks/framework-663f14bc8ac481eb.js:9:47102)
+    at i (https://static.falabella.io/product-b2c-ui/450cb007/_next/static/chunks/framework-663f14bc8ac481eb.js:9:121372)
+    at o2 (https://static.falabella.io/product-b2c-ui/450cb007/_next/static/chunks/framework-663f14bc8ac481eb.js:9:107116)
+    at o0 (https://static.falabella.io/product-b2c-ui/450cb007/_next/static/chunks/framework-663f14bc8ac481eb.js:9:107044)
+    at oJ (https://static.falabella.io/product-b2c-ui/450cb007/_next/static/chunks/framework-663f14bc8ac481eb.js:9:106907)
+    at oA (https://static.falabella.io/product-b2c-ui/450cb007/_next/static/chunks/framework-663f14bc8ac481eb.js:9:102021)
+    at x (https://static.falabella.io/product-b2c-ui/450cb007/_next/static/chunks/framework-663f14bc8ac481eb.js:33:1374)
+    at T (https://static.falabella.io/product-b2c-ui/450cb007/_next/static/chunks/framework-663f14bc8ac481eb.js:33:1904)
+[    1103ms] Uncaught Error: Minified React error #418; visit https://reactjs.org/docs/error-decoder.html?invariant=418 for the full message or use the non-minified dev environment for full errors and additional helpful warnings.
+    at lR (https://static.falabella.io/product-b2c-ui/450cb007/_next/static/chunks/framework-663f14bc8ac481eb.js:9:47102)
+    at i (https://static.falabella.io/product-b2c-ui/450cb007/_next/static/chunks/framework-663f14bc8ac481eb.js:9:121549)
+    at o2 (https://static.falabella.io/product-b2c-ui/450cb007/_next/static/chunks/framework-663f14bc8ac481eb.js:9:107116)
+    at o0 (https://static.falabella.io/product-b2c-ui/450cb007/_next/static/chunks/framework-663f14bc8ac481eb.js:9:107044)
+    at oJ (https://static.falabella.io/product-b2c-ui/450cb007/_next/static/chunks/framework-663f14bc8ac481eb.js:9:106907)
+    at oA (https://static.falabella.io/product-b2c-ui/450cb007/_next/static/chunks/framework-663f14bc8ac481eb.js:9:102021)
+    at x (https://static.falabella.io/product-b2c-ui/450cb007/_next/static/chunks/framework-663f14bc8ac481eb.js:33:1374)
+    at T (https://static.falabella.io/product-b2c-ui/450cb007/_next/static/chunks/framework-663f14bc8ac481eb.js:33:1904)
+[    1103ms] Uncaught Error: Minified React error #418; visit https://reactjs.org/docs/error-decoder.html?invariant=418 for the full message or use the non-minified dev environment for full errors and additional helpful warnings.
+    at lR (https://static.falabella.io/product-b2c-ui/450cb007/_next/static/chunks/framework-663f14bc8ac481eb.js:9:47102)
+    at i (https://static.falabella.io/product-b2c-ui/450cb007/_next/static/chunks/framework-663f14bc8ac481eb.js:9:121372)
+    at o2 (https://static.falabella.io/product-b2c-ui/450cb007/_next/static/chunks/framework-663f14bc8ac481eb.js:9:107116)
+    at o0 (https://static.falabella.io/product-b2c-ui/450cb007/_next/static/chunks/framework-663f14bc8ac481eb.js:9:107044)
+    at oJ (https://static.falabella.io/product-b2c-ui/450cb007/_next/static/chunks/framework-663f14bc8ac481eb.js:9:106907)
+    at oA (https://static.falabella.io/product-b2c-ui/450cb007/_next/static/chunks/framework-663f14bc8ac481eb.js:9:102021)
+    at x (https://static.falabella.io/product-b2c-ui/450cb007/_next/static/chunks/framework-663f14bc8ac481eb.js:33:1374)
+    at T (https://static.falabella.io/product-b2c-ui/450cb007/_next/static/chunks/framework-663f14bc8ac481eb.js:33:1904)
+[    1103ms] Uncaught Error: Minified React error #418; visit https://reactjs.org/docs/error-decoder.html?invariant=418 for the full message or use the non-minified dev environment for full errors and additional helpful warnings.
+    at lR (https://static.falabella.io/product-b2c-ui/450cb007/_next/static/chunks/framework-663f14bc8ac481eb.js:9:47102)
+    at i (https://static.falabella.io/product-b2c-ui/450cb007/_next/static/chunks/framework-663f14bc8ac481eb.js:9:121372)
+    at o2 (https://static.falabella.io/product-b2c-ui/450cb007/_next/static/chunks/framework-663f14bc8ac481eb.js:9:107116)
+    at o0 (https://static.falabella.io/product-b2c-ui/450cb007/_next/static/chunks/framework-663f14bc8ac481eb.js:9:107044)
+    at oJ (https://static.falabella.io/product-b2c-ui/450cb007/_next/static/chunks/framework-663f14bc8ac481eb.js:9:106907)
+    at oA (https://static.falabella.io/product-b2c-ui/450cb007/_next/static/chunks/framework-663f14bc8ac481eb.js:9:102021)
+    at x (https://static.falabella.io/product-b2c-ui/450cb007/_next/static/chunks/framework-663f14bc8ac481eb.js:33:1374)
+    at T (https://static.falabella.io/product-b2c-ui/450cb007/_next/static/chunks/framework-663f14bc8ac481eb.js:33:1904)
+[    1103ms] Uncaught Error: Minified React error #418; visit https://reactjs.org/docs/error-decoder.html?invariant=418 for the full message or use the non-minified dev environment for full errors and additional helpful warnings.
+    at lR (https://static.falabella.io/product-b2c-ui/450cb007/_next/static/chunks/framework-663f14bc8ac481eb.js:9:47102)
+    at i (https://static.falabella.io/product-b2c-ui/450cb007/_next/static/chunks/framework-663f14bc8ac481eb.js:9:121372)
+    at o2 (https://static.falabella.io/product-b2c-ui/450cb007/_next/static/chunks/framework-663f14bc8ac481eb.js:9:107116)
+    at o0 (https://static.falabella.io/product-b2c-ui/450cb007/_next/static/chunks/framework-663f14bc8ac481eb.js:9:107044)
+    at oJ (https://static.falabella.io/product-b2c-ui/450cb007/_next/static/chunks/framework-663f14bc8ac481eb.js:9:106907)
+    at oA (https://static.falabella.io/product-b2c-ui/450cb007/_next/static/chunks/framework-663f14bc8ac481eb.js:9:102021)
+    at x (https://static.falabella.io/product-b2c-ui/450cb007/_next/static/chunks/framework-663f14bc8ac481eb.js:33:1374)
+    at T (https://static.falabella.io/product-b2c-ui/450cb007/_next/static/chunks/framework-663f14bc8ac481eb.js:33:1904)
+[    1103ms] Uncaught Error: Minified React error #418; visit https://reactjs.org/docs/error-decoder.html?invariant=418 for the full message or use the non-minified dev environment for full errors and additional helpful warnings.
+    at lR (https://static.falabella.io/product-b2c-ui/450cb007/_next/static/chunks/framework-663f14bc8ac481eb.js:9:47102)
+    at i (https://static.falabella.io/product-b2c-ui/450cb007/_next/static/chunks/framework-663f14bc8ac481eb.js:9:121372)
+    at o2 (https://static.falabella.io/product-b2c-ui/450cb007/_next/static/chunks/framework-663f14bc8ac481eb.js:9:107116)
+    at o0 (https://static.falabella.io/product-b2c-ui/450cb007/_next/static/chunks/framework-663f14bc8ac481eb.js:9:107044)
+    at oJ (https://static.falabella.io/product-b2c-ui/450cb007/_next/static/chunks/framework-663f14bc8ac481eb.js:9:106907)
+    at oA (https://static.falabella.io/product-b2c-ui/450cb007/_next/static/chunks/framework-663f14bc8ac481eb.js:9:102021)
+    at x (https://static.falabella.io/product-b2c-ui/450cb007/_next/static/chunks/framework-663f14bc8ac481eb.js:33:1374)
+    at T (https://static.falabella.io/product-b2c-ui/450cb007/_next/static/chunks/framework-663f14bc8ac481eb.js:33:1904)
+[    1103ms] Uncaught Error: Minified React error #418; visit https://reactjs.org/docs/error-decoder.html?invariant=418 for the full message or use the non-minified dev environment for full errors and additional helpful warnings.
+    at lR (https://static.falabella.io/product-b2c-ui/450cb007/_next/static/chunks/framework-663f14bc8ac481eb.js:9:47102)
+    at i (https://static.falabella.io/product-b2c-ui/450cb007/_next/static/chunks/framework-663f14bc8ac481eb.js:9:121372)
+    at o2 (https://static.falabella.io/product-b2c-ui/450cb007/_next/static/chunks/framework-663f14bc8ac481eb.js:9:107116)
+    at o0 (https://static.falabella.io/product-b2c-ui/450cb007/_next/static/chunks/framework-663f14bc8ac481eb.js:9:107044)
+    at oJ (https://static.falabella.io/product-b2c-ui/450cb007/_next/static/chunks/framework-663f14bc8ac481eb.js:9:106907)
+    at oA (https://static.falabella.io/product-b2c-ui/450cb007/_next/static/chunks/framework-663f14bc8ac481eb.js:9:102021)
+    at x (https://static.falabella.io/product-b2c-ui/450cb007/_next/static/chunks/framework-663f14bc8ac481eb.js:33:1374)
+    at T (https://static.falabella.io/product-b2c-ui/450cb007/_next/static/chunks/framework-663f14bc8ac481eb.js:33:1904)
+[    1103ms] Uncaught Error: Minified React error #418; visit https://reactjs.org/docs/error-decoder.html?invariant=418 for the full message or use the non-minified dev environment for full errors and additional helpful warnings.
+    at lR (https://static.falabella.io/product-b2c-ui/450cb007/_next/static/chunks/framework-663f14bc8ac481eb.js:9:47102)
+    at i (https://static.falabella.io/product-b2c-ui/450cb007/_next/static/chunks/framework-663f14bc8ac481eb.js:9:121372)
+    at o2 (https://static.falabella.io/product-b2c-ui/450cb007/_next/static/chunks/framework-663f14bc8ac481eb.js:9:107116)
+    at o0 (https://static.falabella.io/product-b2c-ui/450cb007/_next/static/chunks/framework-663f14bc8ac481eb.js:9:107044)
+    at oJ (https://static.falabella.io/product-b2c-ui/450cb007/_next/static/chunks/framework-663f14bc8ac481eb.js:9:106907)
+    at oA (https://static.falabella.io/product-b2c-ui/450cb007/_next/static/chunks/framework-663f14bc8ac481eb.js:9:102021)
+    at x (https://static.falabella.io/product-b2c-ui/450cb007/_next/static/chunks/framework-663f14bc8ac481eb.js:33:1374)
+    at T (https://static.falabella.io/product-b2c-ui/450cb007/_next/static/chunks/framework-663f14bc8ac481eb.js:33:1904)
+[    1103ms] Uncaught Error: Minified React error #423; visit https://reactjs.org/docs/error-decoder.html?invariant=423 for the full message or use the non-minified dev environment for full errors and additional helpful warnings.
+    at i (https://static.falabella.io/product-b2c-ui/450cb007/_next/static/chunks/framework-663f14bc8ac481eb.js:9:121036)
+    at o2 (https://static.falabella.io/product-b2c-ui/450cb007/_next/static/chunks/framework-663f14bc8ac481eb.js:9:107116)
+    at o0 (https://static.falabella.io/product-b2c-ui/450cb007/_next/static/chunks/framework-663f14bc8ac481eb.js:9:107044)
+    at oJ (https://static.falabella.io/product-b2c-ui/450cb007/_next/static/chunks/framework-663f14bc8ac481eb.js:9:106907)
+    at oj (https://static.falabella.io/product-b2c-ui/450cb007/_next/static/chunks/framework-663f14bc8ac481eb.js:9:103694)
+    at oA (https://static.falabella.io/product-b2c-ui/450cb007/_next/static/chunks/framework-663f14bc8ac481eb.js:9:102249)
+    at x (https://static.falabella.io/product-b2c-ui/450cb007/_next/static/chunks/framework-663f14bc8ac481eb.js:33:1374)
+    at T (https://static.falabella.io/product-b2c-ui/450cb007/_next/static/chunks/framework-663f14bc8ac481eb.js:33:1904)
+[    1147ms] [LOG] assistantHelperTheme: {primary: #0072CE, primarySoft: #C2DDF3, secondary: #343E49, text: #0D151C, foreground: #FFFFFF} @ https://static.falabella.io/product-b2c-ui/450cb007/_next/static/chunks/pages/_app-68788af49fae21cc.js:8
+[    1404ms] [LOG] assistantHelperTheme: {primary: #0072CE, primarySoft: #C2DDF3, secondary: #343E49, text: #0D151C, foreground: #FFFFFF} @ https://static.falabella.io/product-b2c-ui/450cb007/_next/static/chunks/pages/_app-68788af49fae21cc.js:8
+[    1442ms] [LOG] assistantHelperTheme: {primary: #0072CE, primarySoft: #C2DDF3, secondary: #343E49, text: #0D151C, foreground: #FFFFFF} @ https://static.falabella.io/product-b2c-ui/450cb007/_next/static/chunks/pages/_app-68788af49fae21cc.js:8
+[    1690ms] [LOG] [Flowbox] Interceptor instalado @ :141
+[    1706ms] [WARNING] %cYou are using a cased client name (%cFalabella%c) in the bv.js URL.
+        Please use this URL instead: %chttps://apps.bazaarvoice.com/deployments/falabella/sodimac_standalone/production/es_CL/bv.js%c.
+        For details, see the Conversations Implementation section of https://knowledge.bazaarvoice.com. color: #0b6392; font-size:1.1em; text-decoration:none; font-weight:normal; color:black; font-size:1.1em; font-weight:bold; color: #0b6392; font-size:1.1em; text-decoration:none; font-weight:normal; font-size:1.0em; font-weight:lighter; color: #0b6392; font-size:1.1em; text-decoration:none; font-weight:normal; @ https://apps.bazaarvoice.com/bv.js:23
+[    2048ms] [INFO] AR_VWR_INF: Version: 1.11.8 @ https://ar-viewer.motiondisplays.com/static/js/main.7d0e3607.chunk.js:1
+[   13788ms] [ERROR] Failed to load resource: the server responded with a status of 400 () @ https://www.falabella.com/s/browse/v2/recommended-products/cl?channel=standalone_web&productId=110133307&variantId=110133309&userId=34729ebccfc58dba75f037d4fd5d87f6ce9fe45ad1856000756ee16c7147a44a&zones=DISTRICT,PCL5400,PCL7131,PCL184,PCL188,INT_MLA,PCL4984,INT_360LION,PCL4980,PCL7328,CHILEXPRESS_20,PCL1851,5,PCL860,INT_SUNYOU,PCL4982,ZL_PAPUDO,PCL1206,CT_VALPARAISO_4,PCL1963,PCL6637,50303,PCL1039,PAPU,PCL774,PCL3108,1234,PCL1253,INT_CHILEXPRESS,PCL4983,PCL3633,INT_DHL,PCL4981,BX_R05_INFLUENCIA,PCL240,PCL7009,COUNTRY,PCL5273,COUNTY,PCL5304,TOWN,PCL5821,CT_VALPARAISO_6,PCL1962,PCL7222,STATE,PCL5278,V_INTERNATIONAL,PCL1338,PCL6656,STARKEN_50,PCL3283,CHILE_INTERNATIONAL,PCL1364&categoryId=G20010505&webCategoryId=CATG10053&site=so_com&slots=PDP-HRT-5&brandName=SENSI%20DACQUA&sellerId=SODIMAC_CHILE&politicalId=f25126ba-1a7f-455a-8eb3-bb682c0328f8&pageType=PDP&priceGroupId=16&merchantCategoryId=0313060101&gCategory=G20010505&enableBuyTogether=false:1
+[   13789ms] [ERROR] {error: Error: Error Fetching GET https://www.falabella.com/s/browse/v2/recommended-products/cl?channel=sta…, tenant: cl, tracingHeaders: Object, timestamp: 2026-12-10T20:08:27.081Z} @ https://static.falabella.io/product-b2c-ui/450cb007/_next/static/chunks/pages/_app-68788af49fae21cc.js:15
+[   13808ms] [ERROR] Failed to load resource: the server responded with a status of 404 () @ https://www.falabella.com/s/browse/v2/recommended-products/cl?channel=standalone_web&productId=110133307&variantId=110133309&userId=34729ebccfc58dba75f037d4fd5d87f6ce9fe45ad1856000756ee16c7147a44a&zones=DISTRICT,PCL5400,PCL7131,PCL184,PCL188,INT_MLA,PCL4984,INT_360LION,PCL4980,PCL7328,CHILEXPRESS_20,PCL1851,5,PCL860,INT_SUNYOU,PCL4982,ZL_PAPUDO,PCL1206,CT_VALPARAISO_4,PCL1963,PCL6637,50303,PCL1039,PAPU,PCL774,PCL3108,1234,PCL1253,INT_CHILEXPRESS,PCL4983,PCL3633,INT_DHL,PCL4981,BX_R05_INFLUENCIA,PCL240,PCL7009,COUNTRY,PCL5273,COUNTY,PCL5304,TOWN,PCL5821,CT_VALPARAISO_6,PCL1962,PCL7222,STATE,PCL5278,V_INTERNATIONAL,PCL1338,PCL6656,STARKEN_50,PCL3283,CHILE_INTERNATIONAL,PCL1364&categoryId=G20010505&webCategoryId=CATG10053&site=so_com&slots=PDP-HRT-1&brandName=SENSI%20DACQUA&sellerId=SODIMAC_CHILE&politicalId=f25126ba-1a7f-455a-8eb3-bb682c0328f8&pageType=PDP&priceGroupId=16&merchantCategoryId=0313060101&gCategory=G20010505&enableBuyTogether=false:1
+[   13808ms] [ERROR] {error: Error: Error Fetching GET https://www.falabella.com/s/browse/v2/recommended-products/cl?channel=sta…, tenant: cl, tracingHeaders: Object, timestamp: 2026-12-10T20:08:27.101Z} @ https://static.falabella.io/product-b2c-ui/450cb007/_next/static/chunks/pages/_app-68788af49fae21cc.js:15
+[   30686ms] [ERROR] Failed to load resource: the server responded with a status of 400 () @ https://www.falabella.com/s/browse/v2/recommended-products/cl?channel=standalone_web&productId=110133307&variantId=110133309&userId=34729ebccfc58dba75f037d4fd5d87f6ce9fe45ad1856000756ee16c7147a44a&zones=DISTRICT,PCL5400,PCL7131,PCL184,PCL188,INT_MLA,PCL4984,INT_360LION,PCL4980,PCL7328,CHILEXPRESS_20,PCL1851,5,PCL860,INT_SUNYOU,PCL4982,ZL_PAPUDO,PCL1206,CT_VALPARAISO_4,PCL1963,PCL6637,50303,PCL1039,PAPU,PCL774,PCL3108,1234,PCL1253,INT_CHILEXPRESS,PCL4983,PCL3633,INT_DHL,PCL4981,BX_R05_INFLUENCIA,PCL240,PCL7009,COUNTRY,PCL5273,COUNTY,PCL5304,TOWN,PCL5821,CT_VALPARAISO_6,PCL1962,PCL7222,STATE,PCL5278,V_INTERNATIONAL,PCL1338,PCL6656,STARKEN_50,PCL3283,CHILE_INTERNATIONAL,PCL1364&categoryId=G20010505&webCategoryId=CATG10053&site=so_com&slots=PDP-HRT-7&brandName=SENSI%20DACQUA&sellerId=SODIMAC_CHILE&politicalId=f25126ba-1a7f-455a-8eb3-bb682c0328f8&pageType=PDP&priceGroupId=16&merchantCategoryId=0313060101&gCategory=G20010505&enableBuyTogether=false:1
+[   30695ms] [ERROR] {error: Error: Error Fetching GET https://www.falabella.com/s/browse/v2/recommended-products/cl?channel=sta…, tenant: cl, tracingHeaders: Object, timestamp: 2026-12-10T20:08:43.987Z} @ https://static.falabella.io/product-b2c-ui/450cb007/_next/static/chunks/pages/_app-68788af49fae21cc.js:15
+[   85352ms] [LOG] assistantHelperTheme: {primary: #0072CE, primarySoft: #C2DDF3, secondary: #343E49, text: #0D151C, foreground: #FFFFFF} @ https://edge.fullstory.com/s/fs.js:2
+[   96160ms] [LOG] assistantHelperTheme: {primary: #0072CE, primarySoft: #C2DDF3, secondary: #343E49, text: #0D151C, foreground: #FFFFFF} @ https://edge.fullstory.com/s/fs.js:2
+[   96417ms] [ERROR] Failed to load resource: the server responded with a status of 400 () @ https://www.falabella.com/s/browse/v2/recommended-products/cl?channel=standalone_web&productId=110133307&variantId=110133309&userId=34729ebccfc58dba75f037d4fd5d87f6ce9fe45ad1856000756ee16c7147a44a&zones=PCL6482,PCL3651,PCL3887,INT_MLA,PCL4984,FALABELLA_FBY_BT_SDD,PCL2829,PCL3505,PCL7393,PCL4992,PCL6529,PCL7234,PCL3883,PCL1895,INT_DHL,PCL4981,PCL7232,BX_R13_BASE,PCL226,FEDEX_RM_URB,PCL2520,1234,PCL1223,PCL6992,PCL109,PCL3136,PCL3127,ZL_PENALOLEN,PCL643,REVERSE_RM_REDPROPIA_ZONA_B,PCL3144,PCL6702,INT_SUNYOU,PCL4982,CHILEXPRESS_8,PCL1839,PCL7241,PCL6668,INT_CHILEXPRESS,PCL4983,FBY_BT_SALIDA_DIRECTA,PCL2288,PCL6700,130623,PCL1046,PCL7090,PCL184,PCL7394,13_RM_ORIENTE,PCL2832,PCL6655,PCL7004,INT_360LION,PCL4980,IKEA_RM_HD_24,PCL3031,PCL3577,HUB_SALIDA_DIRECTA_RM,PCL2120,PCL3687,PCL3676,PCL3139,PCL3099,PCL7327,PCL3661,PCL6641,COUNTY,PCL5333,PCL5079,COUNTRY,PCL5273,STARKEN_R13,PCL3041,FBY_RM_M,PCL2380,STATE,PCL5286,PCL7222,PCL5090,REVERSE_RM_BX,PCL2999,PCL3504,PCL2511,SDD_FBY,PCL2976,PCL6976,PCL5231,PCL1341,3045,PCL1486,PCL6986,PCL2890,FALABELLA_FBY_SDD,PCL2269,PCL7240,PLOL,PCL555,PCL5003,RM,PCL94,PCL108,PCL6488,DISTRICT,PCL5624,PCL6589,CHILE_INTERNATIONAL,PCL1364,13,PCL861,PCL2792,PCL5002&categoryId=G20010505&webCategoryId=CATG10053&site=so_com&slots=PDP-HRT-7&brandName=SENSI%20DACQUA&sellerId=SODIMAC_CHILE&politicalId=7495a248-017d-4e70-b753-9c0ebfe6667c&pageType=PDP&priceGroupId=66&merchantCategoryId=0313060101&gCategory=G20010505&enableBuyTogether=false:1
+[   96417ms] [ERROR] Failed to load resource: the server responded with a status of 404 () @ https://www.falabella.com/s/browse/v2/recommended-products/cl?channel=standalone_web&productId=110133307&variantId=110133309&userId=34729ebccfc58dba75f037d4fd5d87f6ce9fe45ad1856000756ee16c7147a44a&zones=PCL6482,PCL3651,PCL3887,INT_MLA,PCL4984,FALABELLA_FBY_BT_SDD,PCL2829,PCL3505,PCL7393,PCL4992,PCL6529,PCL7234,PCL3883,PCL1895,INT_DHL,PCL4981,PCL7232,BX_R13_BASE,PCL226,FEDEX_RM_URB,PCL2520,1234,PCL1223,PCL6992,PCL109,PCL3136,PCL3127,ZL_PENALOLEN,PCL643,REVERSE_RM_REDPROPIA_ZONA_B,PCL3144,PCL6702,INT_SUNYOU,PCL4982,CHILEXPRESS_8,PCL1839,PCL7241,PCL6668,INT_CHILEXPRESS,PCL4983,FBY_BT_SALIDA_DIRECTA,PCL2288,PCL6700,130623,PCL1046,PCL7090,PCL184,PCL7394,13_RM_ORIENTE,PCL2832,PCL6655,PCL7004,INT_360LION,PCL4980,IKEA_RM_HD_24,PCL3031,PCL3577,HUB_SALIDA_DIRECTA_RM,PCL2120,PCL3687,PCL3676,PCL3139,PCL3099,PCL7327,PCL3661,PCL6641,COUNTY,PCL5333,PCL5079,COUNTRY,PCL5273,STARKEN_R13,PCL3041,FBY_RM_M,PCL2380,STATE,PCL5286,PCL7222,PCL5090,REVERSE_RM_BX,PCL2999,PCL3504,PCL2511,SDD_FBY,PCL2976,PCL6976,PCL5231,PCL1341,3045,PCL1486,PCL6986,PCL2890,FALABELLA_FBY_SDD,PCL2269,PCL7240,PLOL,PCL555,PCL5003,RM,PCL94,PCL108,PCL6488,DISTRICT,PCL5624,PCL6589,CHILE_INTERNATIONAL,PCL1364,13,PCL861,PCL2792,PCL5002&categoryId=G20010505&webCategoryId=CATG10053&site=so_com&slots=PDP-HRT-1&brandName=SENSI%20DACQUA&sellerId=SODIMAC_CHILE&politicalId=7495a248-017d-4e70-b753-9c0ebfe6667c&pageType=PDP&priceGroupId=66&merchantCategoryId=0313060101&gCategory=G20010505&enableBuyTogether=false:1
+[   96432ms] [ERROR] {error: Error: Error Fetching GET https://www.falabella.com/s/browse/v2/recommended-products/cl?channel=sta…, tenant: cl, tracingHeaders: Object, timestamp: 2026-12-10T20:09:49.725Z} @ https://static.falabella.io/product-b2c-ui/450cb007/_next/static/chunks/pages/_app-68788af49fae21cc.js:15
+[   96433ms] [ERROR] {error: Error: Error Fetching GET https://www.falabella.com/s/browse/v2/recommended-products/cl?channel=sta…, tenant: cl, tracingHeaders: Object, timestamp: 2026-12-10T20:09:49.725Z} @ https://static.falabella.io/product-b2c-ui/450cb007/_next/static/chunks/pages/_app-68788af49fae21cc.js:15
+[   96450ms] [ERROR] Failed to load resource: the server responded with a status of 400 () @ https://www.falabella.com/s/browse/v2/recommended-products/cl?channel=standalone_web&productId=110133307&variantId=110133309&userId=34729ebccfc58dba75f037d4fd5d87f6ce9fe45ad1856000756ee16c7147a44a&zones=PCL6482,PCL3651,PCL3887,INT_MLA,PCL4984,FALABELLA_FBY_BT_SDD,PCL2829,PCL3505,PCL7393,PCL4992,PCL6529,PCL7234,PCL3883,PCL1895,INT_DHL,PCL4981,PCL7232,BX_R13_BASE,PCL226,FEDEX_RM_URB,PCL2520,1234,PCL1223,PCL6992,PCL109,PCL3136,PCL3127,ZL_PENALOLEN,PCL643,REVERSE_RM_REDPROPIA_ZONA_B,PCL3144,PCL6702,INT_SUNYOU,PCL4982,CHILEXPRESS_8,PCL1839,PCL7241,PCL6668,INT_CHILEXPRESS,PCL4983,FBY_BT_SALIDA_DIRECTA,PCL2288,PCL6700,130623,PCL1046,PCL7090,PCL184,PCL7394,13_RM_ORIENTE,PCL2832,PCL6655,PCL7004,INT_360LION,PCL4980,IKEA_RM_HD_24,PCL3031,PCL3577,HUB_SALIDA_DIRECTA_RM,PCL2120,PCL3687,PCL3676,PCL3139,PCL3099,PCL7327,PCL3661,PCL6641,COUNTY,PCL5333,PCL5079,COUNTRY,PCL5273,STARKEN_R13,PCL3041,FBY_RM_M,PCL2380,STATE,PCL5286,PCL7222,PCL5090,REVERSE_RM_BX,PCL2999,PCL3504,PCL2511,SDD_FBY,PCL2976,PCL6976,PCL5231,PCL1341,3045,PCL1486,PCL6986,PCL2890,FALABELLA_FBY_SDD,PCL2269,PCL7240,PLOL,PCL555,PCL5003,RM,PCL94,PCL108,PCL6488,DISTRICT,PCL5624,PCL6589,CHILE_INTERNATIONAL,PCL1364,13,PCL861,PCL2792,PCL5002&categoryId=G20010505&webCategoryId=CATG10053&site=so_com&slots=PDP-HRT-5&brandName=SENSI%20DACQUA&sellerId=SODIMAC_CHILE&politicalId=7495a248-017d-4e70-b753-9c0ebfe6667c&pageType=PDP&priceGroupId=66&merchantCategoryId=0313060101&gCategory=G20010505&enableBuyTogether=false:1
+[   96455ms] [ERROR] {error: Error: Error Fetching GET https://www.falabella.com/s/browse/v2/recommended-products/cl?channel=sta…, tenant: cl, tracingHeaders: Object, timestamp: 2026-12-10T20:09:49.748Z} @ https://static.falabella.io/product-b2c-ui/450cb007/_next/static/chunks/pages/_app-68788af49fae21cc.js:15
+[   96949ms] [LOG] assistantHelperTheme: {primary: #0072CE, primarySoft: #C2DDF3, secondary: #343E49, text: #0D151C, foreground: #FFFFFF} @ https://edge.fullstory.com/s/fs.js:2
+[   97003ms] Uncaught (in promise) TypeError: Cannot read properties of undefined (reading 'trim')
+    at window._satellite.track (https://assets.adobedtm.com/68ade2efaac6/50ed25745533/launch-e75c8f9f59e6.min.js:4:11628)
+    at ns (https://static.falabella.io/product-b2c-ui/450cb007/_next/static/chunks/6334.593e276f8272e12f.js:1:132472)
+    at nl (https://static.falabella.io/product-b2c-ui/450cb007/_next/static/chunks/6334.593e276f8272e12f.js:1:132507)
+    at <anonymous> (https://static.falabella.io/product-b2c-ui/450cb007/_next/static/chunks/main-19f1a99d4e296ded.js:1:36134)
+    at emit (https://static.falabella.io/product-b2c-ui/450cb007/_next/static/chunks/main-19f1a99d4e296ded.js:1:36116)
+    at <anonymous> (https://static.falabella.io/product-b2c-ui/450cb007/_next/static/chunks/main-19f1a99d4e296ded.js:1:53051)
+    at s (https://static.falabella.io/product-b2c-ui/450cb007/_next/static/chunks/main-19f1a99d4e296ded.js:1:86083)
+    at c._invoke (https://static.falabella.io/product-b2c-ui/450cb007/_next/static/chunks/main-19f1a99d4e296ded.js:1:85863)
+    at e.<computed> (https://static.falabella.io/product-b2c-ui/450cb007/_next/static/chunks/main-19f1a99d4e296ded.js:1:86486)
+    at r (https://static.falabella.io/product-b2c-ui/450cb007/_next/static/chunks/main-19f1a99d4e296ded.js:1:137)
+    at u (https://static.falabella.io/product-b2c-ui/450cb007/_next/static/chunks/main-19f1a99d4e296ded.js:1:336)
+[  174827ms] [LOG] do nothing @ https://edge.fullstory.com/s/fs.js:2
+[  174828ms] [LOG] do nothing @ https://edge.fullstory.com/s/fs.js:2
+[  177877ms] [LOG] assistantHelperTheme: {primary: #0072CE, primarySoft: #C2DDF3, secondary: #343E49, text: #0D151C, foreground: #FFFFFF} @ https://edge.fullstory.com/s/fs.js:2
+[  177921ms] [LOG] do nothing @ https://edge.fullstory.com/s/fs.js:2
+[  177925ms] [LOG] assistantHelperTheme: {primary: #0072CE, primarySoft: #C2DDF3, secondary: #343E49, text: #0D151C, foreground: #FFFFFF} @ https://edge.fullstory.com/s/fs.js:2
+[  177934ms] [LOG] do nothing @ https://edge.fullstory.com/s/fs.js:2
+[  182748ms] [LOG] assistantHelperTheme: {primary: #0072CE, primarySoft: #C2DDF3, secondary: #343E49, text: #0D151C, foreground: #FFFFFF} @ https://edge.fullstory.com/s/fs.js:2
+[  183637ms] [LOG] assistantHelperTheme: {primary: #0072CE, primarySoft: #C2DDF3, secondary: #343E49, text: #0D151C, foreground: #FFFFFF} @ https://edge.fullstory.com/s/fs.js:2
+[  191841ms] [LOG] assistantHelperTheme: {primary: #0072CE, primarySoft: #C2DDF3, secondary: #343E49, text: #0D151C, foreground: #FFFFFF} @ https://edge.fullstory.com/s/fs.js:2
+[  196632ms] [LOG] assistantHelperTheme: {primary: #0072CE, primarySoft: #C2DDF3, secondary: #343E49, text: #0D151C, foreground: #FFFFFF} @ https://edge.fullstory.com/s/fs.js:2
+[  198792ms] [LOG] assistantHelperTheme: {primary: #0072CE, primarySoft: #C2DDF3, secondary: #343E49, text: #0D151C, foreground: #FFFFFF} @ https://edge.fullstory.com/s/fs.js:2
+[  200872ms] [LOG] assistantHelperTheme: {primary: #0072CE, primarySoft: #C2DDF3, secondary: #343E49, text: #0D151C, foreground: #FFFFFF} @ https://edge.fullstory.com/s/fs.js:2
+[  203068ms] [LOG] assistantHelperTheme: {primary: #0072CE, primarySoft: #C2DDF3, secondary: #343E49, text: #0D151C, foreground: #FFFFFF} @ https://edge.fullstory.com/s/fs.js:2
+[  205583ms] [LOG] assistantHelperTheme: {primary: #0072CE, primarySoft: #C2DDF3, secondary: #343E49, text: #0D151C, foreground: #FFFFFF} @ https://edge.fullstory.com/s/fs.js:2
+[  215164ms] [LOG] assistantHelperTheme: {primary: #0072CE, primarySoft: #C2DDF3, secondary: #343E49, text: #0D151C, foreground: #FFFFFF} @ https://edge.fullstory.com/s/fs.js:2
+[  217990ms] [LOG] assistantHelperTheme: {primary: #0072CE, primarySoft: #C2DDF3, secondary: #343E49, text: #0D151C, foreground: #FFFFFF} @ https://edge.fullstory.com/s/fs.js:2
+[ 2121880ms] [LOG] assistantHelperTheme: {primary: #0072CE, primarySoft: #C2DDF3, secondary: #343E49, text: #0D151C, foreground: #FFFFFF} @ https://edge.fullstory.com/s/fs.js:2
+[ 2121935ms] [LOG] assistantHelperTheme: {primary: #0072CE, primarySoft: #C2DDF3, secondary: #343E49, text: #0D151C, foreground: #FFFFFF} @ https://edge.fullstory.com/s/fs.js:2
+[ 2124964ms] [LOG] assistantHelperTheme: {primary: #0072CE, primarySoft: #C2DDF3, secondary: #343E49, text: #0D151C, foreground: #FFFFFF} @ https://edge.fullstory.com/s/fs.js:2
+[ 2125463ms] [LOG] assistantHelperTheme: {primary: #0072CE, primarySoft: #C2DDF3, secondary: #343E49, text: #0D151C, foreground: #FFFFFF} @ https://edge.fullstory.com/s/fs.js:2
+[ 2127786ms] [LOG] assistantHelperTheme: {primary: #0072CE, primarySoft: #C2DDF3, secondary: #343E49, text: #0D151C, foreground: #FFFFFF} @ https://edge.fullstory.com/s/fs.js:2
+[ 2129811ms] [LOG] assistantHelperTheme: {primary: #0072CE, primarySoft: #C2DDF3, secondary: #343E49, text: #0D151C, foreground: #FFFFFF} @ https://edge.fullstory.com/s/fs.js:2
+[ 2131699ms] [LOG] assistantHelperTheme: {primary: #0072CE, primarySoft: #C2DDF3, secondary: #343E49, text: #0D151C, foreground: #FFFFFF} @ https://edge.fullstory.com/s/fs.js:2
+[ 2131746ms] [LOG] assistantHelperTheme: {primary: #0072CE, primarySoft: #C2DDF3, secondary: #343E49, text: #0D151C, foreground: #FFFFFF} @ https://edge.fullstory.com/s/fs.js:2
+[ 2139112ms] [ERROR] Failed to load resource: the server responded with a status of 429 () @ https://faro.falabella.io/collect:1
+[ 2139169ms] [ERROR] Failed to load resource: the server responded with a status of 429 () @ https://faro.falabella.io/collect:1
+[ 2139250ms] [ERROR] Failed to load resource: the server responded with a status of 429 () @ https://faro.falabella.io/collect:1
+[ 2139341ms] [ERROR] Access to fetch at 'https://edgedc.falabella.com/ee/v1/interact?configId=f443295e-573c-48ed-809e-72f8f1e1b926&requestId=d4eb9b76-522b-4826-96c2-10e4a7b7d1f1' from origin 'https://www.sodimac.cl' has been blocked by CORS policy: Response to preflight request doesn't pass access control check: No 'Access-Control-Allow-Origin' header is present on the requested resource. @ https://www.sodimac.cl/sodimac-cl/myaccount/dashboard:1
+[ 2139341ms] [ERROR] Failed to load resource: net::ERR_FAILED @ https://edgedc.falabella.com/ee/v1/interact?configId=f443295e-573c-48ed-809e-72f8f1e1b926&requestId=d4eb9b76-522b-4826-96c2-10e4a7b7d1f1:1
+[ 2139767ms] [ERROR] Failed to load resource: the server responded with a status of 429 () @ https://faro.falabella.io/collect:1
+[ 2139992ms] [ERROR] Failed to load resource: the server responded with a status of 429 () @ https://faro.falabella.io/collect:1
+[ 2140220ms] [ERROR] Failed to load resource: the server responded with a status of 429 () @ https://faro.falabella.io/collect:1
+[ 2140477ms] [ERROR] Failed to load resource: the server responded with a status of 429 () @ https://faro.falabella.io/collect:1
+[ 2140488ms] [ERROR] Failed to load resource: the server responded with a status of 429 () @ https://faro.falabella.io/collect:1
+[ 2140589ms] [ERROR] Failed to load resource: the server responded with a status of 429 () @ https://faro.falabella.io/collect:1
+[ 2141229ms] [ERROR] Failed to load resource: the server responded with a status of 429 () @ https://faro.falabella.io/collect:1
+[ 2141618ms] [ERROR] Failed to load resource: the server responded with a status of 429 () @ https://faro.falabella.io/collect:1
+[ 2141891ms] [ERROR] Failed to load resource: the server responded with a status of 429 () @ https://faro.falabella.io/collect:1
+[ 2142989ms] [ERROR] Failed to load resource: the server responded with a status of 429 () @ https://faro.falabella.io/collect:1
+[ 2143773ms] [ERROR] Failed to load resource: the server responded with a status of 429 () @ https://faro.falabella.io/collect:1
+[ 2143773ms] [ERROR] Faro
+ @grafana/faro-web-sdk:transport-fetch
+ Delivery retries exhausted {status: 429, reason: retries-exhausted, attempts: 3, elapsedTimeMs: 4315} @ https://www.sodimac.cl/a/fa/myaccount/v1/assets/_next/static/chunks/4017.e2921599fc32d007.js:5
+[ 2144177ms] [ERROR] Failed to load resource: the server responded with a status of 429 () @ https://faro.falabella.io/collect:1
+[ 2144177ms] [ERROR] Faro
+ @grafana/faro-web-sdk:transport-fetch
+ Delivery retries exhausted {status: 429, reason: retries-exhausted, attempts: 3, elapsedTimeMs: 4220} @ https://www.sodimac.cl/a/fa/myaccount/v1/assets/_next/static/chunks/4017.e2921599fc32d007.js:5
+[ 2144186ms] [ERROR] Failed to load resource: the server responded with a status of 429 () @ https://faro.falabella.io/collect:1
+[ 2146721ms] [ERROR] Failed to load resource: the server responded with a status of 429 () @ https://faro.falabella.io/collect:1
+[ 2146721ms] [ERROR] Faro
+ @grafana/faro-web-sdk:transport-fetch
+ Delivery retries exhausted {status: 429, reason: retries-exhausted, attempts: 3, elapsedTimeMs: 4013} @ https://www.sodimac.cl/a/fa/myaccount/v1/assets/_next/static/chunks/4017.e2921599fc32d007.js:5
+[ 2146741ms] [ERROR] Access to fetch at 'https://edgedc.falabella.com/ee/v1/interact?configId=f443295e-573c-48ed-809e-72f8f1e1b926&requestId=cbddd80b-0cfa-4d01-a97c-ed03b99e5711' from origin 'https://www.sodimac.cl' has been blocked by CORS policy: Response to preflight request doesn't pass access control check: No 'Access-Control-Allow-Origin' header is present on the requested resource. @ https://www.sodimac.cl/sodimac-cl/myaccount/dashboard:1
+[ 2146742ms] [ERROR] Failed to load resource: net::ERR_FAILED @ https://edgedc.falabella.com/ee/v1/interact?configId=f443295e-573c-48ed-809e-72f8f1e1b926&requestId=cbddd80b-0cfa-4d01-a97c-ed03b99e5711:1
+[ 2146744ms] TypeError: [alloy] [DataCollector] An error occurred while executing the sendEvent command.
+Caused by: Network request failed.
+Caused by: Failed to fetch
+    at window.fetch (https://www.sodimac.cl/a/fa/myaccount/v1/assets/_next/static/chunks/4017.e2921599fc32d007.js:5:48984)
+    at https://www.sodimac.cl/a/fa/myaccount/v1/assets/_next/static/chunks/6109.82012d3cdccd3480.js:5:28156
+    at tF.with (https://www.sodimac.cl/a/fa/myaccount/v1/assets/_next/static/chunks/6109.82012d3cdccd3480.js:5:49629)
+    at l.with (https://www.sodimac.cl/a/fa/myaccount/v1/assets/_next/static/chunks/6109.82012d3cdccd3480.js:5:3367)
+    at https://www.sodimac.cl/a/fa/myaccount/v1/assets/_next/static/chunks/6109.82012d3cdccd3480.js:5:28061
+    at e (https://edge.fullstory.com/s/fs.js:2:35734)
+    at m.<computed>.m.<computed> (https://assets.sodimac.com/v3/assets/blt6a203fe6c6a9b6dd/blt3c1750921bfe38aa/fullstory.js:19:92)
+    at https://assets.adobedtm.com/68ade2efaac6/50ed25745533/launch-e75c8f9f59e6.min.js:9:24896
+    at e (https://assets.adobedtm.com/68ade2efaac6/50ed25745533/launch-e75c8f9f59e6.min.js:6:21201)
+    at https://assets.adobedtm.com/68ade2efaac6/50ed25745533/launch-e75c8f9f59e6.min.js:6:21609
+[ 2147787ms] [ERROR] Access to fetch at 'https://edgedc.falabella.com/ee/v1/interact?configId=f443295e-573c-48ed-809e-72f8f1e1b926&requestId=a414c1ac-b21e-4b38-85f4-c8ee79704346' from origin 'https://www.sodimac.cl' has been blocked by CORS policy: Response to preflight request doesn't pass access control check: No 'Access-Control-Allow-Origin' header is present on the requested resource. @ https://www.sodimac.cl/sodimac-cl/myaccount/userPersonalInformation:1
+[ 2147787ms] [ERROR] Failed to load resource: net::ERR_FAILED @ https://edgedc.falabella.com/ee/v1/interact?configId=f443295e-573c-48ed-809e-72f8f1e1b926&requestId=a414c1ac-b21e-4b38-85f4-c8ee79704346:1
+[ 2147890ms] [ERROR] Failed to load resource: the server responded with a status of 429 () @ https://faro.falabella.io/collect:1
+[ 2148138ms] [ERROR] Failed to load resource: the server responded with a status of 429 () @ https://faro.falabella.io/collect:1
+[ 2149145ms] [ERROR] Failed to load resource: the server responded with a status of 429 () @ https://faro.falabella.io/collect:1
+[ 2149149ms] [ERROR] Failed to load resource: the server responded with a status of 429 () @ https://faro.falabella.io/collect:1
+[ 2149385ms] [ERROR] Failed to load resource: the server responded with a status of 429 () @ https://faro.falabella.io/collect:1
+[ 2149389ms] [ERROR] Failed to load resource: the server responded with a status of 429 () @ https://faro.falabella.io/collect:1
+[ 2150246ms] [ERROR] Access to fetch at 'https://edgedc.falabella.com/ee/v1/interact?configId=f443295e-573c-48ed-809e-72f8f1e1b926&requestId=e001e66e-b305-4103-9a7a-4e2aa616e2d5' from origin 'https://www.sodimac.cl' has been blocked by CORS policy: Response to preflight request doesn't pass access control check: No 'Access-Control-Allow-Origin' header is present on the requested resource. @ https://www.sodimac.cl/sodimac-cl/myaccount/myAddresses:1
+[ 2150246ms] [ERROR] Failed to load resource: net::ERR_FAILED @ https://edgedc.falabella.com/ee/v1/interact?configId=f443295e-573c-48ed-809e-72f8f1e1b926&requestId=e001e66e-b305-4103-9a7a-4e2aa616e2d5:1
+[ 2150266ms] [ERROR] Failed to load resource: the server responded with a status of 429 () @ https://faro.falabella.io/collect:1
+[ 2150269ms] [ERROR] Failed to load resource: the server responded with a status of 429 () @ https://faro.falabella.io/collect:1
+[ 2150529ms] [ERROR] Failed to load resource: the server responded with a status of 429 () @ https://faro.falabella.io/collect:1
+[ 2151585ms] [ERROR] Failed to load resource: the server responded with a status of 429 () @ https://faro.falabella.io/collect:1
+[ 2153273ms] [ERROR] Failed to load resource: the server responded with a status of 429 () @ https://faro.falabella.io/collect:1
+[ 2155029ms] [ERROR] Failed to load resource: the server responded with a status of 429 () @ https://faro.falabella.io/collect:1
+[ 2160547ms] [ERROR] Failed to load resource: the server responded with a status of 429 () @ https://faro.falabella.io/collect:1
+[ 2160777ms] [ERROR] Failed to load resource: the server responded with a status of 429 () @ https://faro.falabella.io/collect:1
+[ 2161774ms] [ERROR] Failed to load resource: the server responded with a status of 429 () @ https://faro.falabella.io/collect:1
+[ 2162050ms] [ERROR] Failed to load resource: the server responded with a status of 429 () @ https://faro.falabella.io/collect:1
+[ 2162990ms] [ERROR] Failed to load resource: the server responded with a status of 429 () @ https://faro.falabella.io/collect:1
+[ 2164566ms] [ERROR] Failed to load resource: the server responded with a status of 429 () @ https://faro.falabella.io/collect:1
+[ 2164566ms] [ERROR] Faro
+ @grafana/faro-web-sdk:transport-fetch
+ Delivery retries exhausted {status: 429, reason: retries-exhausted, attempts: 3, elapsedTimeMs: 3964} @ https://www.sodimac.cl/a/fa/myaccount/v1/assets/_next/static/chunks/4017.e2921599fc32d007.js:5
+[ 2167022ms] [ERROR] Failed to load resource: the server responded with a status of 429 () @ https://faro.falabella.io/collect:1
+[ 2168370ms] [ERROR] Failed to load resource: the server responded with a status of 429 () @ https://faro.falabella.io/collect:1
+[ 2170699ms] [ERROR] Failed to load resource: the server responded with a status of 429 () @ https://faro.falabella.io/collect:1
+[ 2170699ms] [ERROR] Faro
+ @grafana/faro-web-sdk:transport-fetch
+ Delivery retries exhausted {status: 429, reason: retries-exhausted, attempts: 3, elapsedTimeMs: 3844} @ https://www.sodimac.cl/a/fa/myaccount/v1/assets/_next/static/chunks/4017.e2921599fc32d007.js:5
+[ 2170775ms] [ERROR] Failed to load resource: the server responded with a status of 429 () @ https://faro.falabella.io/collect:1
+[ 2172030ms] [ERROR] Failed to load resource: the server responded with a status of 429 () @ https://faro.falabella.io/collect:1
+[ 2173402ms] [ERROR] Failed to load resource: the server responded with a status of 429 () @ https://faro.falabella.io/collect:1
+[ 2177033ms] [ERROR] Failed to load resource: the server responded with a status of 429 () @ https://faro.falabella.io/collect:1
+[ 2178274ms] [ERROR] Failed to load resource: the server responded with a status of 429 () @ https://faro.falabella.io/collect:1
+[ 2180649ms] [ERROR] Failed to load resource: the server responded with a status of 429 () @ https://faro.falabella.io/collect:1
+[ 2180649ms] [ERROR] Faro
+ @grafana/faro-web-sdk:transport-fetch
+ Delivery retries exhausted {status: 429, reason: retries-exhausted, attempts: 3, elapsedTimeMs: 3796} @ https://www.sodimac.cl/a/fa/myaccount/v1/assets/_next/static/chunks/4017.e2921599fc32d007.js:5
+[ 2180798ms] [ERROR] Failed to load resource: the server responded with a status of 429 () @ https://faro.falabella.io/collect:1
+[ 2182029ms] [ERROR] Failed to load resource: the server responded with a status of 429 () @ https://faro.falabella.io/collect:1
+[ 2182168ms] [ERROR] Failed to load resource: the server responded with a status of 429 () @ https://faro.falabella.io/collect:1
+[ 2183208ms] [ERROR] Failed to load resource: the server responded with a status of 429 () @ https://faro.falabella.io/collect:1
+[ 2184592ms] [ERROR] Failed to load resource: the server responded with a status of 429 () @ https://faro.falabella.io/collect:1
+[ 2184593ms] [ERROR] Faro
+ @grafana/faro-web-sdk:transport-fetch
+ Delivery retries exhausted {status: 429, reason: retries-exhausted, attempts: 3, elapsedTimeMs: 3988} @ https://www.sodimac.cl/a/fa/myaccount/v1/assets/_next/static/chunks/4017.e2921599fc32d007.js:5
+[ 2187041ms] [ERROR] Failed to load resource: the server responded with a status of 429 () @ https://faro.falabella.io/collect:1
+[ 2188408ms] [ERROR] Failed to load resource: the server responded with a status of 429 () @ https://faro.falabella.io/collect:1
+[ 2195777ms] [ERROR] Failed to load resource: the server responded with a status of 429 () @ https://faro.falabella.io/collect:1
+[ 2198269ms] [ERROR] Failed to load resource: the server responded with a status of 429 () @ https://faro.falabella.io/collect:1
+[ 2198784ms] [ERROR] Failed to load resource: the server responded with a status of 429 () @ https://faro.falabella.io/collect:1
+[ 2199534ms] [ERROR] Failed to load resource: the server responded with a status of 429 () @ https://faro.falabella.io/collect:1
+[ 2199558ms] [ERROR] Failed to load resource: the server responded with a status of 429 () @ https://faro.falabella.io/collect:1
+[ 2200029ms] [ERROR] Failed to load resource: the server responded with a status of 429 () @ https://faro.falabella.io/collect:1
+[ 2202033ms] [ERROR] Failed to load resource: the server responded with a status of 429 () @ https://faro.falabella.io/collect:1
+[ 2203309ms] [ERROR] Failed to load resource: the server responded with a status of 429 () @ https://faro.falabella.io/collect:1
+[ 2205518ms] [ERROR] Failed to load resource: the server responded with a status of 429 () @ https://faro.falabella.io/collect:1
+[ 2206746ms] [ERROR] Failed to load resource: the server responded with a status of 429 () @ https://faro.falabella.io/collect:1
+[ 2206782ms] [ERROR] Failed to load resource: the server responded with a status of 429 () @ https://faro.falabella.io/collect:1
+[ 2208002ms] [ERROR] Failed to load resource: the server responded with a status of 429 () @ https://faro.falabella.io/collect:1
+[ 2209018ms] [ERROR] Failed to load resource: the server responded with a status of 429 () @ https://faro.falabella.io/collect:1
+[ 2209214ms] [ERROR] Failed to load resource: the server responded with a status of 429 () @ https://faro.falabella.io/collect:1
+[ 2209214ms] [ERROR] Faro
+ @grafana/faro-web-sdk:transport-fetch
+ Delivery retries exhausted {status: 429, reason: retries-exhausted, attempts: 3, elapsedTimeMs: 3861} @ https://www.sodimac.cl/a/fa/myaccount/v1/assets/_next/static/chunks/4017.e2921599fc32d007.js:5
+[ 2210278ms] [ERROR] Failed to load resource: the server responded with a status of 429 () @ https://faro.falabella.io/collect:1
+[ 2210282ms] [ERROR] Failed to load resource: the server responded with a status of 429 () @ https://faro.falabella.io/collect:1
+[ 2210566ms] [ERROR] Failed to load resource: the server responded with a status of 429 () @ https://faro.falabella.io/collect:1
+[ 2210566ms] [ERROR] Faro
+ @grafana/faro-web-sdk:transport-fetch
+ Delivery retries exhausted {status: 429, reason: retries-exhausted, attempts: 3, elapsedTimeMs: 3962} @ https://www.sodimac.cl/a/fa/myaccount/v1/assets/_next/static/chunks/4017.e2921599fc32d007.js:5
+[ 2210795ms] [ERROR] Failed to load resource: the server responded with a status of 429 () @ https://faro.falabella.io/collect:1
+[ 2211662ms] [ERROR] Failed to load resource: the server responded with a status of 429 () @ https://faro.falabella.io/collect:1
+[ 2212042ms] [ERROR] Failed to load resource: the server responded with a status of 429 () @ https://faro.falabella.io/collect:1
+[ 2212078ms] [ERROR] Failed to load resource: the server responded with a status of 429 () @ https://faro.falabella.io/collect:1
+[ 2212558ms] [ERROR] Failed to load resource: the server responded with a status of 429 () @ https://faro.falabella.io/collect:1
+[ 2212558ms] [ERROR] Faro
+ @grafana/faro-web-sdk:transport-fetch
+ Delivery retries exhausted {status: 429, reason: retries-exhausted, attempts: 3, elapsedTimeMs: 3705} @ https://www.sodimac.cl/a/fa/myaccount/v1/assets/_next/static/chunks/4017.e2921599fc32d007.js:5
+[ 2213319ms] [ERROR] Failed to load resource: the server responded with a status of 429 () @ https://faro.falabella.io/collect:1
+[ 2214066ms] [ERROR] Failed to load resource: the server responded with a status of 429 () @ https://faro.falabella.io/collect:1
+[ 2214066ms] [ERROR] Faro
+ @grafana/faro-web-sdk:transport-fetch
+ Delivery retries exhausted {status: 429, reason: retries-exhausted, attempts: 3, elapsedTimeMs: 3963} @ https://www.sodimac.cl/a/fa/myaccount/v1/assets/_next/static/chunks/4017.e2921599fc32d007.js:5
+[ 2214417ms] [ERROR] Failed to load resource: the server responded with a status of 429 () @ https://faro.falabella.io/collect:1
+[ 2214417ms] [ERROR] Faro
+ @grafana/faro-web-sdk:transport-fetch
+ Delivery retries exhausted {status: 429, reason: retries-exhausted, attempts: 3, elapsedTimeMs: 3813} @ https://www.sodimac.cl/a/fa/myaccount/v1/assets/_next/static/chunks/4017.e2921599fc32d007.js:5
+[ 2215786ms] [ERROR] Failed to load resource: the server responded with a status of 429 () @ https://faro.falabella.io/collect:1
+[ 2215818ms] [ERROR] Failed to load resource: the server responded with a status of 429 () @ https://faro.falabella.io/collect:1
+[ 2215819ms] [ERROR] Faro
+ @grafana/faro-web-sdk:transport-fetch
+ Delivery retries exhausted {status: 429, reason: retries-exhausted, attempts: 3, elapsedTimeMs: 3964} @ https://www.sodimac.cl/a/fa/myaccount/v1/assets/_next/static/chunks/4017.e2921599fc32d007.js:5
+[ 2216786ms] [ERROR] Failed to load resource: the server responded with a status of 429 () @ https://faro.falabella.io/collect:1
+[ 2217032ms] [ERROR] Failed to load resource: the server responded with a status of 429 () @ https://faro.falabella.io/collect:1
+[ 2217138ms] [ERROR] Failed to load resource: the server responded with a status of 429 () @ https://faro.falabella.io/collect:1
+[ 2218059ms] [ERROR] Failed to load resource: the server responded with a status of 429 () @ https://faro.falabella.io/collect:1
+[ 2218262ms] [ERROR] Failed to load resource: the server responded with a status of 429 () @ https://faro.falabella.io/collect:1
+[ 2219409ms] [ERROR] Failed to load resource: the server responded with a status of 429 () @ https://faro.falabella.io/collect:1
+[ 2219409ms] [ERROR] Faro
+ @grafana/faro-web-sdk:transport-fetch
+ Delivery retries exhausted {status: 429, reason: retries-exhausted, attempts: 3, elapsedTimeMs: 3806} @ https://www.sodimac.cl/a/fa/myaccount/v1/assets/_next/static/chunks/4017.e2921599fc32d007.js:5
+[ 2220329ms] [ERROR] Failed to load resource: the server responded with a status of 429 () @ https://faro.falabella.io/collect:1
+[ 2220329ms] [ERROR] Faro
+ @grafana/faro-web-sdk:transport-fetch
+ Delivery retries exhausted {status: 429, reason: retries-exhausted, attempts: 3, elapsedTimeMs: 3727} @ https://www.sodimac.cl/a/fa/myaccount/v1/assets/_next/static/chunks/4017.e2921599fc32d007.js:5
+[ 2220593ms] [ERROR] Failed to load resource: the server responded with a status of 429 () @ https://faro.falabella.io/collect:1
+[ 2220593ms] [ERROR] Faro
+ @grafana/faro-web-sdk:transport-fetch
+ Delivery retries exhausted {status: 429, reason: retries-exhausted, attempts: 3, elapsedTimeMs: 3739} @ https://www.sodimac.cl/a/fa/myaccount/v1/assets/_next/static/chunks/4017.e2921599fc32d007.js:5
+[ 2220777ms] [ERROR] Failed to load resource: the server responded with a status of 429 () @ https://faro.falabella.io/collect:1
+[ 2222005ms] [ERROR] Failed to load resource: the server responded with a status of 429 () @ https://faro.falabella.io/collect:1
+[ 2222037ms] [ERROR] Failed to load resource: the server responded with a status of 429 () @ https://faro.falabella.io/collect:1
+[ 2227274ms] [ERROR] Failed to load resource: the server responded with a status of 429 () @ https://faro.falabella.io/collect:1
+[ 2230777ms] [ERROR] Failed to load resource: the server responded with a status of 429 () @ https://faro.falabella.io/collect:1
+[ 2231282ms] [ERROR] Failed to load resource: the server responded with a status of 429 () @ https://faro.falabella.io/collect:1
+[ 2232080ms] [ERROR] Failed to load resource: the server responded with a status of 429 () @ https://faro.falabella.io/collect:1
+[ 2232270ms] [ERROR] Failed to load resource: the server responded with a status of 429 () @ https://faro.falabella.io/collect:1
+[ 2232581ms] [ERROR] Failed to load resource: the server responded with a status of 429 () @ https://faro.falabella.io/collect:1
+[ 2233029ms] [ERROR] Failed to load resource: the server responded with a status of 429 () @ https://faro.falabella.io/collect:1
+[ 2233586ms] [ERROR] Failed to load resource: the server responded with a status of 429 () @ https://faro.falabella.io/collect:1
+[ 2234629ms] [ERROR] Failed to load resource: the server responded with a status of 429 () @ https://faro.falabella.io/collect:1
+[ 2234629ms] [ERROR] Faro
+ @grafana/faro-web-sdk:transport-fetch
+ Delivery retries exhausted {status: 429, reason: retries-exhausted, attempts: 3, elapsedTimeMs: 4025} @ https://www.sodimac.cl/a/fa/myaccount/v1/assets/_next/static/chunks/4017.e2921599fc32d007.js:5
+[ 2234781ms] [ERROR] Failed to load resource: the server responded with a status of 429 () @ https://faro.falabella.io/collect:1
+[ 2234781ms] [ERROR] Faro
+ @grafana/faro-web-sdk:transport-fetch
+ Delivery retries exhausted {status: 429, reason: retries-exhausted, attempts: 3, elapsedTimeMs: 3678} @ https://www.sodimac.cl/a/fa/myaccount/v1/assets/_next/static/chunks/4017.e2921599fc32d007.js:5
+[ 2234877ms] [ERROR] Failed to load resource: the server responded with a status of 429 () @ https://faro.falabella.io/collect:1
+[ 2235777ms] [ERROR] Failed to load resource: the server responded with a status of 429 () @ https://faro.falabella.io/collect:1
+[ 2236773ms] [ERROR] Failed to load resource: the server responded with a status of 429 () @ https://faro.falabella.io/collect:1
+[ 2237069ms] [ERROR] Failed to load resource: the server responded with a status of 429 () @ https://faro.falabella.io/collect:1
+[ 2237414ms] [ERROR] Failed to load resource: the server responded with a status of 429 () @ https://faro.falabella.io/collect:1
+[ 2237414ms] [ERROR] Faro
+ @grafana/faro-web-sdk:transport-fetch
+ Delivery retries exhausted {status: 429, reason: retries-exhausted, attempts: 3, elapsedTimeMs: 4059} @ https://www.sodimac.cl/a/fa/myaccount/v1/assets/_next/static/chunks/4017.e2921599fc32d007.js:5
+[ 2238093ms] [ERROR] Failed to load resource: the server responded with a status of 429 () @ https://faro.falabella.io/collect:1
+[ 2239338ms] [ERROR] Failed to load resource: the server responded with a status of 429 () @ https://faro.falabella.io/collect:1
+[ 2239338ms] [ERROR] Faro
+ @grafana/faro-web-sdk:transport-fetch
+ Delivery retries exhausted {status: 429, reason: retries-exhausted, attempts: 3, elapsedTimeMs: 3735} @ https://www.sodimac.cl/a/fa/myaccount/v1/assets/_next/static/chunks/4017.e2921599fc32d007.js:5
+[ 2240773ms] [ERROR] Failed to load resource: the server responded with a status of 429 () @ https://faro.falabella.io/collect:1
+[ 2242049ms] [ERROR] Failed to load resource: the server responded with a status of 429 () @ https://faro.falabella.io/collect:1
+[ 2250778ms] [ERROR] Failed to load resource: the server responded with a status of 429 () @ https://faro.falabella.io/collect:1
+[ 2251989ms] [ERROR] Failed to load resource: the server responded with a status of 429 () @ https://faro.falabella.io/collect:1
+[ 2252029ms] [ERROR] Failed to load resource: the server responded with a status of 429 () @ https://faro.falabella.io/collect:1
+[ 2253269ms] [ERROR] Failed to load resource: the server responded with a status of 429 () @ https://faro.falabella.io/collect:1
+[ 2254517ms] [ERROR] Failed to load resource: the server responded with a status of 429 () @ https://faro.falabella.io/collect:1
+[ 2254517ms] [ERROR] Faro
+ @grafana/faro-web-sdk:transport-fetch
+ Delivery retries exhausted {status: 429, reason: retries-exhausted, attempts: 3, elapsedTimeMs: 3914} @ https://www.sodimac.cl/a/fa/myaccount/v1/assets/_next/static/chunks/4017.e2921599fc32d007.js:5
+[ 2255813ms] [ERROR] Failed to load resource: the server responded with a status of 429 () @ https://faro.falabella.io/collect:1
+[ 2255813ms] [ERROR] Faro
+ @grafana/faro-web-sdk:transport-fetch
+ Delivery retries exhausted {status: 429, reason: retries-exhausted, attempts: 3, elapsedTimeMs: 3960} @ https://www.sodimac.cl/a/fa/myaccount/v1/assets/_next/static/chunks/4017.e2921599fc32d007.js:5
+[ 2405769ms] [ERROR] Failed to load resource: the server responded with a status of 429 () @ https://faro.falabella.io/collect:1
+[ 2407029ms] [ERROR] Failed to load resource: the server responded with a status of 429 () @ https://faro.falabella.io/collect:1
+[ 2408330ms] [ERROR] Failed to load resource: the server responded with a status of 429 () @ https://faro.falabella.io/collect:1
+[ 2410781ms] [ERROR] Failed to load resource: the server responded with a status of 429 () @ https://faro.falabella.io/collect:1
+[ 2413025ms] [ERROR] Failed to load resource: the server responded with a status of 429 () @ https://faro.falabella.io/collect:1
+[ 2414300ms] [ERROR] Failed to load resource: the server responded with a status of 429 () @ https://faro.falabella.io/collect:1
+[ 2415776ms] [ERROR] Failed to load resource: the server responded with a status of 429 () @ https://faro.falabella.io/collect:1
+[ 2416628ms] [ERROR] Failed to load resource: the server responded with a status of 429 () @ https://faro.falabella.io/collect:1
+[ 2416628ms] [ERROR] Faro
+ @grafana/faro-web-sdk:transport-fetch
+ Delivery retries exhausted {status: 429, reason: retries-exhausted, attempts: 3, elapsedTimeMs: 3774} @ https://www.sodimac.cl/a/fa/myaccount/v1/assets/_next/static/chunks/4017.e2921599fc32d007.js:5
+[ 2417036ms] [ERROR] Failed to load resource: the server responded with a status of 429 () @ https://faro.falabella.io/collect:1
+[ 2417112ms] [ERROR] Failed to load resource: the server responded with a status of 429 () @ https://faro.falabella.io/collect:1
+[ 2418333ms] [ERROR] Failed to load resource: the server responded with a status of 429 () @ https://faro.falabella.io/collect:1
+[ 2420284ms] [ERROR] Failed to load resource: the server responded with a status of 429 () @ https://faro.falabella.io/collect:1
+[ 2420548ms] [ERROR] Failed to load resource: the server responded with a status of 429 () @ https://faro.falabella.io/collect:1
+[ 2420548ms] [ERROR] Faro
+ @grafana/faro-web-sdk:transport-fetch
+ Delivery retries exhausted {status: 429, reason: retries-exhausted, attempts: 3, elapsedTimeMs: 3693} @ https://www.sodimac.cl/a/fa/myaccount/v1/assets/_next/static/chunks/4017.e2921599fc32d007.js:5
+[ 2422860ms] [ERROR] Failed to load resource: the server responded with a status of 429 () @ https://faro.falabella.io/collect:1
+[ 2422864ms] [ERROR] Failed to load resource: the server responded with a status of 429 () @ https://faro.falabella.io/collect:1
+[ 2423124ms] [ERROR] Failed to load resource: the server responded with a status of 429 () @ https://faro.falabella.io/collect:1
+[ 2423508ms] [ERROR] Access to fetch at 'https://edgedc.falabella.com/ee/v1/interact?configId=f443295e-573c-48ed-809e-72f8f1e1b926&requestId=7df6f559-b474-4ebb-82ed-a659f98a81fe' from origin 'https://www.sodimac.cl' has been blocked by CORS policy: Response to preflight request doesn't pass access control check: No 'Access-Control-Allow-Origin' header is present on the requested resource. @ https://www.sodimac.cl/sodimac-cl/myaccount/myAddresses:1
+[ 2423508ms] [ERROR] Failed to load resource: net::ERR_FAILED @ https://edgedc.falabella.com/ee/v1/interact?configId=f443295e-573c-48ed-809e-72f8f1e1b926&requestId=7df6f559-b474-4ebb-82ed-a659f98a81fe:1
+[ 2423616ms] [ERROR] Failed to load resource: the server responded with a status of 429 () @ https://faro.falabella.io/collect:1
+[ 2423868ms] [ERROR] Failed to load resource: the server responded with a status of 429 () @ https://faro.falabella.io/collect:1
+[ 2424068ms] [ERROR] Failed to load resource: the server responded with a status of 429 () @ https://faro.falabella.io/collect:1
+[ 2424132ms] [ERROR] Failed to load resource: the server responded with a status of 429 () @ https://faro.falabella.io/collect:1
+[ 2424864ms] [ERROR] Failed to load resource: the server responded with a status of 429 () @ https://faro.falabella.io/collect:1
+[ 2425467ms] [ERROR] Failed to load resource: the server responded with a status of 429 () @ https://faro.falabella.io/collect:1
+[ 2426132ms] [ERROR] Failed to load resource: the server responded with a status of 429 () @ https://faro.falabella.io/collect:1
+[ 2427357ms] [ERROR] Failed to load resource: the server responded with a status of 429 () @ https://faro.falabella.io/collect:1
+[ 2427357ms] [ERROR] Faro
+ @grafana/faro-web-sdk:transport-fetch
+ Delivery retries exhausted {status: 429, reason: retries-exhausted, attempts: 3, elapsedTimeMs: 3919} @ https://www.sodimac.cl/a/fa/myaccount/v1/assets/_next/static/chunks/4017.e2921599fc32d007.js:5
+[ 2427381ms] [ERROR] Failed to load resource: the server responded with a status of 429 () @ https://faro.falabella.io/collect:1
+[ 2427492ms] [ERROR] Failed to load resource: the server responded with a status of 429 () @ https://faro.falabella.io/collect:1
+[ 2428360ms] [ERROR] Failed to load resource: the server responded with a status of 429 () @ https://faro.falabella.io/collect:1
+[ 2429869ms] [ERROR] Failed to load resource: the server responded with a status of 429 () @ https://faro.falabella.io/collect:1
+[ 2429982ms] [ERROR] Failed to load resource: the server responded with a status of 429 () @ https://faro.falabella.io/collect:1
+[ 2429982ms] [ERROR] Faro
+ @grafana/faro-web-sdk:transport-fetch
+ Delivery retries exhausted {status: 429, reason: retries-exhausted, attempts: 3, elapsedTimeMs: 4044} @ https://www.sodimac.cl/a/fa/myaccount/v1/assets/_next/static/chunks/4017.e2921599fc32d007.js:5
+[ 2431400ms] [ERROR] Access to fetch at 'https://edgedc.falabella.com/ee/v1/interact?configId=f443295e-573c-48ed-809e-72f8f1e1b926&requestId=b64cd296-830e-45dd-b0ae-354c4711a2ec' from origin 'https://www.sodimac.cl' has been blocked by CORS policy: Response to preflight request doesn't pass access control check: No 'Access-Control-Allow-Origin' header is present on the requested resource. @ https://www.sodimac.cl/sodimac-cl/myaccount/myAddresses:1
+[ 2431400ms] [ERROR] Failed to load resource: net::ERR_FAILED @ https://edgedc.falabella.com/ee/v1/interact?configId=f443295e-573c-48ed-809e-72f8f1e1b926&requestId=b64cd296-830e-45dd-b0ae-354c4711a2ec:1
+[ 2431402ms] TypeError: [alloy] [DataCollector] An error occurred while executing the sendEvent command.
+Caused by: Network request failed.
+Caused by: Failed to fetch
+    at window.fetch (https://www.sodimac.cl/a/fa/myaccount/v1/assets/_next/static/chunks/4017.e2921599fc32d007.js:5:48984)
+    at https://www.sodimac.cl/a/fa/myaccount/v1/assets/_next/static/chunks/6109.82012d3cdccd3480.js:5:28156
+    at tF.with (https://www.sodimac.cl/a/fa/myaccount/v1/assets/_next/static/chunks/6109.82012d3cdccd3480.js:5:49629)
+    at l.with (https://www.sodimac.cl/a/fa/myaccount/v1/assets/_next/static/chunks/6109.82012d3cdccd3480.js:5:3367)
+    at https://www.sodimac.cl/a/fa/myaccount/v1/assets/_next/static/chunks/6109.82012d3cdccd3480.js:5:28061
+    at e (https://edge.fullstory.com/s/fs.js:2:35734)
+    at m.<computed>.m.<computed> (https://assets.sodimac.com/v3/assets/blt6a203fe6c6a9b6dd/blt3c1750921bfe38aa/fullstory.js:19:92)
+    at https://assets.adobedtm.com/68ade2efaac6/50ed25745533/launch-e75c8f9f59e6.min.js:9:24896
+    at e (https://assets.adobedtm.com/68ade2efaac6/50ed25745533/launch-e75c8f9f59e6.min.js:6:21201)
+    at https://assets.adobedtm.com/68ade2efaac6/50ed25745533/launch-e75c8f9f59e6.min.js:6:21609
+[ 2432217ms] [ERROR] Failed to load resource: the server responded with a status of 429 () @ https://faro.falabella.io/collect:1
+[ 2432225ms] [ERROR] Failed to load resource: the server responded with a status of 429 () @ https://faro.falabella.io/collect:1
+[ 2432489ms] [ERROR] Failed to load resource: the server responded with a status of 429 () @ https://faro.falabella.io/collect:1
+[ 2432499ms] [ERROR] Access to fetch at 'https://edgedc.falabella.com/ee/v1/interact?configId=f443295e-573c-48ed-809e-72f8f1e1b926&requestId=a79d5138-5e63-4bd9-aa07-5f0beadd8c0c' from origin 'https://www.sodimac.cl' has been blocked by CORS policy: Response to preflight request doesn't pass access control check: No 'Access-Control-Allow-Origin' header is present on the requested resource. @ https://www.sodimac.cl/sodimac-cl/myaccount/myPayments:1
+[ 2432499ms] [ERROR] Failed to load resource: net::ERR_FAILED @ https://edgedc.falabella.com/ee/v1/interact?configId=f443295e-573c-48ed-809e-72f8f1e1b926&requestId=a79d5138-5e63-4bd9-aa07-5f0beadd8c0c:1
+[ 2432718ms] [ERROR] Failed to load resource: the server responded with a status of 429 () @ https://faro.falabella.io/collect:1
+[ 2432953ms] [ERROR] Failed to load resource: the server responded with a status of 429 () @ https://faro.falabella.io/collect:1
+[ 2433597ms] [ERROR] Failed to load resource: the server responded with a status of 429 () @ https://faro.falabella.io/collect:1
+[ 2433906ms] [ERROR] Failed to load resource: the server responded with a status of 429 () @ https://faro.falabella.io/collect:1
+[ 2433981ms] [ERROR] Failed to load resource: the server responded with a status of 429 () @ https://faro.falabella.io/collect:1
+[ 2434226ms] [ERROR] Failed to load resource: the server responded with a status of 429 () @ https://faro.falabella.io/collect:1
+[ 2435213ms] [ERROR] Failed to load resource: the server responded with a status of 429 () @ https://faro.falabella.io/collect:1
+[ 2435335ms] [ERROR] Failed to load resource: the server responded with a status of 429 () @ https://faro.falabella.io/collect:1
+[ 2435693ms] [ERROR] Failed to load resource: the server responded with a status of 429 () @ https://faro.falabella.io/collect:1
+[ 2436060ms] [ERROR] Failed to load resource: the server responded with a status of 429 () @ https://faro.falabella.io/collect:1
+[ 2436061ms] [ERROR] Faro
+ @grafana/faro-web-sdk:transport-fetch
+ Delivery retries exhausted {status: 429, reason: retries-exhausted, attempts: 3, elapsedTimeMs: 4038} @ https://www.sodimac.cl/a/fa/myaccount/v1/assets/_next/static/chunks/4017.e2921599fc32d007.js:5
+[ 2436280ms] [ERROR] Failed to load resource: the server responded with a status of 429 () @ https://faro.falabella.io/collect:1
+[ 2436280ms] [ERROR] Faro
+ @grafana/faro-web-sdk:transport-fetch
+ Delivery retries exhausted {status: 429, reason: retries-exhausted, attempts: 3, elapsedTimeMs: 3759} @ https://www.sodimac.cl/a/fa/myaccount/v1/assets/_next/static/chunks/4017.e2921599fc32d007.js:5
+[ 2436578ms] [ERROR] Failed to load resource: the server responded with a status of 429 () @ https://faro.falabella.io/collect:1
+[ 2436578ms] [ERROR] Faro
+ @grafana/faro-web-sdk:transport-fetch
+ Delivery retries exhausted {status: 429, reason: retries-exhausted, attempts: 3, elapsedTimeMs: 3807} @ https://www.sodimac.cl/a/fa/myaccount/v1/assets/_next/static/chunks/4017.e2921599fc32d007.js:5
+[ 2436882ms] [ERROR] Failed to load resource: the server responded with a status of 429 () @ https://faro.falabella.io/collect:1
+[ 2436968ms] [ERROR] Failed to load resource: the server responded with a status of 429 () @ https://faro.falabella.io/collect:1
+[ 2438221ms] [ERROR] Failed to load resource: the server responded with a status of 429 () @ https://faro.falabella.io/collect:1
+[ 2438248ms] [ERROR] Failed to load resource: the server responded with a status of 429 () @ https://faro.falabella.io/collect:1
+[ 2438707ms] [ERROR] Failed to load resource: the server responded with a status of 429 () @ https://faro.falabella.io/collect:1
+[ 2439363ms] [ERROR] Failed to load resource: the server responded with a status of 429 () @ https://faro.falabella.io/collect:1
+[ 2439363ms] [ERROR] Faro
+ @grafana/faro-web-sdk:transport-fetch
+ Delivery retries exhausted {status: 429, reason: retries-exhausted, attempts: 3, elapsedTimeMs: 3842} @ https://www.sodimac.cl/a/fa/myaccount/v1/assets/_next/static/chunks/4017.e2921599fc32d007.js:5
+[ 2439507ms] [ERROR] Failed to load resource: the server responded with a status of 429 () @ https://faro.falabella.io/collect:1
+[ 2439950ms] [ERROR] Failed to load resource: the server responded with a status of 429 () @ https://faro.falabella.io/collect:1
+[ 2440568ms] [ERROR] Failed to load resource: the server responded with a status of 429 () @ https://faro.falabella.io/collect:1
+[ 2440568ms] [ERROR] Faro
+ @grafana/faro-web-sdk:transport-fetch
+ Delivery retries exhausted {status: 429, reason: retries-exhausted, attempts: 3, elapsedTimeMs: 3796} @ https://www.sodimac.cl/a/fa/myaccount/v1/assets/_next/static/chunks/4017.e2921599fc32d007.js:5
+[ 2698241ms] [ERROR] Failed to load resource: the server responded with a status of 429 () @ https://faro.falabella.io/collect:1
+[ 3468249ms] [ERROR] Failed to load resource: the server responded with a status of 429 () @ https://faro.falabella.io/collect:1
+[ 3469510ms] [ERROR] Failed to load resource: the server responded with a status of 429 () @ https://faro.falabella.io/collect:1
+[ 3469546ms] [ERROR] Failed to load resource: the server responded with a status of 429 () @ https://faro.falabella.io/collect:1
+[ 3470745ms] [ERROR] Failed to load resource: the server responded with a status of 429 () @ https://faro.falabella.io/collect:1
+[ 3472049ms] [ERROR] Failed to load resource: the server responded with a status of 429 () @ https://faro.falabella.io/collect:1
+[ 3472049ms] [ERROR] Faro
+ @grafana/faro-web-sdk:transport-fetch
+ Delivery retries exhausted {status: 429, reason: retries-exhausted, attempts: 3, elapsedTimeMs: 3965} @ https://www.sodimac.cl/a/fa/myaccount/v1/assets/_next/static/chunks/4017.e2921599fc32d007.js:5
+[ 3473289ms] [ERROR] Failed to load resource: the server responded with a status of 429 () @ https://faro.falabella.io/collect:1
+[ 3473289ms] [ERROR] Faro
+ @grafana/faro-web-sdk:transport-fetch
+ Delivery retries exhausted {status: 429, reason: retries-exhausted, attempts: 3, elapsedTimeMs: 3955} @ https://www.sodimac.cl/a/fa/myaccount/v1/assets/_next/static/chunks/4017.e2921599fc32d007.js:5
+[ 3723263ms] [ERROR] Failed to load resource: the server responded with a status of 429 () @ https://faro.falabella.io/collect:1
+[ 3724527ms] [ERROR] Failed to load resource: the server responded with a status of 429 () @ https://faro.falabella.io/collect:1
+[ 3726771ms] [ERROR] Failed to load resource: the server responded with a status of 429 () @ https://faro.falabella.io/collect:1
+[ 3726771ms] [ERROR] Faro
+ @grafana/faro-web-sdk:transport-fetch
+ Delivery retries exhausted {status: 429, reason: retries-exhausted, attempts: 3, elapsedTimeMs: 3682} @ https://www.sodimac.cl/a/fa/myaccount/v1/assets/_next/static/chunks/4017.e2921599fc32d007.js:5
+[ 3983282ms] [ERROR] Failed to load resource: the server responded with a status of 429 () @ https://faro.falabella.io/collect:1
+[ 3984540ms] [ERROR] Failed to load resource: the server responded with a status of 429 () @ https://faro.falabella.io/collect:1
+[ 4238275ms] [ERROR] Failed to load resource: the server responded with a status of 429 () @ https://faro.falabella.io/collect:1
+[ 4239482ms] [ERROR] Failed to load resource: the server responded with a status of 429 () @ https://faro.falabella.io/collect:1
+[ 4242034ms] [ERROR] Failed to load resource: the server responded with a status of 429 () @ https://faro.falabella.io/collect:1
+[ 4242034ms] [ERROR] Faro
+ @grafana/faro-web-sdk:transport-fetch
+ Delivery retries exhausted {status: 429, reason: retries-exhausted, attempts: 3, elapsedTimeMs: 3938} @ https://www.sodimac.cl/a/fa/myaccount/v1/assets/_next/static/chunks/4017.e2921599fc32d007.js:5

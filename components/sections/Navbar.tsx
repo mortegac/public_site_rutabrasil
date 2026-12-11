@@ -8,7 +8,7 @@ const NAV_LINKS = [
   { label: "Destinos",       href: "/#destinos" },
   { label: "Herramientas",   href: "/#herramientas" },
   { label: "Guías",          href: "/#guias" },
-  { label: "Vivir en Brasil",href: "/#vivir-en-brasil" },
+  { label: "Vivir en Brasil",href: "/vivir-en-brasil" },
   { label: "Blog",           href: "/blog" },
 ];
 

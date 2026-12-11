@@ -57,10 +57,12 @@ type DestCardProps = {
 
 function DestCard({ dest, large }: DestCardProps) {
   return (
-    <article
+    <Link
+      href={`/destinos/${dest.slug}`}
+      aria-label={`Ver ${dest.name}`}
       className={[
-        "relative rounded-[12px] overflow-hidden",
-        "shadow-[0_4px_16px_rgba(0,0,0,.12)]",
+        "group relative rounded-[12px] overflow-hidden block no-underline",
+        "shadow-[0_4px_16px_rgba(0,0,0,.12)] transition-transform hover:-translate-y-1 hover:shadow-[0_10px_28px_rgba(0,0,0,.2)]",
         large ? "sm:col-span-2 lg:col-span-1 aspect-[3/4]" : "aspect-[3/4]",
       ].join(" ")}
     >
@@ -99,6 +101,6 @@ function DestCard({ dest, large }: DestCardProps) {
           <Badge variant="daysOnDark">{dest.days} días</Badge>
         </div>
       </div>
-    </article>
+    </Link>
   );
 }

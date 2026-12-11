@@ -1,0 +1,10 @@
+[     217ms] [ERROR] Could not initiate Price Package Scripts. TypeError: Cannot read properties of null (reading 'setAttribute')
+    at oe (https://www.ikea.com/cl/es/products/javascripts/price-package-scripts.a6c5404f57ffb3e85bf5.js:1:12284) @ https://www.ikea.com/cl/es/products/javascripts/price-package-scripts.a6c5404f57ffb3e85bf5.js:1
+[     714ms] [ERROR] Failed to load resource: the server responded with a status of 404 () @ https://www.ikea.com/pimg/compliance/web-9909-1.svg:1
+[     986ms] [ERROR] Failed to load resource: the server responded with a status of 404 () @ https://www.ikea.com/pimg/compliance/web-9909-1.svg:1
+[     997ms] [ERROR] Error: [expt-store] exptSDK.init did not return a client
+    at s (https://www.ikea.com/global/assets/dwf/lower-funnel-fragments/expt-store-Cg2kMScN.js:1:610)
+    at async p (https://www.ikea.com/global/assets/dwf/lower-funnel-fragments/expt-store-Cg2kMScN.js:1:798) @ https://www.ikea.com/global/assets/dwf/lower-funnel-fragments/route.utils-BTdA1gwG.js:1
+[    3607ms] [ERROR] Permissions policy violation: unload is not allowed in this document. @ https://feedback.ikea.com/jfe/static/dist/jfeLib.bbb0e66830f80fae7088.min.js:2
+[    4731ms] [LOG] ERROR: Function not defined! @ :2
+[    4832ms] [WARNING] CarouselAnswerListFieldset not found - revealing without sync @ :1057

@@ -1,0 +1,15 @@
+[ 4803997ms] [WARNING]   WARN  [Statsig] The user does not have the required id_type "workspace_id" for Gate "2221440816" @ https://chatgpt.com/cdn/assets/startup-v2/optimized/assets/569553.f899a99e10.js:5
+[ 5403944ms] [WARNING]   WARN  [Statsig] The user does not have the required id_type "workspace_id" for Gate "2221440816" @ https://chatgpt.com/cdn/assets/startup-v2/optimized/assets/569553.f899a99e10.js:5
+[ 6604013ms] [WARNING]   WARN  [Statsig] The user does not have the required id_type "workspace_id" for Gate "2221440816" @ https://chatgpt.com/cdn/assets/startup-v2/optimized/assets/569553.f899a99e10.js:5
+[ 7937325ms] [ERROR] WebSocket is already in CLOSING or CLOSED state. @ https://chatgpt.com/cdn/assets/startup-v2/optimized/assets/412512.30680fa94d.js:8
+[ 8404047ms] [WARNING]   WARN  [Statsig] The user does not have the required id_type "workspace_id" for Gate "2221440816" @ https://chatgpt.com/cdn/assets/startup-v2/optimized/assets/569553.f899a99e10.js:5
+[19204867ms] [ERROR] WebSocket is already in CLOSING or CLOSED state. @ https://chatgpt.com/cdn/assets/startup-v2/optimized/assets/412512.30680fa94d.js:8
+[31334226ms] [WARNING]   WARN  [Statsig] The user does not have the required id_type "workspace_id" for Gate "2221440816" @ https://chatgpt.com/cdn/assets/startup-v2/optimized/assets/569553.f899a99e10.js:5
+[35903654ms] [ERROR] WebSocket is already in CLOSING or CLOSED state. @ https://chatgpt.com/cdn/assets/startup-v2/optimized/assets/412512.30680fa94d.js:8
+[37960442ms] [ERROR] WebSocket is already in CLOSING or CLOSED state. @ https://chatgpt.com/cdn/assets/startup-v2/optimized/assets/412512.30680fa94d.js:8
+[39938511ms] [ERROR] WebSocket is already in CLOSING or CLOSED state. @ https://chatgpt.com/cdn/assets/startup-v2/optimized/assets/412512.30680fa94d.js:8
+[50288644ms] [ERROR] Failed to load resource: the server responded with a status of 401 () @ https://chatgpt.com/backend-api/pins/content?include_checkpoint_cdn=true&prefer_lite_checkpoint=true:1
+[57670723ms] [ERROR] WebSocket is already in CLOSING or CLOSED state. @ https://chatgpt.com/cdn/assets/startup-v2/optimized/assets/412512.30680fa94d.js:8
+[63439462ms] [ERROR] WebSocket is already in CLOSING or CLOSED state. @ https://chatgpt.com/cdn/assets/startup-v2/optimized/assets/412512.30680fa94d.js:8
+[68948277ms] [ERROR] WebSocket is already in CLOSING or CLOSED state. @ https://chatgpt.com/cdn/assets/startup-v2/optimized/assets/412512.30680fa94d.js:8
+[84705208ms] [ERROR] WebSocket is already in CLOSING or CLOSED state. @ https://chatgpt.com/cdn/assets/startup-v2/optimized/assets/412512.30680fa94d.js:8

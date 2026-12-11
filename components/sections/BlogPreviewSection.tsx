@@ -14,7 +14,7 @@ const articles: {
     title: "Maragogi: cuándo viajar",
     desc: "Prepara tus fechas y revisa las mareas.",
     seed: "maragogi-time",
-    href: "/blog",
+    href: "/blog/maragogi-cuando-viajar",
   },
   {
     tag: "DESTINOS",
@@ -22,14 +22,14 @@ const articles: {
     desc: "Consejos para organizar tu estadía.",
     seed: "floripa-first",
     image: "/images/floripa-04.jpg",
-    href: "/blog",
+    href: "/blog/florianopolis-por-primera-vez",
   },
   {
     tag: "GUÍAS",
     title: "Presupuesto de playa",
     desc: "Calcula los gastos de tus vacaciones.",
     seed: "beach-budget",
-    href: "/blog",
+    href: "/blog/presupuesto-de-playa",
   },
 ];
 

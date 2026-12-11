@@ -1,0 +1,671 @@
+[    1352ms] [LOG] assistantHelperTheme: {primary: #0072CE, primarySoft: #C2DDF3, secondary: #343E49, text: #0D151C, foreground: #FFFFFF} @ https://static.falabella.io/product-b2c-ui/450cb007/_next/static/chunks/pages/_app-68788af49fae21cc.js:8
+[    1456ms] [LOG] assistantHelperTheme: {primary: #0072CE, primarySoft: #C2DDF3, secondary: #343E49, text: #0D151C, foreground: #FFFFFF} @ https://static.falabella.io/product-b2c-ui/450cb007/_next/static/chunks/pages/_app-68788af49fae21cc.js:8
+[    1505ms] Uncaught Error: Minified React error #418; visit https://reactjs.org/docs/error-decoder.html?invariant=418 for the full message or use the non-minified dev environment for full errors and additional helpful warnings.
+    at lR (https://static.falabella.io/product-b2c-ui/450cb007/_next/static/chunks/framework-663f14bc8ac481eb.js:9:47102)
+    at i (https://static.falabella.io/product-b2c-ui/450cb007/_next/static/chunks/framework-663f14bc8ac481eb.js:9:121372)
+    at o2 (https://static.falabella.io/product-b2c-ui/450cb007/_next/static/chunks/framework-663f14bc8ac481eb.js:9:107116)
+    at o0 (https://static.falabella.io/product-b2c-ui/450cb007/_next/static/chunks/framework-663f14bc8ac481eb.js:9:107044)
+    at oJ (https://static.falabella.io/product-b2c-ui/450cb007/_next/static/chunks/framework-663f14bc8ac481eb.js:9:106907)
+    at oA (https://static.falabella.io/product-b2c-ui/450cb007/_next/static/chunks/framework-663f14bc8ac481eb.js:9:102021)
+    at x (https://static.falabella.io/product-b2c-ui/450cb007/_next/static/chunks/framework-663f14bc8ac481eb.js:33:1374)
+    at T (https://static.falabella.io/product-b2c-ui/450cb007/_next/static/chunks/framework-663f14bc8ac481eb.js:33:1904)
+[    1505ms] Uncaught Error: Minified React error #418; visit https://reactjs.org/docs/error-decoder.html?invariant=418 for the full message or use the non-minified dev environment for full errors and additional helpful warnings.
+    at lR (https://static.falabella.io/product-b2c-ui/450cb007/_next/static/chunks/framework-663f14bc8ac481eb.js:9:47102)
+    at i (https://static.falabella.io/product-b2c-ui/450cb007/_next/static/chunks/framework-663f14bc8ac481eb.js:9:121549)
+    at o2 (https://static.falabella.io/product-b2c-ui/450cb007/_next/static/chunks/framework-663f14bc8ac481eb.js:9:107116)
+    at o0 (https://static.falabella.io/product-b2c-ui/450cb007/_next/static/chunks/framework-663f14bc8ac481eb.js:9:107044)
+    at oJ (https://static.falabella.io/product-b2c-ui/450cb007/_next/static/chunks/framework-663f14bc8ac481eb.js:9:106907)
+    at oA (https://static.falabella.io/product-b2c-ui/450cb007/_next/static/chunks/framework-663f14bc8ac481eb.js:9:102021)
+    at x (https://static.falabella.io/product-b2c-ui/450cb007/_next/static/chunks/framework-663f14bc8ac481eb.js:33:1374)
+    at T (https://static.falabella.io/product-b2c-ui/450cb007/_next/static/chunks/framework-663f14bc8ac481eb.js:33:1904)
+[    1505ms] Uncaught Error: Minified React error #418; visit https://reactjs.org/docs/error-decoder.html?invariant=418 for the full message or use the non-minified dev environment for full errors and additional helpful warnings.
+    at lR (https://static.falabella.io/product-b2c-ui/450cb007/_next/static/chunks/framework-663f14bc8ac481eb.js:9:47102)
+    at i (https://static.falabella.io/product-b2c-ui/450cb007/_next/static/chunks/framework-663f14bc8ac481eb.js:9:121372)
+    at o2 (https://static.falabella.io/product-b2c-ui/450cb007/_next/static/chunks/framework-663f14bc8ac481eb.js:9:107116)
+    at o0 (https://static.falabella.io/product-b2c-ui/450cb007/_next/static/chunks/framework-663f14bc8ac481eb.js:9:107044)
+    at oJ (https://static.falabella.io/product-b2c-ui/450cb007/_next/static/chunks/framework-663f14bc8ac481eb.js:9:106907)
+    at oA (https://static.falabella.io/product-b2c-ui/450cb007/_next/static/chunks/framework-663f14bc8ac481eb.js:9:102021)
+    at x (https://static.falabella.io/product-b2c-ui/450cb007/_next/static/chunks/framework-663f14bc8ac481eb.js:33:1374)
+    at T (https://static.falabella.io/product-b2c-ui/450cb007/_next/static/chunks/framework-663f14bc8ac481eb.js:33:1904)
+[    1505ms] Uncaught Error: Minified React error #418; visit https://reactjs.org/docs/error-decoder.html?invariant=418 for the full message or use the non-minified dev environment for full errors and additional helpful warnings.
+    at lR (https://static.falabella.io/product-b2c-ui/450cb007/_next/static/chunks/framework-663f14bc8ac481eb.js:9:47102)
+    at i (https://static.falabella.io/product-b2c-ui/450cb007/_next/static/chunks/framework-663f14bc8ac481eb.js:9:121372)
+    at o2 (https://static.falabella.io/product-b2c-ui/450cb007/_next/static/chunks/framework-663f14bc8ac481eb.js:9:107116)
+    at o0 (https://static.falabella.io/product-b2c-ui/450cb007/_next/static/chunks/framework-663f14bc8ac481eb.js:9:107044)
+    at oJ (https://static.falabella.io/product-b2c-ui/450cb007/_next/static/chunks/framework-663f14bc8ac481eb.js:9:106907)
+    at oA (https://static.falabella.io/product-b2c-ui/450cb007/_next/static/chunks/framework-663f14bc8ac481eb.js:9:102021)
+    at x (https://static.falabella.io/product-b2c-ui/450cb007/_next/static/chunks/framework-663f14bc8ac481eb.js:33:1374)
+    at T (https://static.falabella.io/product-b2c-ui/450cb007/_next/static/chunks/framework-663f14bc8ac481eb.js:33:1904)
+[    1505ms] Uncaught Error: Minified React error #418; visit https://reactjs.org/docs/error-decoder.html?invariant=418 for the full message or use the non-minified dev environment for full errors and additional helpful warnings.
+    at lR (https://static.falabella.io/product-b2c-ui/450cb007/_next/static/chunks/framework-663f14bc8ac481eb.js:9:47102)
+    at i (https://static.falabella.io/product-b2c-ui/450cb007/_next/static/chunks/framework-663f14bc8ac481eb.js:9:121372)
+    at o2 (https://static.falabella.io/product-b2c-ui/450cb007/_next/static/chunks/framework-663f14bc8ac481eb.js:9:107116)
+    at o0 (https://static.falabella.io/product-b2c-ui/450cb007/_next/static/chunks/framework-663f14bc8ac481eb.js:9:107044)
+    at oJ (https://static.falabella.io/product-b2c-ui/450cb007/_next/static/chunks/framework-663f14bc8ac481eb.js:9:106907)
+    at oA (https://static.falabella.io/product-b2c-ui/450cb007/_next/static/chunks/framework-663f14bc8ac481eb.js:9:102021)
+    at x (https://static.falabella.io/product-b2c-ui/450cb007/_next/static/chunks/framework-663f14bc8ac481eb.js:33:1374)
+    at T (https://static.falabella.io/product-b2c-ui/450cb007/_next/static/chunks/framework-663f14bc8ac481eb.js:33:1904)
+[    1505ms] Uncaught Error: Minified React error #418; visit https://reactjs.org/docs/error-decoder.html?invariant=418 for the full message or use the non-minified dev environment for full errors and additional helpful warnings.
+    at lR (https://static.falabella.io/product-b2c-ui/450cb007/_next/static/chunks/framework-663f14bc8ac481eb.js:9:47102)
+    at i (https://static.falabella.io/product-b2c-ui/450cb007/_next/static/chunks/framework-663f14bc8ac481eb.js:9:121372)
+    at o2 (https://static.falabella.io/product-b2c-ui/450cb007/_next/static/chunks/framework-663f14bc8ac481eb.js:9:107116)
+    at o0 (https://static.falabella.io/product-b2c-ui/450cb007/_next/static/chunks/framework-663f14bc8ac481eb.js:9:107044)
+    at oJ (https://static.falabella.io/product-b2c-ui/450cb007/_next/static/chunks/framework-663f14bc8ac481eb.js:9:106907)
+    at oA (https://static.falabella.io/product-b2c-ui/450cb007/_next/static/chunks/framework-663f14bc8ac481eb.js:9:102021)
+    at x (https://static.falabella.io/product-b2c-ui/450cb007/_next/static/chunks/framework-663f14bc8ac481eb.js:33:1374)
+    at T (https://static.falabella.io/product-b2c-ui/450cb007/_next/static/chunks/framework-663f14bc8ac481eb.js:33:1904)
+[    1505ms] Uncaught Error: Minified React error #418; visit https://reactjs.org/docs/error-decoder.html?invariant=418 for the full message or use the non-minified dev environment for full errors and additional helpful warnings.
+    at lR (https://static.falabella.io/product-b2c-ui/450cb007/_next/static/chunks/framework-663f14bc8ac481eb.js:9:47102)
+    at i (https://static.falabella.io/product-b2c-ui/450cb007/_next/static/chunks/framework-663f14bc8ac481eb.js:9:121372)
+    at o2 (https://static.falabella.io/product-b2c-ui/450cb007/_next/static/chunks/framework-663f14bc8ac481eb.js:9:107116)
+    at o0 (https://static.falabella.io/product-b2c-ui/450cb007/_next/static/chunks/framework-663f14bc8ac481eb.js:9:107044)
+    at oJ (https://static.falabella.io/product-b2c-ui/450cb007/_next/static/chunks/framework-663f14bc8ac481eb.js:9:106907)
+    at oA (https://static.falabella.io/product-b2c-ui/450cb007/_next/static/chunks/framework-663f14bc8ac481eb.js:9:102021)
+    at x (https://static.falabella.io/product-b2c-ui/450cb007/_next/static/chunks/framework-663f14bc8ac481eb.js:33:1374)
+    at T (https://static.falabella.io/product-b2c-ui/450cb007/_next/static/chunks/framework-663f14bc8ac481eb.js:33:1904)
+[    1505ms] Uncaught Error: Minified React error #418; visit https://reactjs.org/docs/error-decoder.html?invariant=418 for the full message or use the non-minified dev environment for full errors and additional helpful warnings.
+    at lR (https://static.falabella.io/product-b2c-ui/450cb007/_next/static/chunks/framework-663f14bc8ac481eb.js:9:47102)
+    at i (https://static.falabella.io/product-b2c-ui/450cb007/_next/static/chunks/framework-663f14bc8ac481eb.js:9:121372)
+    at o2 (https://static.falabella.io/product-b2c-ui/450cb007/_next/static/chunks/framework-663f14bc8ac481eb.js:9:107116)
+    at o0 (https://static.falabella.io/product-b2c-ui/450cb007/_next/static/chunks/framework-663f14bc8ac481eb.js:9:107044)
+    at oJ (https://static.falabella.io/product-b2c-ui/450cb007/_next/static/chunks/framework-663f14bc8ac481eb.js:9:106907)
+    at oA (https://static.falabella.io/product-b2c-ui/450cb007/_next/static/chunks/framework-663f14bc8ac481eb.js:9:102021)
+    at x (https://static.falabella.io/product-b2c-ui/450cb007/_next/static/chunks/framework-663f14bc8ac481eb.js:33:1374)
+    at T (https://static.falabella.io/product-b2c-ui/450cb007/_next/static/chunks/framework-663f14bc8ac481eb.js:33:1904)
+[    1505ms] Uncaught Error: Minified React error #418; visit https://reactjs.org/docs/error-decoder.html?invariant=418 for the full message or use the non-minified dev environment for full errors and additional helpful warnings.
+    at lR (https://static.falabella.io/product-b2c-ui/450cb007/_next/static/chunks/framework-663f14bc8ac481eb.js:9:47102)
+    at i (https://static.falabella.io/product-b2c-ui/450cb007/_next/static/chunks/framework-663f14bc8ac481eb.js:9:121372)
+    at o2 (https://static.falabella.io/product-b2c-ui/450cb007/_next/static/chunks/framework-663f14bc8ac481eb.js:9:107116)
+    at o0 (https://static.falabella.io/product-b2c-ui/450cb007/_next/static/chunks/framework-663f14bc8ac481eb.js:9:107044)
+    at oJ (https://static.falabella.io/product-b2c-ui/450cb007/_next/static/chunks/framework-663f14bc8ac481eb.js:9:106907)
+    at oA (https://static.falabella.io/product-b2c-ui/450cb007/_next/static/chunks/framework-663f14bc8ac481eb.js:9:102021)
+    at x (https://static.falabella.io/product-b2c-ui/450cb007/_next/static/chunks/framework-663f14bc8ac481eb.js:33:1374)
+    at T (https://static.falabella.io/product-b2c-ui/450cb007/_next/static/chunks/framework-663f14bc8ac481eb.js:33:1904)
+[    1505ms] Uncaught Error: Minified React error #418; visit https://reactjs.org/docs/error-decoder.html?invariant=418 for the full message or use the non-minified dev environment for full errors and additional helpful warnings.
+    at lR (https://static.falabella.io/product-b2c-ui/450cb007/_next/static/chunks/framework-663f14bc8ac481eb.js:9:47102)
+    at i (https://static.falabella.io/product-b2c-ui/450cb007/_next/static/chunks/framework-663f14bc8ac481eb.js:9:121372)
+    at o2 (https://static.falabella.io/product-b2c-ui/450cb007/_next/static/chunks/framework-663f14bc8ac481eb.js:9:107116)
+    at o0 (https://static.falabella.io/product-b2c-ui/450cb007/_next/static/chunks/framework-663f14bc8ac481eb.js:9:107044)
+    at oJ (https://static.falabella.io/product-b2c-ui/450cb007/_next/static/chunks/framework-663f14bc8ac481eb.js:9:106907)
+    at oA (https://static.falabella.io/product-b2c-ui/450cb007/_next/static/chunks/framework-663f14bc8ac481eb.js:9:102021)
+    at x (https://static.falabella.io/product-b2c-ui/450cb007/_next/static/chunks/framework-663f14bc8ac481eb.js:33:1374)
+    at T (https://static.falabella.io/product-b2c-ui/450cb007/_next/static/chunks/framework-663f14bc8ac481eb.js:33:1904)
+[    1505ms] Uncaught Error: Minified React error #418; visit https://reactjs.org/docs/error-decoder.html?invariant=418 for the full message or use the non-minified dev environment for full errors and additional helpful warnings.
+    at lR (https://static.falabella.io/product-b2c-ui/450cb007/_next/static/chunks/framework-663f14bc8ac481eb.js:9:47102)
+    at i (https://static.falabella.io/product-b2c-ui/450cb007/_next/static/chunks/framework-663f14bc8ac481eb.js:9:121372)
+    at o2 (https://static.falabella.io/product-b2c-ui/450cb007/_next/static/chunks/framework-663f14bc8ac481eb.js:9:107116)
+    at o0 (https://static.falabella.io/product-b2c-ui/450cb007/_next/static/chunks/framework-663f14bc8ac481eb.js:9:107044)
+    at oJ (https://static.falabella.io/product-b2c-ui/450cb007/_next/static/chunks/framework-663f14bc8ac481eb.js:9:106907)
+    at oA (https://static.falabella.io/product-b2c-ui/450cb007/_next/static/chunks/framework-663f14bc8ac481eb.js:9:102021)
+    at x (https://static.falabella.io/product-b2c-ui/450cb007/_next/static/chunks/framework-663f14bc8ac481eb.js:33:1374)
+    at T (https://static.falabella.io/product-b2c-ui/450cb007/_next/static/chunks/framework-663f14bc8ac481eb.js:33:1904)
+[    1506ms] Uncaught Error: Minified React error #418; visit https://reactjs.org/docs/error-decoder.html?invariant=418 for the full message or use the non-minified dev environment for full errors and additional helpful warnings.
+    at lR (https://static.falabella.io/product-b2c-ui/450cb007/_next/static/chunks/framework-663f14bc8ac481eb.js:9:47102)
+    at i (https://static.falabella.io/product-b2c-ui/450cb007/_next/static/chunks/framework-663f14bc8ac481eb.js:9:121372)
+    at o2 (https://static.falabella.io/product-b2c-ui/450cb007/_next/static/chunks/framework-663f14bc8ac481eb.js:9:107116)
+    at o0 (https://static.falabella.io/product-b2c-ui/450cb007/_next/static/chunks/framework-663f14bc8ac481eb.js:9:107044)
+    at oJ (https://static.falabella.io/product-b2c-ui/450cb007/_next/static/chunks/framework-663f14bc8ac481eb.js:9:106907)
+    at oA (https://static.falabella.io/product-b2c-ui/450cb007/_next/static/chunks/framework-663f14bc8ac481eb.js:9:102021)
+    at x (https://static.falabella.io/product-b2c-ui/450cb007/_next/static/chunks/framework-663f14bc8ac481eb.js:33:1374)
+    at T (https://static.falabella.io/product-b2c-ui/450cb007/_next/static/chunks/framework-663f14bc8ac481eb.js:33:1904)
+[    1506ms] Uncaught Error: Minified React error #418; visit https://reactjs.org/docs/error-decoder.html?invariant=418 for the full message or use the non-minified dev environment for full errors and additional helpful warnings.
+    at lR (https://static.falabella.io/product-b2c-ui/450cb007/_next/static/chunks/framework-663f14bc8ac481eb.js:9:47102)
+    at i (https://static.falabella.io/product-b2c-ui/450cb007/_next/static/chunks/framework-663f14bc8ac481eb.js:9:121372)
+    at o2 (https://static.falabella.io/product-b2c-ui/450cb007/_next/static/chunks/framework-663f14bc8ac481eb.js:9:107116)
+    at o0 (https://static.falabella.io/product-b2c-ui/450cb007/_next/static/chunks/framework-663f14bc8ac481eb.js:9:107044)
+    at oJ (https://static.falabella.io/product-b2c-ui/450cb007/_next/static/chunks/framework-663f14bc8ac481eb.js:9:106907)
+    at oA (https://static.falabella.io/product-b2c-ui/450cb007/_next/static/chunks/framework-663f14bc8ac481eb.js:9:102021)
+    at x (https://static.falabella.io/product-b2c-ui/450cb007/_next/static/chunks/framework-663f14bc8ac481eb.js:33:1374)
+    at T (https://static.falabella.io/product-b2c-ui/450cb007/_next/static/chunks/framework-663f14bc8ac481eb.js:33:1904)
+[    1506ms] Uncaught Error: Minified React error #418; visit https://reactjs.org/docs/error-decoder.html?invariant=418 for the full message or use the non-minified dev environment for full errors and additional helpful warnings.
+    at lR (https://static.falabella.io/product-b2c-ui/450cb007/_next/static/chunks/framework-663f14bc8ac481eb.js:9:47102)
+    at i (https://static.falabella.io/product-b2c-ui/450cb007/_next/static/chunks/framework-663f14bc8ac481eb.js:9:121372)
+    at o2 (https://static.falabella.io/product-b2c-ui/450cb007/_next/static/chunks/framework-663f14bc8ac481eb.js:9:107116)
+    at o0 (https://static.falabella.io/product-b2c-ui/450cb007/_next/static/chunks/framework-663f14bc8ac481eb.js:9:107044)
+    at oJ (https://static.falabella.io/product-b2c-ui/450cb007/_next/static/chunks/framework-663f14bc8ac481eb.js:9:106907)
+    at oA (https://static.falabella.io/product-b2c-ui/450cb007/_next/static/chunks/framework-663f14bc8ac481eb.js:9:102021)
+    at x (https://static.falabella.io/product-b2c-ui/450cb007/_next/static/chunks/framework-663f14bc8ac481eb.js:33:1374)
+    at T (https://static.falabella.io/product-b2c-ui/450cb007/_next/static/chunks/framework-663f14bc8ac481eb.js:33:1904)
+[    1506ms] Uncaught Error: Minified React error #418; visit https://reactjs.org/docs/error-decoder.html?invariant=418 for the full message or use the non-minified dev environment for full errors and additional helpful warnings.
+    at lR (https://static.falabella.io/product-b2c-ui/450cb007/_next/static/chunks/framework-663f14bc8ac481eb.js:9:47102)
+    at i (https://static.falabella.io/product-b2c-ui/450cb007/_next/static/chunks/framework-663f14bc8ac481eb.js:9:121372)
+    at o2 (https://static.falabella.io/product-b2c-ui/450cb007/_next/static/chunks/framework-663f14bc8ac481eb.js:9:107116)
+    at o0 (https://static.falabella.io/product-b2c-ui/450cb007/_next/static/chunks/framework-663f14bc8ac481eb.js:9:107044)
+    at oJ (https://static.falabella.io/product-b2c-ui/450cb007/_next/static/chunks/framework-663f14bc8ac481eb.js:9:106907)
+    at oA (https://static.falabella.io/product-b2c-ui/450cb007/_next/static/chunks/framework-663f14bc8ac481eb.js:9:102021)
+    at x (https://static.falabella.io/product-b2c-ui/450cb007/_next/static/chunks/framework-663f14bc8ac481eb.js:33:1374)
+    at T (https://static.falabella.io/product-b2c-ui/450cb007/_next/static/chunks/framework-663f14bc8ac481eb.js:33:1904)
+[    1506ms] Uncaught Error: Minified React error #418; visit https://reactjs.org/docs/error-decoder.html?invariant=418 for the full message or use the non-minified dev environment for full errors and additional helpful warnings.
+    at lR (https://static.falabella.io/product-b2c-ui/450cb007/_next/static/chunks/framework-663f14bc8ac481eb.js:9:47102)
+    at i (https://static.falabella.io/product-b2c-ui/450cb007/_next/static/chunks/framework-663f14bc8ac481eb.js:9:121372)
+    at o2 (https://static.falabella.io/product-b2c-ui/450cb007/_next/static/chunks/framework-663f14bc8ac481eb.js:9:107116)
+    at o0 (https://static.falabella.io/product-b2c-ui/450cb007/_next/static/chunks/framework-663f14bc8ac481eb.js:9:107044)
+    at oJ (https://static.falabella.io/product-b2c-ui/450cb007/_next/static/chunks/framework-663f14bc8ac481eb.js:9:106907)
+    at oA (https://static.falabella.io/product-b2c-ui/450cb007/_next/static/chunks/framework-663f14bc8ac481eb.js:9:102021)
+    at x (https://static.falabella.io/product-b2c-ui/450cb007/_next/static/chunks/framework-663f14bc8ac481eb.js:33:1374)
+    at T (https://static.falabella.io/product-b2c-ui/450cb007/_next/static/chunks/framework-663f14bc8ac481eb.js:33:1904)
+[    1506ms] Uncaught Error: Minified React error #418; visit https://reactjs.org/docs/error-decoder.html?invariant=418 for the full message or use the non-minified dev environment for full errors and additional helpful warnings.
+    at lR (https://static.falabella.io/product-b2c-ui/450cb007/_next/static/chunks/framework-663f14bc8ac481eb.js:9:47102)
+    at i (https://static.falabella.io/product-b2c-ui/450cb007/_next/static/chunks/framework-663f14bc8ac481eb.js:9:121372)
+    at o2 (https://static.falabella.io/product-b2c-ui/450cb007/_next/static/chunks/framework-663f14bc8ac481eb.js:9:107116)
+    at o0 (https://static.falabella.io/product-b2c-ui/450cb007/_next/static/chunks/framework-663f14bc8ac481eb.js:9:107044)
+    at oJ (https://static.falabella.io/product-b2c-ui/450cb007/_next/static/chunks/framework-663f14bc8ac481eb.js:9:106907)
+    at oA (https://static.falabella.io/product-b2c-ui/450cb007/_next/static/chunks/framework-663f14bc8ac481eb.js:9:102021)
+    at x (https://static.falabella.io/product-b2c-ui/450cb007/_next/static/chunks/framework-663f14bc8ac481eb.js:33:1374)
+    at T (https://static.falabella.io/product-b2c-ui/450cb007/_next/static/chunks/framework-663f14bc8ac481eb.js:33:1904)
+[    1506ms] Uncaught Error: Minified React error #418; visit https://reactjs.org/docs/error-decoder.html?invariant=418 for the full message or use the non-minified dev environment for full errors and additional helpful warnings.
+    at lR (https://static.falabella.io/product-b2c-ui/450cb007/_next/static/chunks/framework-663f14bc8ac481eb.js:9:47102)
+    at i (https://static.falabella.io/product-b2c-ui/450cb007/_next/static/chunks/framework-663f14bc8ac481eb.js:9:121372)
+    at o2 (https://static.falabella.io/product-b2c-ui/450cb007/_next/static/chunks/framework-663f14bc8ac481eb.js:9:107116)
+    at o0 (https://static.falabella.io/product-b2c-ui/450cb007/_next/static/chunks/framework-663f14bc8ac481eb.js:9:107044)
+    at oJ (https://static.falabella.io/product-b2c-ui/450cb007/_next/static/chunks/framework-663f14bc8ac481eb.js:9:106907)
+    at oA (https://static.falabella.io/product-b2c-ui/450cb007/_next/static/chunks/framework-663f14bc8ac481eb.js:9:102021)
+    at x (https://static.falabella.io/product-b2c-ui/450cb007/_next/static/chunks/framework-663f14bc8ac481eb.js:33:1374)
+    at T (https://static.falabella.io/product-b2c-ui/450cb007/_next/static/chunks/framework-663f14bc8ac481eb.js:33:1904)
+[    1506ms] Uncaught Error: Minified React error #418; visit https://reactjs.org/docs/error-decoder.html?invariant=418 for the full message or use the non-minified dev environment for full errors and additional helpful warnings.
+    at lR (https://static.falabella.io/product-b2c-ui/450cb007/_next/static/chunks/framework-663f14bc8ac481eb.js:9:47102)
+    at i (https://static.falabella.io/product-b2c-ui/450cb007/_next/static/chunks/framework-663f14bc8ac481eb.js:9:121372)
+    at o2 (https://static.falabella.io/product-b2c-ui/450cb007/_next/static/chunks/framework-663f14bc8ac481eb.js:9:107116)
+    at o0 (https://static.falabella.io/product-b2c-ui/450cb007/_next/static/chunks/framework-663f14bc8ac481eb.js:9:107044)
+    at oJ (https://static.falabella.io/product-b2c-ui/450cb007/_next/static/chunks/framework-663f14bc8ac481eb.js:9:106907)
+    at oA (https://static.falabella.io/product-b2c-ui/450cb007/_next/static/chunks/framework-663f14bc8ac481eb.js:9:102021)
+    at x (https://static.falabella.io/product-b2c-ui/450cb007/_next/static/chunks/framework-663f14bc8ac481eb.js:33:1374)
+    at T (https://static.falabella.io/product-b2c-ui/450cb007/_next/static/chunks/framework-663f14bc8ac481eb.js:33:1904)
+[    1506ms] Uncaught Error: Minified React error #418; visit https://reactjs.org/docs/error-decoder.html?invariant=418 for the full message or use the non-minified dev environment for full errors and additional helpful warnings.
+    at lR (https://static.falabella.io/product-b2c-ui/450cb007/_next/static/chunks/framework-663f14bc8ac481eb.js:9:47102)
+    at i (https://static.falabella.io/product-b2c-ui/450cb007/_next/static/chunks/framework-663f14bc8ac481eb.js:9:121372)
+    at o2 (https://static.falabella.io/product-b2c-ui/450cb007/_next/static/chunks/framework-663f14bc8ac481eb.js:9:107116)
+    at o0 (https://static.falabella.io/product-b2c-ui/450cb007/_next/static/chunks/framework-663f14bc8ac481eb.js:9:107044)
+    at oJ (https://static.falabella.io/product-b2c-ui/450cb007/_next/static/chunks/framework-663f14bc8ac481eb.js:9:106907)
+    at oA (https://static.falabella.io/product-b2c-ui/450cb007/_next/static/chunks/framework-663f14bc8ac481eb.js:9:102021)
+    at x (https://static.falabella.io/product-b2c-ui/450cb007/_next/static/chunks/framework-663f14bc8ac481eb.js:33:1374)
+    at T (https://static.falabella.io/product-b2c-ui/450cb007/_next/static/chunks/framework-663f14bc8ac481eb.js:33:1904)
+[    1506ms] Uncaught Error: Minified React error #418; visit https://reactjs.org/docs/error-decoder.html?invariant=418 for the full message or use the non-minified dev environment for full errors and additional helpful warnings.
+    at lR (https://static.falabella.io/product-b2c-ui/450cb007/_next/static/chunks/framework-663f14bc8ac481eb.js:9:47102)
+    at i (https://static.falabella.io/product-b2c-ui/450cb007/_next/static/chunks/framework-663f14bc8ac481eb.js:9:121372)
+    at o2 (https://static.falabella.io/product-b2c-ui/450cb007/_next/static/chunks/framework-663f14bc8ac481eb.js:9:107116)
+    at o0 (https://static.falabella.io/product-b2c-ui/450cb007/_next/static/chunks/framework-663f14bc8ac481eb.js:9:107044)
+    at oJ (https://static.falabella.io/product-b2c-ui/450cb007/_next/static/chunks/framework-663f14bc8ac481eb.js:9:106907)
+    at oA (https://static.falabella.io/product-b2c-ui/450cb007/_next/static/chunks/framework-663f14bc8ac481eb.js:9:102021)
+    at x (https://static.falabella.io/product-b2c-ui/450cb007/_next/static/chunks/framework-663f14bc8ac481eb.js:33:1374)
+    at T (https://static.falabella.io/product-b2c-ui/450cb007/_next/static/chunks/framework-663f14bc8ac481eb.js:33:1904)
+[    1506ms] Uncaught Error: Minified React error #418; visit https://reactjs.org/docs/error-decoder.html?invariant=418 for the full message or use the non-minified dev environment for full errors and additional helpful warnings.
+    at lR (https://static.falabella.io/product-b2c-ui/450cb007/_next/static/chunks/framework-663f14bc8ac481eb.js:9:47102)
+    at i (https://static.falabella.io/product-b2c-ui/450cb007/_next/static/chunks/framework-663f14bc8ac481eb.js:9:121372)
+    at o2 (https://static.falabella.io/product-b2c-ui/450cb007/_next/static/chunks/framework-663f14bc8ac481eb.js:9:107116)
+    at o0 (https://static.falabella.io/product-b2c-ui/450cb007/_next/static/chunks/framework-663f14bc8ac481eb.js:9:107044)
+    at oJ (https://static.falabella.io/product-b2c-ui/450cb007/_next/static/chunks/framework-663f14bc8ac481eb.js:9:106907)
+    at oA (https://static.falabella.io/product-b2c-ui/450cb007/_next/static/chunks/framework-663f14bc8ac481eb.js:9:102021)
+    at x (https://static.falabella.io/product-b2c-ui/450cb007/_next/static/chunks/framework-663f14bc8ac481eb.js:33:1374)
+    at T (https://static.falabella.io/product-b2c-ui/450cb007/_next/static/chunks/framework-663f14bc8ac481eb.js:33:1904)
+[    1506ms] Uncaught Error: Minified React error #418; visit https://reactjs.org/docs/error-decoder.html?invariant=418 for the full message or use the non-minified dev environment for full errors and additional helpful warnings.
+    at lR (https://static.falabella.io/product-b2c-ui/450cb007/_next/static/chunks/framework-663f14bc8ac481eb.js:9:47102)
+    at i (https://static.falabella.io/product-b2c-ui/450cb007/_next/static/chunks/framework-663f14bc8ac481eb.js:9:121372)
+    at o2 (https://static.falabella.io/product-b2c-ui/450cb007/_next/static/chunks/framework-663f14bc8ac481eb.js:9:107116)
+    at o0 (https://static.falabella.io/product-b2c-ui/450cb007/_next/static/chunks/framework-663f14bc8ac481eb.js:9:107044)
+    at oJ (https://static.falabella.io/product-b2c-ui/450cb007/_next/static/chunks/framework-663f14bc8ac481eb.js:9:106907)
+    at oA (https://static.falabella.io/product-b2c-ui/450cb007/_next/static/chunks/framework-663f14bc8ac481eb.js:9:102021)
+    at x (https://static.falabella.io/product-b2c-ui/450cb007/_next/static/chunks/framework-663f14bc8ac481eb.js:33:1374)
+    at T (https://static.falabella.io/product-b2c-ui/450cb007/_next/static/chunks/framework-663f14bc8ac481eb.js:33:1904)
+[    1506ms] Uncaught Error: Minified React error #418; visit https://reactjs.org/docs/error-decoder.html?invariant=418 for the full message or use the non-minified dev environment for full errors and additional helpful warnings.
+    at lR (https://static.falabella.io/product-b2c-ui/450cb007/_next/static/chunks/framework-663f14bc8ac481eb.js:9:47102)
+    at i (https://static.falabella.io/product-b2c-ui/450cb007/_next/static/chunks/framework-663f14bc8ac481eb.js:9:121372)
+    at o2 (https://static.falabella.io/product-b2c-ui/450cb007/_next/static/chunks/framework-663f14bc8ac481eb.js:9:107116)
+    at o0 (https://static.falabella.io/product-b2c-ui/450cb007/_next/static/chunks/framework-663f14bc8ac481eb.js:9:107044)
+    at oJ (https://static.falabella.io/product-b2c-ui/450cb007/_next/static/chunks/framework-663f14bc8ac481eb.js:9:106907)
+    at oA (https://static.falabella.io/product-b2c-ui/450cb007/_next/static/chunks/framework-663f14bc8ac481eb.js:9:102021)
+    at x (https://static.falabella.io/product-b2c-ui/450cb007/_next/static/chunks/framework-663f14bc8ac481eb.js:33:1374)
+    at T (https://static.falabella.io/product-b2c-ui/450cb007/_next/static/chunks/framework-663f14bc8ac481eb.js:33:1904)
+[    1506ms] Uncaught Error: Minified React error #418; visit https://reactjs.org/docs/error-decoder.html?invariant=418 for the full message or use the non-minified dev environment for full errors and additional helpful warnings.
+    at lR (https://static.falabella.io/product-b2c-ui/450cb007/_next/static/chunks/framework-663f14bc8ac481eb.js:9:47102)
+    at i (https://static.falabella.io/product-b2c-ui/450cb007/_next/static/chunks/framework-663f14bc8ac481eb.js:9:121549)
+    at o2 (https://static.falabella.io/product-b2c-ui/450cb007/_next/static/chunks/framework-663f14bc8ac481eb.js:9:107116)
+    at o0 (https://static.falabella.io/product-b2c-ui/450cb007/_next/static/chunks/framework-663f14bc8ac481eb.js:9:107044)
+    at oJ (https://static.falabella.io/product-b2c-ui/450cb007/_next/static/chunks/framework-663f14bc8ac481eb.js:9:106907)
+    at oA (https://static.falabella.io/product-b2c-ui/450cb007/_next/static/chunks/framework-663f14bc8ac481eb.js:9:102021)
+    at x (https://static.falabella.io/product-b2c-ui/450cb007/_next/static/chunks/framework-663f14bc8ac481eb.js:33:1374)
+    at T (https://static.falabella.io/product-b2c-ui/450cb007/_next/static/chunks/framework-663f14bc8ac481eb.js:33:1904)
+[    1506ms] Uncaught Error: Minified React error #418; visit https://reactjs.org/docs/error-decoder.html?invariant=418 for the full message or use the non-minified dev environment for full errors and additional helpful warnings.
+    at lR (https://static.falabella.io/product-b2c-ui/450cb007/_next/static/chunks/framework-663f14bc8ac481eb.js:9:47102)
+    at i (https://static.falabella.io/product-b2c-ui/450cb007/_next/static/chunks/framework-663f14bc8ac481eb.js:9:121372)
+    at o2 (https://static.falabella.io/product-b2c-ui/450cb007/_next/static/chunks/framework-663f14bc8ac481eb.js:9:107116)
+    at o0 (https://static.falabella.io/product-b2c-ui/450cb007/_next/static/chunks/framework-663f14bc8ac481eb.js:9:107044)
+    at oJ (https://static.falabella.io/product-b2c-ui/450cb007/_next/static/chunks/framework-663f14bc8ac481eb.js:9:106907)
+    at oA (https://static.falabella.io/product-b2c-ui/450cb007/_next/static/chunks/framework-663f14bc8ac481eb.js:9:102021)
+    at x (https://static.falabella.io/product-b2c-ui/450cb007/_next/static/chunks/framework-663f14bc8ac481eb.js:33:1374)
+    at T (https://static.falabella.io/product-b2c-ui/450cb007/_next/static/chunks/framework-663f14bc8ac481eb.js:33:1904)
+[    1506ms] Uncaught Error: Minified React error #418; visit https://reactjs.org/docs/error-decoder.html?invariant=418 for the full message or use the non-minified dev environment for full errors and additional helpful warnings.
+    at lR (https://static.falabella.io/product-b2c-ui/450cb007/_next/static/chunks/framework-663f14bc8ac481eb.js:9:47102)
+    at i (https://static.falabella.io/product-b2c-ui/450cb007/_next/static/chunks/framework-663f14bc8ac481eb.js:9:121372)
+    at o2 (https://static.falabella.io/product-b2c-ui/450cb007/_next/static/chunks/framework-663f14bc8ac481eb.js:9:107116)
+    at o0 (https://static.falabella.io/product-b2c-ui/450cb007/_next/static/chunks/framework-663f14bc8ac481eb.js:9:107044)
+    at oJ (https://static.falabella.io/product-b2c-ui/450cb007/_next/static/chunks/framework-663f14bc8ac481eb.js:9:106907)
+    at oA (https://static.falabella.io/product-b2c-ui/450cb007/_next/static/chunks/framework-663f14bc8ac481eb.js:9:102021)
+    at x (https://static.falabella.io/product-b2c-ui/450cb007/_next/static/chunks/framework-663f14bc8ac481eb.js:33:1374)
+    at T (https://static.falabella.io/product-b2c-ui/450cb007/_next/static/chunks/framework-663f14bc8ac481eb.js:33:1904)
+[    1506ms] Uncaught Error: Minified React error #418; visit https://reactjs.org/docs/error-decoder.html?invariant=418 for the full message or use the non-minified dev environment for full errors and additional helpful warnings.
+    at lR (https://static.falabella.io/product-b2c-ui/450cb007/_next/static/chunks/framework-663f14bc8ac481eb.js:9:47102)
+    at i (https://static.falabella.io/product-b2c-ui/450cb007/_next/static/chunks/framework-663f14bc8ac481eb.js:9:121372)
+    at o2 (https://static.falabella.io/product-b2c-ui/450cb007/_next/static/chunks/framework-663f14bc8ac481eb.js:9:107116)
+    at o0 (https://static.falabella.io/product-b2c-ui/450cb007/_next/static/chunks/framework-663f14bc8ac481eb.js:9:107044)
+    at oJ (https://static.falabella.io/product-b2c-ui/450cb007/_next/static/chunks/framework-663f14bc8ac481eb.js:9:106907)
+    at oA (https://static.falabella.io/product-b2c-ui/450cb007/_next/static/chunks/framework-663f14bc8ac481eb.js:9:102021)
+    at x (https://static.falabella.io/product-b2c-ui/450cb007/_next/static/chunks/framework-663f14bc8ac481eb.js:33:1374)
+    at T (https://static.falabella.io/product-b2c-ui/450cb007/_next/static/chunks/framework-663f14bc8ac481eb.js:33:1904)
+[    1506ms] Uncaught Error: Minified React error #418; visit https://reactjs.org/docs/error-decoder.html?invariant=418 for the full message or use the non-minified dev environment for full errors and additional helpful warnings.
+    at lR (https://static.falabella.io/product-b2c-ui/450cb007/_next/static/chunks/framework-663f14bc8ac481eb.js:9:47102)
+    at i (https://static.falabella.io/product-b2c-ui/450cb007/_next/static/chunks/framework-663f14bc8ac481eb.js:9:121372)
+    at o2 (https://static.falabella.io/product-b2c-ui/450cb007/_next/static/chunks/framework-663f14bc8ac481eb.js:9:107116)
+    at o0 (https://static.falabella.io/product-b2c-ui/450cb007/_next/static/chunks/framework-663f14bc8ac481eb.js:9:107044)
+    at oJ (https://static.falabella.io/product-b2c-ui/450cb007/_next/static/chunks/framework-663f14bc8ac481eb.js:9:106907)
+    at oA (https://static.falabella.io/product-b2c-ui/450cb007/_next/static/chunks/framework-663f14bc8ac481eb.js:9:102021)
+    at x (https://static.falabella.io/product-b2c-ui/450cb007/_next/static/chunks/framework-663f14bc8ac481eb.js:33:1374)
+    at T (https://static.falabella.io/product-b2c-ui/450cb007/_next/static/chunks/framework-663f14bc8ac481eb.js:33:1904)
+[    1506ms] Uncaught Error: Minified React error #418; visit https://reactjs.org/docs/error-decoder.html?invariant=418 for the full message or use the non-minified dev environment for full errors and additional helpful warnings.
+    at lR (https://static.falabella.io/product-b2c-ui/450cb007/_next/static/chunks/framework-663f14bc8ac481eb.js:9:47102)
+    at i (https://static.falabella.io/product-b2c-ui/450cb007/_next/static/chunks/framework-663f14bc8ac481eb.js:9:121372)
+    at o2 (https://static.falabella.io/product-b2c-ui/450cb007/_next/static/chunks/framework-663f14bc8ac481eb.js:9:107116)
+    at o0 (https://static.falabella.io/product-b2c-ui/450cb007/_next/static/chunks/framework-663f14bc8ac481eb.js:9:107044)
+    at oJ (https://static.falabella.io/product-b2c-ui/450cb007/_next/static/chunks/framework-663f14bc8ac481eb.js:9:106907)
+    at oA (https://static.falabella.io/product-b2c-ui/450cb007/_next/static/chunks/framework-663f14bc8ac481eb.js:9:102021)
+    at x (https://static.falabella.io/product-b2c-ui/450cb007/_next/static/chunks/framework-663f14bc8ac481eb.js:33:1374)
+    at T (https://static.falabella.io/product-b2c-ui/450cb007/_next/static/chunks/framework-663f14bc8ac481eb.js:33:1904)
+[    1506ms] Uncaught Error: Minified React error #418; visit https://reactjs.org/docs/error-decoder.html?invariant=418 for the full message or use the non-minified dev environment for full errors and additional helpful warnings.
+    at lR (https://static.falabella.io/product-b2c-ui/450cb007/_next/static/chunks/framework-663f14bc8ac481eb.js:9:47102)
+    at i (https://static.falabella.io/product-b2c-ui/450cb007/_next/static/chunks/framework-663f14bc8ac481eb.js:9:121372)
+    at o2 (https://static.falabella.io/product-b2c-ui/450cb007/_next/static/chunks/framework-663f14bc8ac481eb.js:9:107116)
+    at o0 (https://static.falabella.io/product-b2c-ui/450cb007/_next/static/chunks/framework-663f14bc8ac481eb.js:9:107044)
+    at oJ (https://static.falabella.io/product-b2c-ui/450cb007/_next/static/chunks/framework-663f14bc8ac481eb.js:9:106907)
+    at oA (https://static.falabella.io/product-b2c-ui/450cb007/_next/static/chunks/framework-663f14bc8ac481eb.js:9:102021)
+    at x (https://static.falabella.io/product-b2c-ui/450cb007/_next/static/chunks/framework-663f14bc8ac481eb.js:33:1374)
+    at T (https://static.falabella.io/product-b2c-ui/450cb007/_next/static/chunks/framework-663f14bc8ac481eb.js:33:1904)
+[    1506ms] Uncaught Error: Minified React error #423; visit https://reactjs.org/docs/error-decoder.html?invariant=423 for the full message or use the non-minified dev environment for full errors and additional helpful warnings.
+    at i (https://static.falabella.io/product-b2c-ui/450cb007/_next/static/chunks/framework-663f14bc8ac481eb.js:9:121036)
+    at o2 (https://static.falabella.io/product-b2c-ui/450cb007/_next/static/chunks/framework-663f14bc8ac481eb.js:9:107116)
+    at o0 (https://static.falabella.io/product-b2c-ui/450cb007/_next/static/chunks/framework-663f14bc8ac481eb.js:9:107044)
+    at oJ (https://static.falabella.io/product-b2c-ui/450cb007/_next/static/chunks/framework-663f14bc8ac481eb.js:9:106907)
+    at oj (https://static.falabella.io/product-b2c-ui/450cb007/_next/static/chunks/framework-663f14bc8ac481eb.js:9:103694)
+    at oA (https://static.falabella.io/product-b2c-ui/450cb007/_next/static/chunks/framework-663f14bc8ac481eb.js:9:102249)
+    at x (https://static.falabella.io/product-b2c-ui/450cb007/_next/static/chunks/framework-663f14bc8ac481eb.js:33:1374)
+    at T (https://static.falabella.io/product-b2c-ui/450cb007/_next/static/chunks/framework-663f14bc8ac481eb.js:33:1904)
+[    1545ms] [LOG] assistantHelperTheme: {primary: #0072CE, primarySoft: #C2DDF3, secondary: #343E49, text: #0D151C, foreground: #FFFFFF} @ https://static.falabella.io/product-b2c-ui/450cb007/_next/static/chunks/pages/_app-68788af49fae21cc.js:8
+[    1844ms] [LOG] assistantHelperTheme: {primary: #0072CE, primarySoft: #C2DDF3, secondary: #343E49, text: #0D151C, foreground: #FFFFFF} @ https://static.falabella.io/product-b2c-ui/450cb007/_next/static/chunks/pages/_app-68788af49fae21cc.js:8
+[    1876ms] [LOG] assistantHelperTheme: {primary: #0072CE, primarySoft: #C2DDF3, secondary: #343E49, text: #0D151C, foreground: #FFFFFF} @ https://static.falabella.io/product-b2c-ui/450cb007/_next/static/chunks/pages/_app-68788af49fae21cc.js:8
+[    2010ms] [WARNING] %cYou are using a cased client name (%cFalabella%c) in the bv.js URL.
+        Please use this URL instead: %chttps://apps.bazaarvoice.com/deployments/falabella/sodimac_standalone/production/es_CL/bv.js%c.
+        For details, see the Conversations Implementation section of https://knowledge.bazaarvoice.com. color: #0b6392; font-size:1.1em; text-decoration:none; font-weight:normal; color:black; font-size:1.1em; font-weight:bold; color: #0b6392; font-size:1.1em; text-decoration:none; font-weight:normal; font-size:1.0em; font-weight:lighter; color: #0b6392; font-size:1.1em; text-decoration:none; font-weight:normal; @ https://apps.bazaarvoice.com/bv.js:23
+[    2464ms] [INFO] AR_VWR_INF: Version: 1.11.8 @ https://ar-viewer.motiondisplays.com/static/js/main.7d0e3607.chunk.js:1
+[    9001ms] [ERROR] Permissions policy violation: unload is not allowed in this document. @ https://s-gke-usc1-nssi4-51.firebaseio.com/.lp?dframe=t&id=144868&pw=zogM90tf4Q&ns=ar-viewer-f6c68:13
+[ 2603079ms] [ERROR] Failed to load resource: the server responded with a status of 400 () @ https://www.falabella.com/s/browse/v2/recommended-products/cl?channel=standalone_web&productId=110133307&variantId=110133309&userId=34729ebccfc58dba75f037d4fd5d87f6ce9fe45ad1856000756ee16c7147a44a&zones=DISTRICT,PCL5400,PCL7131,PCL184,PCL188,INT_MLA,PCL4984,INT_360LION,PCL4980,PCL7328,CHILEXPRESS_20,PCL1851,5,PCL860,INT_SUNYOU,PCL4982,ZL_PAPUDO,PCL1206,CT_VALPARAISO_4,PCL1963,PCL6637,50303,PCL1039,PAPU,PCL774,PCL3108,1234,PCL1253,INT_CHILEXPRESS,PCL4983,PCL3633,INT_DHL,PCL4981,BX_R05_INFLUENCIA,PCL240,PCL7009,COUNTRY,PCL5273,COUNTY,PCL5304,TOWN,PCL5821,CT_VALPARAISO_6,PCL1962,PCL7222,STATE,PCL5278,V_INTERNATIONAL,PCL1338,PCL6656,STARKEN_50,PCL3283,CHILE_INTERNATIONAL,PCL1364&categoryId=G20010505&webCategoryId=CATG10053&site=so_com&slots=PDP-HRT-5&brandName=SENSI%20DACQUA&sellerId=SODIMAC_CHILE&politicalId=f25126ba-1a7f-455a-8eb3-bb682c0328f8&pageType=PDP&priceGroupId=16&merchantCategoryId=0313060101&gCategory=G20010505&enableBuyTogether=false:1
+[ 2603079ms] [ERROR] {error: Error: Error Fetching GET https://www.falabella.com/s/browse/v2/recommended-products/cl?channel=sta…, tenant: cl, tracingHeaders: Object, timestamp: 2026-12-10T20:51:35.989Z} @ https://static.falabella.io/product-b2c-ui/450cb007/_next/static/chunks/pages/_app-68788af49fae21cc.js:15
+[ 2603132ms] [ERROR] Failed to load resource: the server responded with a status of 404 () @ https://www.falabella.com/s/browse/v2/recommended-products/cl?channel=standalone_web&productId=110133307&variantId=110133309&userId=34729ebccfc58dba75f037d4fd5d87f6ce9fe45ad1856000756ee16c7147a44a&zones=DISTRICT,PCL5400,PCL7131,PCL184,PCL188,INT_MLA,PCL4984,INT_360LION,PCL4980,PCL7328,CHILEXPRESS_20,PCL1851,5,PCL860,INT_SUNYOU,PCL4982,ZL_PAPUDO,PCL1206,CT_VALPARAISO_4,PCL1963,PCL6637,50303,PCL1039,PAPU,PCL774,PCL3108,1234,PCL1253,INT_CHILEXPRESS,PCL4983,PCL3633,INT_DHL,PCL4981,BX_R05_INFLUENCIA,PCL240,PCL7009,COUNTRY,PCL5273,COUNTY,PCL5304,TOWN,PCL5821,CT_VALPARAISO_6,PCL1962,PCL7222,STATE,PCL5278,V_INTERNATIONAL,PCL1338,PCL6656,STARKEN_50,PCL3283,CHILE_INTERNATIONAL,PCL1364&categoryId=G20010505&webCategoryId=CATG10053&site=so_com&slots=PDP-HRT-1&brandName=SENSI%20DACQUA&sellerId=SODIMAC_CHILE&politicalId=f25126ba-1a7f-455a-8eb3-bb682c0328f8&pageType=PDP&priceGroupId=16&merchantCategoryId=0313060101&gCategory=G20010505&enableBuyTogether=false:1
+[ 2603135ms] [ERROR] {error: Error: Error Fetching GET https://www.falabella.com/s/browse/v2/recommended-products/cl?channel=sta…, tenant: cl, tracingHeaders: Object, timestamp: 2026-12-10T20:51:36.044Z} @ https://static.falabella.io/product-b2c-ui/450cb007/_next/static/chunks/pages/_app-68788af49fae21cc.js:15
+[ 2612042ms] [ERROR] Failed to load resource: the server responded with a status of 400 () @ https://www.falabella.com/s/browse/v2/recommended-products/cl?channel=standalone_web&productId=110133307&variantId=110133309&userId=34729ebccfc58dba75f037d4fd5d87f6ce9fe45ad1856000756ee16c7147a44a&zones=DISTRICT,PCL5400,PCL7131,PCL184,PCL188,INT_MLA,PCL4984,INT_360LION,PCL4980,PCL7328,CHILEXPRESS_20,PCL1851,5,PCL860,INT_SUNYOU,PCL4982,ZL_PAPUDO,PCL1206,CT_VALPARAISO_4,PCL1963,PCL6637,50303,PCL1039,PAPU,PCL774,PCL3108,1234,PCL1253,INT_CHILEXPRESS,PCL4983,PCL3633,INT_DHL,PCL4981,BX_R05_INFLUENCIA,PCL240,PCL7009,COUNTRY,PCL5273,COUNTY,PCL5304,TOWN,PCL5821,CT_VALPARAISO_6,PCL1962,PCL7222,STATE,PCL5278,V_INTERNATIONAL,PCL1338,PCL6656,STARKEN_50,PCL3283,CHILE_INTERNATIONAL,PCL1364&categoryId=G20010505&webCategoryId=CATG10053&site=so_com&slots=PDP-HRT-7&brandName=SENSI%20DACQUA&sellerId=SODIMAC_CHILE&politicalId=f25126ba-1a7f-455a-8eb3-bb682c0328f8&pageType=PDP&priceGroupId=16&merchantCategoryId=0313060101&gCategory=G20010505&enableBuyTogether=false:1
+[ 2612042ms] [ERROR] {error: Error: Error Fetching GET https://www.falabella.com/s/browse/v2/recommended-products/cl?channel=sta…, tenant: cl, tracingHeaders: Object, timestamp: 2026-12-10T20:51:44.952Z} @ https://static.falabella.io/product-b2c-ui/450cb007/_next/static/chunks/pages/_app-68788af49fae21cc.js:15
+[ 2617498ms] [LOG] click_open_chatbot: {"assistant_conversation_id":"eyJjIjoiSlhPVnZmVnlSWmlDQzM0MmVWR0V1USIsInIiOjEsInQiOiJjbCIsImUiOjE3OTY5MzkwODB9.uCoteM98s4DU1h9To7W7-g"}  @ https://edge.fullstory.com/s/fs.js:2
+[ 2617498ms] [LOG] assistantHelperTheme: {primary: #0072CE, primarySoft: #C2DDF3, secondary: #343E49, text: #0D151C, foreground: #FFFFFF} @ https://edge.fullstory.com/s/fs.js:2
+[ 2617979ms] [LOG] chat bot opened @ https://edge.fullstory.com/s/fs.js:2
+[ 2721822ms] [LOG] assistantHelperTheme: {primary: #0072CE, primarySoft: #C2DDF3, secondary: #343E49, text: #0D151C, foreground: #FFFFFF} @ https://edge.fullstory.com/s/fs.js:2
+[ 2722516ms] [LOG] assistantHelperTheme: {primary: #0072CE, primarySoft: #C2DDF3, secondary: #343E49, text: #0D151C, foreground: #FFFFFF} @ https://edge.fullstory.com/s/fs.js:2
+[ 2725748ms] [LOG] assistantHelperTheme: {primary: #0072CE, primarySoft: #C2DDF3, secondary: #343E49, text: #0D151C, foreground: #FFFFFF} @ https://edge.fullstory.com/s/fs.js:2
+[ 2732320ms] [LOG] send_message_chatbot: {"assistant_conversation_id":"eyJjIjoiSlhPVnZmVnlSWmlDQzM0MmVWR0V1USIsInIiOjEsInQiOiJjbCIsImUiOjE3OTY5MzkwODB9.uCoteM98s4DU1h9To7W7-g"}  @ https://edge.fullstory.com/s/fs.js:2
+[ 2732604ms] [LOG] chat bot message sent @ https://edge.fullstory.com/s/fs.js:2
+[ 2780955ms] [LOG] assistantHelperTheme: {primary: #0072CE, primarySoft: #C2DDF3, secondary: #343E49, text: #0D151C, foreground: #FFFFFF} @ https://edge.fullstory.com/s/fs.js:2
+[ 2792499ms] [ERROR] Refused to set unsafe header "Accept-Encoding" @ https://www.sodimac.cl/a/fa/cart/_next/static/chunks/28-58b5a94cc17cae15.js:1
+[ 2792552ms] [ERROR] Refused to set unsafe header "Accept-Encoding" @ https://www.sodimac.cl/a/fa/cart/_next/static/chunks/28-58b5a94cc17cae15.js:1
+[ 2792561ms] [ERROR] Refused to set unsafe header "Accept-Encoding" @ https://www.sodimac.cl/a/fa/cart/_next/static/chunks/28-58b5a94cc17cae15.js:1
+[ 2792567ms] [ERROR] Refused to set unsafe header "Accept-Encoding" @ https://www.sodimac.cl/a/fa/cart/_next/static/chunks/28-58b5a94cc17cae15.js:1
+[ 2792919ms] [ERROR] Failed to load resource: the server responded with a status of 400 () @ https://www.falabella.com/s/browse/v2/recommended-products/cl?channel=standalone_web&site=so_com&slots=CART-HRT-3&politicalId=7495a248-017d-4e70-b753-9c0ebfe6667c&contextId=419477A5-9F03-4632-9DCD-79D971D052B7&pageType=CART&priceGroupId=66&categoryId=0313060101&userId=47a946db775c3a0dbb1d73d34c7980c667999f96881b85118b6fb1f14780c508&bypass_cache=true:1
+[ 2792920ms] [INFO] [TRACKING] Event 'catalystError' saved to tracking pool... @ https://edge.fullstory.com/s/fs.js:2
+[ 2793263ms] [LOG] [Flowbox] Interceptor instalado @ https://edge.fullstory.com/s/fs.js:2
+[ 2793263ms] [LOG] satellite is not present @ https://edge.fullstory.com/s/fs.js:2
+[ 2793343ms] [ERROR] Failed to load resource: the server responded with a status of 404 () @ https://www.sodimac.cl/google-tag-gateway/ns.html?id=GTM-WGGFJP:1
+[ 2794470ms] [LOG] productsCheckout:  [Object] @ https://edge.fullstory.com/s/fs.js:2
+[ 2794660ms] [WARNING] [Meta Pixel] - You are sending a non-standard event 'OpenCart'. The preferred way to send these events is using trackCustom. See 'https://developers.facebook.com/docs/ads-for-websites/pixel-events/#events' for more information. @ https://edge.fullstory.com/s/fs.js:2
+[ 2797465ms] [ERROR] Refused to set unsafe header "Accept-Encoding" @ https://edge.fullstory.com/s/fs.js:2
+[ 2806957ms] [ERROR] Refused to set unsafe header "Accept-Encoding" @ https://edge.fullstory.com/s/fs.js:2
+[ 2812811ms] [ERROR] Refused to set unsafe header "Accept-Encoding" @ https://edge.fullstory.com/s/fs.js:2
+[ 2813189ms] [ERROR] Refused to set unsafe header "Accept-Encoding" @ https://edge.fullstory.com/s/fs.js:2
+[ 2813195ms] [ERROR] Refused to set unsafe header "Accept-Encoding" @ https://edge.fullstory.com/s/fs.js:2
+[ 2817460ms] [ERROR] Refused to set unsafe header "Accept-Encoding" @ https://www.sodimac.cl/a/fa/oneclick/_next/static/chunks/542-ca6e1d3370c0a597.js:1
+[ 2817474ms] [ERROR] Refused to set unsafe header "Accept-Encoding" @ https://www.sodimac.cl/a/fa/oneclick/_next/static/chunks/542-ca6e1d3370c0a597.js:1
+[ 2817492ms] [LOG] satellite is not present @ https://www.sodimac.cl/a/fa/oneclick/_next/static/chunks/pages/_app-288c90853102debe.js:1
+[ 2817897ms] [ERROR] Failed to load resource: the server responded with a status of 404 () @ https://www.sodimac.cl/google-tag-gateway/ns.html?id=GTM-WGGFJP:1
+[ 2817962ms] [ERROR] Refused to set unsafe header "Accept-Encoding" @ https://www.sodimac.cl/a/fa/oneclick/_next/static/chunks/542-ca6e1d3370c0a597.js:1
+[ 2818272ms] [ERROR] {err: TypeError: Cannot read properties of undefined (reading 'productList')
+    at <anonymous>:1:40
+    …} Cannot read properties of undefined (reading 'productList') @ https://www.sodimac.cl/a/fa/oneclick/_next/static/chunks/pages/_app-288c90853102debe.js:1
+[ 2818273ms] TypeError: Cannot read properties of undefined (reading 'productList')
+    at <anonymous>:1:40
+    at <anonymous>:1:366
+    at https://www.sodimac.cl/google-tag-gateway/gtm.js?id=GTM-WGGFJP:1263:429
+    at TS (https://www.sodimac.cl/google-tag-gateway/gtm.js?id=GTM-WGGFJP:1265:31)
+    at Ld.SS (https://www.sodimac.cl/google-tag-gateway/gtm.js?id=GTM-WGGFJP:1262:92)
+    at Ld.<anonymous> (https://www.sodimac.cl/google-tag-gateway/gtm.js?id=GTM-WGGFJP:564:187)
+    at l.apply (https://www.sodimac.cl/google-tag-gateway/gtm.js?id=GTM-WGGFJP:484:465)
+    at fb (https://www.sodimac.cl/google-tag-gateway/gtm.js?id=GTM-WGGFJP:443:736)
+    at db (https://www.sodimac.cl/google-tag-gateway/gtm.js?id=GTM-WGGFJP:443:471)
+    at Ld.<anonymous> (https://www.sodimac.cl/google-tag-gateway/gtm.js?id=GTM-WGGFJP:510:473)
+[ 2821532ms] [WARNING] Google Maps JavaScript API has been loaded directly without loading=async. This can result in suboptimal performance. For best-practice loading patterns please see https://goo.gle/js-api-loading @ https://maps.googleapis.com/maps/api/js?callback=__googleMapsCallback&key=AIzaSyAOPQGsDku32rYi4Cxe68xGb4z9eyrAS6U&v=weekly:341
+[ 2821538ms] [WARNING] As of February 21st, 2024, google.maps.Marker is deprecated. Please use google.maps.marker.AdvancedMarkerElement instead. At this time, google.maps.Marker is not scheduled to be discontinued, but google.maps.marker.AdvancedMarkerElement is recommended over google.maps.Marker. While google.maps.Marker will continue to receive bug fixes for any major regressions, existing bugs in google.maps.Marker will not be addressed. At least 12 months notice will be given before support is discontinued. Please see https://developers.google.com/maps/deprecations for additional details and https://developers.google.com/maps/documentation/javascript/advanced-markers/migration for the migration guide. @ https://maps.googleapis.com/maps/api/js?callback=__googleMapsCallback&key=AIzaSyAOPQGsDku32rYi4Cxe68xGb4z9eyrAS6U&v=weekly:441
+[ 2830516ms] [ERROR] Blocked autofocusing on a <input> element in a cross-origin subframe. @ https://psp.fpayapp.com/login-bf/cl?account=6756306cdb8d820515fb95ed:1
+[ 2830659ms] [VERBOSE] [DOM] Input elements should have autocomplete attributes (suggested: "current-password"): (More info: https://goo.gl/9p2vKq) %o @ https://psp.fpayapp.com/login-bf/cl?account=6756306cdb8d820515fb95ed:1
+[ 2831367ms] [VERBOSE] [DOM] Input elements should have autocomplete attributes (suggested: "current-password"): (More info: https://goo.gl/9p2vKq) %o @ https://psp.fpayapp.com/login-bf/cl?account=6756306cdb8d820515fb95ed:1
+[ 2841881ms] [ERROR] Refused to set unsafe header "Accept-Encoding" @ https://www.sodimac.cl/a/fa/oneclick/_next/static/chunks/542-ca6e1d3370c0a597.js:1
+[ 2875848ms] [ERROR] Refused to set unsafe header "Accept-Encoding" @ https://www.sodimac.cl/a/fa/cart/_next/static/chunks/28-58b5a94cc17cae15.js:1
+[ 2875898ms] [ERROR] Refused to set unsafe header "Accept-Encoding" @ https://www.sodimac.cl/a/fa/cart/_next/static/chunks/28-58b5a94cc17cae15.js:1
+[ 2875905ms] [ERROR] Refused to set unsafe header "Accept-Encoding" @ https://www.sodimac.cl/a/fa/cart/_next/static/chunks/28-58b5a94cc17cae15.js:1
+[ 2875913ms] [ERROR] Refused to set unsafe header "Accept-Encoding" @ https://www.sodimac.cl/a/fa/cart/_next/static/chunks/28-58b5a94cc17cae15.js:1
+[ 2876074ms] [ERROR] Failed to load resource: the server responded with a status of 400 () @ https://www.falabella.com/s/browse/v2/recommended-products/cl?channel=standalone_web&site=so_com&slots=CART-HRT-3&politicalId=7495a248-017d-4e70-b753-9c0ebfe6667c&contextId=419477A5-9F03-4632-9DCD-79D971D052B7&pageType=CART&priceGroupId=66&categoryId=0313060101&userId=47a946db775c3a0dbb1d73d34c7980c667999f96881b85118b6fb1f14780c508&bypass_cache=true:1
+[ 2876074ms] [INFO] [TRACKING] Event 'catalystError' saved to tracking pool... @ https://www.sodimac.cl/a/fa/cart/_next/static/chunks/832-9e13e473bab50783.js:1
+[ 2876087ms] [LOG] [Flowbox] Interceptor instalado @ :141
+[ 2876087ms] [LOG] satellite is not present @ https://www.sodimac.cl/a/fa/cart/_next/static/chunks/pages/_app-41654a682327bd4d.js:10
+[ 2876174ms] [ERROR] Failed to load resource: the server responded with a status of 404 () @ https://www.sodimac.cl/google-tag-gateway/ns.html?id=GTM-WGGFJP:1
+[ 2877135ms] [LOG] productsCheckout:  [Object] @ https://edge.fullstory.com/s/fs.js:2
+[ 2877259ms] [WARNING] [Meta Pixel] - You are sending a non-standard event 'OpenCart'. The preferred way to send these events is using trackCustom. See 'https://developers.facebook.com/docs/ads-for-websites/pixel-events/#events' for more information. @ https://edge.fullstory.com/s/fs.js:2
+[ 2877854ms] [LOG] do nothing @ https://edge.fullstory.com/s/fs.js:2
+[ 2877855ms] [LOG] do nothing @ https://edge.fullstory.com/s/fs.js:2
+[ 2880798ms] [ERROR] Refused to set unsafe header "Accept-Encoding" @ https://edge.fullstory.com/s/fs.js:2
+[ 2881958ms] [LOG] assistantHelperTheme: {primary: #0072CE, primarySoft: #C2DDF3, secondary: #343E49, text: #0D151C, foreground: #FFFFFF} @ https://static.falabella.io/product-b2c-ui/450cb007/_next/static/chunks/pages/_app-68788af49fae21cc.js:8
+[ 2882043ms] [LOG] assistantHelperTheme: {primary: #0072CE, primarySoft: #C2DDF3, secondary: #343E49, text: #0D151C, foreground: #FFFFFF} @ https://static.falabella.io/product-b2c-ui/450cb007/_next/static/chunks/pages/_app-68788af49fae21cc.js:8
+[ 2882081ms] Uncaught Error: Minified React error #418; visit https://reactjs.org/docs/error-decoder.html?invariant=418 for the full message or use the non-minified dev environment for full errors and additional helpful warnings.
+    at lR (https://static.falabella.io/product-b2c-ui/450cb007/_next/static/chunks/framework-663f14bc8ac481eb.js:9:47102)
+    at i (https://static.falabella.io/product-b2c-ui/450cb007/_next/static/chunks/framework-663f14bc8ac481eb.js:9:121372)
+    at o2 (https://static.falabella.io/product-b2c-ui/450cb007/_next/static/chunks/framework-663f14bc8ac481eb.js:9:107116)
+    at o0 (https://static.falabella.io/product-b2c-ui/450cb007/_next/static/chunks/framework-663f14bc8ac481eb.js:9:107044)
+    at oJ (https://static.falabella.io/product-b2c-ui/450cb007/_next/static/chunks/framework-663f14bc8ac481eb.js:9:106907)
+    at oA (https://static.falabella.io/product-b2c-ui/450cb007/_next/static/chunks/framework-663f14bc8ac481eb.js:9:102021)
+    at x (https://static.falabella.io/product-b2c-ui/450cb007/_next/static/chunks/framework-663f14bc8ac481eb.js:33:1374)
+    at T (https://static.falabella.io/product-b2c-ui/450cb007/_next/static/chunks/framework-663f14bc8ac481eb.js:33:1904)
+[ 2882081ms] Uncaught Error: Minified React error #418; visit https://reactjs.org/docs/error-decoder.html?invariant=418 for the full message or use the non-minified dev environment for full errors and additional helpful warnings.
+    at lR (https://static.falabella.io/product-b2c-ui/450cb007/_next/static/chunks/framework-663f14bc8ac481eb.js:9:47102)
+    at i (https://static.falabella.io/product-b2c-ui/450cb007/_next/static/chunks/framework-663f14bc8ac481eb.js:9:121549)
+    at o2 (https://static.falabella.io/product-b2c-ui/450cb007/_next/static/chunks/framework-663f14bc8ac481eb.js:9:107116)
+    at o0 (https://static.falabella.io/product-b2c-ui/450cb007/_next/static/chunks/framework-663f14bc8ac481eb.js:9:107044)
+    at oJ (https://static.falabella.io/product-b2c-ui/450cb007/_next/static/chunks/framework-663f14bc8ac481eb.js:9:106907)
+    at oA (https://static.falabella.io/product-b2c-ui/450cb007/_next/static/chunks/framework-663f14bc8ac481eb.js:9:102021)
+    at x (https://static.falabella.io/product-b2c-ui/450cb007/_next/static/chunks/framework-663f14bc8ac481eb.js:33:1374)
+    at T (https://static.falabella.io/product-b2c-ui/450cb007/_next/static/chunks/framework-663f14bc8ac481eb.js:33:1904)
+[ 2882081ms] Uncaught Error: Minified React error #418; visit https://reactjs.org/docs/error-decoder.html?invariant=418 for the full message or use the non-minified dev environment for full errors and additional helpful warnings.
+    at lR (https://static.falabella.io/product-b2c-ui/450cb007/_next/static/chunks/framework-663f14bc8ac481eb.js:9:47102)
+    at i (https://static.falabella.io/product-b2c-ui/450cb007/_next/static/chunks/framework-663f14bc8ac481eb.js:9:121372)
+    at o2 (https://static.falabella.io/product-b2c-ui/450cb007/_next/static/chunks/framework-663f14bc8ac481eb.js:9:107116)
+    at o0 (https://static.falabella.io/product-b2c-ui/450cb007/_next/static/chunks/framework-663f14bc8ac481eb.js:9:107044)
+    at oJ (https://static.falabella.io/product-b2c-ui/450cb007/_next/static/chunks/framework-663f14bc8ac481eb.js:9:106907)
+    at oA (https://static.falabella.io/product-b2c-ui/450cb007/_next/static/chunks/framework-663f14bc8ac481eb.js:9:102021)
+    at x (https://static.falabella.io/product-b2c-ui/450cb007/_next/static/chunks/framework-663f14bc8ac481eb.js:33:1374)
+    at T (https://static.falabella.io/product-b2c-ui/450cb007/_next/static/chunks/framework-663f14bc8ac481eb.js:33:1904)
+[ 2882081ms] Uncaught Error: Minified React error #418; visit https://reactjs.org/docs/error-decoder.html?invariant=418 for the full message or use the non-minified dev environment for full errors and additional helpful warnings.
+    at lR (https://static.falabella.io/product-b2c-ui/450cb007/_next/static/chunks/framework-663f14bc8ac481eb.js:9:47102)
+    at i (https://static.falabella.io/product-b2c-ui/450cb007/_next/static/chunks/framework-663f14bc8ac481eb.js:9:121372)
+    at o2 (https://static.falabella.io/product-b2c-ui/450cb007/_next/static/chunks/framework-663f14bc8ac481eb.js:9:107116)
+    at o0 (https://static.falabella.io/product-b2c-ui/450cb007/_next/static/chunks/framework-663f14bc8ac481eb.js:9:107044)
+    at oJ (https://static.falabella.io/product-b2c-ui/450cb007/_next/static/chunks/framework-663f14bc8ac481eb.js:9:106907)
+    at oA (https://static.falabella.io/product-b2c-ui/450cb007/_next/static/chunks/framework-663f14bc8ac481eb.js:9:102021)
+    at x (https://static.falabella.io/product-b2c-ui/450cb007/_next/static/chunks/framework-663f14bc8ac481eb.js:33:1374)
+    at T (https://static.falabella.io/product-b2c-ui/450cb007/_next/static/chunks/framework-663f14bc8ac481eb.js:33:1904)
+[ 2882081ms] Uncaught Error: Minified React error #418; visit https://reactjs.org/docs/error-decoder.html?invariant=418 for the full message or use the non-minified dev environment for full errors and additional helpful warnings.
+    at lR (https://static.falabella.io/product-b2c-ui/450cb007/_next/static/chunks/framework-663f14bc8ac481eb.js:9:47102)
+    at i (https://static.falabella.io/product-b2c-ui/450cb007/_next/static/chunks/framework-663f14bc8ac481eb.js:9:121372)
+    at o2 (https://static.falabella.io/product-b2c-ui/450cb007/_next/static/chunks/framework-663f14bc8ac481eb.js:9:107116)
+    at o0 (https://static.falabella.io/product-b2c-ui/450cb007/_next/static/chunks/framework-663f14bc8ac481eb.js:9:107044)
+    at oJ (https://static.falabella.io/product-b2c-ui/450cb007/_next/static/chunks/framework-663f14bc8ac481eb.js:9:106907)
+    at oA (https://static.falabella.io/product-b2c-ui/450cb007/_next/static/chunks/framework-663f14bc8ac481eb.js:9:102021)
+    at x (https://static.falabella.io/product-b2c-ui/450cb007/_next/static/chunks/framework-663f14bc8ac481eb.js:33:1374)
+    at T (https://static.falabella.io/product-b2c-ui/450cb007/_next/static/chunks/framework-663f14bc8ac481eb.js:33:1904)
+[ 2882081ms] Uncaught Error: Minified React error #418; visit https://reactjs.org/docs/error-decoder.html?invariant=418 for the full message or use the non-minified dev environment for full errors and additional helpful warnings.
+    at lR (https://static.falabella.io/product-b2c-ui/450cb007/_next/static/chunks/framework-663f14bc8ac481eb.js:9:47102)
+    at i (https://static.falabella.io/product-b2c-ui/450cb007/_next/static/chunks/framework-663f14bc8ac481eb.js:9:121372)
+    at o2 (https://static.falabella.io/product-b2c-ui/450cb007/_next/static/chunks/framework-663f14bc8ac481eb.js:9:107116)
+    at o0 (https://static.falabella.io/product-b2c-ui/450cb007/_next/static/chunks/framework-663f14bc8ac481eb.js:9:107044)
+    at oJ (https://static.falabella.io/product-b2c-ui/450cb007/_next/static/chunks/framework-663f14bc8ac481eb.js:9:106907)
+    at oA (https://static.falabella.io/product-b2c-ui/450cb007/_next/static/chunks/framework-663f14bc8ac481eb.js:9:102021)
+    at x (https://static.falabella.io/product-b2c-ui/450cb007/_next/static/chunks/framework-663f14bc8ac481eb.js:33:1374)
+    at T (https://static.falabella.io/product-b2c-ui/450cb007/_next/static/chunks/framework-663f14bc8ac481eb.js:33:1904)
+[ 2882081ms] Uncaught Error: Minified React error #418; visit https://reactjs.org/docs/error-decoder.html?invariant=418 for the full message or use the non-minified dev environment for full errors and additional helpful warnings.
+    at lR (https://static.falabella.io/product-b2c-ui/450cb007/_next/static/chunks/framework-663f14bc8ac481eb.js:9:47102)
+    at i (https://static.falabella.io/product-b2c-ui/450cb007/_next/static/chunks/framework-663f14bc8ac481eb.js:9:121372)
+    at o2 (https://static.falabella.io/product-b2c-ui/450cb007/_next/static/chunks/framework-663f14bc8ac481eb.js:9:107116)
+    at o0 (https://static.falabella.io/product-b2c-ui/450cb007/_next/static/chunks/framework-663f14bc8ac481eb.js:9:107044)
+    at oJ (https://static.falabella.io/product-b2c-ui/450cb007/_next/static/chunks/framework-663f14bc8ac481eb.js:9:106907)
+    at oA (https://static.falabella.io/product-b2c-ui/450cb007/_next/static/chunks/framework-663f14bc8ac481eb.js:9:102021)
+    at x (https://static.falabella.io/product-b2c-ui/450cb007/_next/static/chunks/framework-663f14bc8ac481eb.js:33:1374)
+    at T (https://static.falabella.io/product-b2c-ui/450cb007/_next/static/chunks/framework-663f14bc8ac481eb.js:33:1904)
+[ 2882081ms] Uncaught Error: Minified React error #418; visit https://reactjs.org/docs/error-decoder.html?invariant=418 for the full message or use the non-minified dev environment for full errors and additional helpful warnings.
+    at lR (https://static.falabella.io/product-b2c-ui/450cb007/_next/static/chunks/framework-663f14bc8ac481eb.js:9:47102)
+    at i (https://static.falabella.io/product-b2c-ui/450cb007/_next/static/chunks/framework-663f14bc8ac481eb.js:9:121372)
+    at o2 (https://static.falabella.io/product-b2c-ui/450cb007/_next/static/chunks/framework-663f14bc8ac481eb.js:9:107116)
+    at o0 (https://static.falabella.io/product-b2c-ui/450cb007/_next/static/chunks/framework-663f14bc8ac481eb.js:9:107044)
+    at oJ (https://static.falabella.io/product-b2c-ui/450cb007/_next/static/chunks/framework-663f14bc8ac481eb.js:9:106907)
+    at oA (https://static.falabella.io/product-b2c-ui/450cb007/_next/static/chunks/framework-663f14bc8ac481eb.js:9:102021)
+    at x (https://static.falabella.io/product-b2c-ui/450cb007/_next/static/chunks/framework-663f14bc8ac481eb.js:33:1374)
+    at T (https://static.falabella.io/product-b2c-ui/450cb007/_next/static/chunks/framework-663f14bc8ac481eb.js:33:1904)
+[ 2882081ms] Uncaught Error: Minified React error #418; visit https://reactjs.org/docs/error-decoder.html?invariant=418 for the full message or use the non-minified dev environment for full errors and additional helpful warnings.
+    at lR (https://static.falabella.io/product-b2c-ui/450cb007/_next/static/chunks/framework-663f14bc8ac481eb.js:9:47102)
+    at i (https://static.falabella.io/product-b2c-ui/450cb007/_next/static/chunks/framework-663f14bc8ac481eb.js:9:121372)
+    at o2 (https://static.falabella.io/product-b2c-ui/450cb007/_next/static/chunks/framework-663f14bc8ac481eb.js:9:107116)
+    at o0 (https://static.falabella.io/product-b2c-ui/450cb007/_next/static/chunks/framework-663f14bc8ac481eb.js:9:107044)
+    at oJ (https://static.falabella.io/product-b2c-ui/450cb007/_next/static/chunks/framework-663f14bc8ac481eb.js:9:106907)
+    at oA (https://static.falabella.io/product-b2c-ui/450cb007/_next/static/chunks/framework-663f14bc8ac481eb.js:9:102021)
+    at x (https://static.falabella.io/product-b2c-ui/450cb007/_next/static/chunks/framework-663f14bc8ac481eb.js:33:1374)
+    at T (https://static.falabella.io/product-b2c-ui/450cb007/_next/static/chunks/framework-663f14bc8ac481eb.js:33:1904)
+[ 2882081ms] Uncaught Error: Minified React error #418; visit https://reactjs.org/docs/error-decoder.html?invariant=418 for the full message or use the non-minified dev environment for full errors and additional helpful warnings.
+    at lR (https://static.falabella.io/product-b2c-ui/450cb007/_next/static/chunks/framework-663f14bc8ac481eb.js:9:47102)
+    at i (https://static.falabella.io/product-b2c-ui/450cb007/_next/static/chunks/framework-663f14bc8ac481eb.js:9:121372)
+    at o2 (https://static.falabella.io/product-b2c-ui/450cb007/_next/static/chunks/framework-663f14bc8ac481eb.js:9:107116)
+    at o0 (https://static.falabella.io/product-b2c-ui/450cb007/_next/static/chunks/framework-663f14bc8ac481eb.js:9:107044)
+    at oJ (https://static.falabella.io/product-b2c-ui/450cb007/_next/static/chunks/framework-663f14bc8ac481eb.js:9:106907)
+    at oA (https://static.falabella.io/product-b2c-ui/450cb007/_next/static/chunks/framework-663f14bc8ac481eb.js:9:102021)
+    at x (https://static.falabella.io/product-b2c-ui/450cb007/_next/static/chunks/framework-663f14bc8ac481eb.js:33:1374)
+    at T (https://static.falabella.io/product-b2c-ui/450cb007/_next/static/chunks/framework-663f14bc8ac481eb.js:33:1904)
+[ 2882081ms] Uncaught Error: Minified React error #418; visit https://reactjs.org/docs/error-decoder.html?invariant=418 for the full message or use the non-minified dev environment for full errors and additional helpful warnings.
+    at lR (https://static.falabella.io/product-b2c-ui/450cb007/_next/static/chunks/framework-663f14bc8ac481eb.js:9:47102)
+    at i (https://static.falabella.io/product-b2c-ui/450cb007/_next/static/chunks/framework-663f14bc8ac481eb.js:9:121372)
+    at o2 (https://static.falabella.io/product-b2c-ui/450cb007/_next/static/chunks/framework-663f14bc8ac481eb.js:9:107116)
+    at o0 (https://static.falabella.io/product-b2c-ui/450cb007/_next/static/chunks/framework-663f14bc8ac481eb.js:9:107044)
+    at oJ (https://static.falabella.io/product-b2c-ui/450cb007/_next/static/chunks/framework-663f14bc8ac481eb.js:9:106907)
+    at oA (https://static.falabella.io/product-b2c-ui/450cb007/_next/static/chunks/framework-663f14bc8ac481eb.js:9:102021)
+    at x (https://static.falabella.io/product-b2c-ui/450cb007/_next/static/chunks/framework-663f14bc8ac481eb.js:33:1374)
+    at T (https://static.falabella.io/product-b2c-ui/450cb007/_next/static/chunks/framework-663f14bc8ac481eb.js:33:1904)
+[ 2882081ms] Uncaught Error: Minified React error #418; visit https://reactjs.org/docs/error-decoder.html?invariant=418 for the full message or use the non-minified dev environment for full errors and additional helpful warnings.
+    at lR (https://static.falabella.io/product-b2c-ui/450cb007/_next/static/chunks/framework-663f14bc8ac481eb.js:9:47102)
+    at i (https://static.falabella.io/product-b2c-ui/450cb007/_next/static/chunks/framework-663f14bc8ac481eb.js:9:121372)
+    at o2 (https://static.falabella.io/product-b2c-ui/450cb007/_next/static/chunks/framework-663f14bc8ac481eb.js:9:107116)
+    at o0 (https://static.falabella.io/product-b2c-ui/450cb007/_next/static/chunks/framework-663f14bc8ac481eb.js:9:107044)
+    at oJ (https://static.falabella.io/product-b2c-ui/450cb007/_next/static/chunks/framework-663f14bc8ac481eb.js:9:106907)
+    at oA (https://static.falabella.io/product-b2c-ui/450cb007/_next/static/chunks/framework-663f14bc8ac481eb.js:9:102021)
+    at x (https://static.falabella.io/product-b2c-ui/450cb007/_next/static/chunks/framework-663f14bc8ac481eb.js:33:1374)
+    at T (https://static.falabella.io/product-b2c-ui/450cb007/_next/static/chunks/framework-663f14bc8ac481eb.js:33:1904)
+[ 2882081ms] Uncaught Error: Minified React error #418; visit https://reactjs.org/docs/error-decoder.html?invariant=418 for the full message or use the non-minified dev environment for full errors and additional helpful warnings.
+    at lR (https://static.falabella.io/product-b2c-ui/450cb007/_next/static/chunks/framework-663f14bc8ac481eb.js:9:47102)
+    at i (https://static.falabella.io/product-b2c-ui/450cb007/_next/static/chunks/framework-663f14bc8ac481eb.js:9:121372)
+    at o2 (https://static.falabella.io/product-b2c-ui/450cb007/_next/static/chunks/framework-663f14bc8ac481eb.js:9:107116)
+    at o0 (https://static.falabella.io/product-b2c-ui/450cb007/_next/static/chunks/framework-663f14bc8ac481eb.js:9:107044)
+    at oJ (https://static.falabella.io/product-b2c-ui/450cb007/_next/static/chunks/framework-663f14bc8ac481eb.js:9:106907)
+    at oA (https://static.falabella.io/product-b2c-ui/450cb007/_next/static/chunks/framework-663f14bc8ac481eb.js:9:102021)
+    at x (https://static.falabella.io/product-b2c-ui/450cb007/_next/static/chunks/framework-663f14bc8ac481eb.js:33:1374)
+    at T (https://static.falabella.io/product-b2c-ui/450cb007/_next/static/chunks/framework-663f14bc8ac481eb.js:33:1904)
+[ 2882081ms] Uncaught Error: Minified React error #418; visit https://reactjs.org/docs/error-decoder.html?invariant=418 for the full message or use the non-minified dev environment for full errors and additional helpful warnings.
+    at lR (https://static.falabella.io/product-b2c-ui/450cb007/_next/static/chunks/framework-663f14bc8ac481eb.js:9:47102)
+    at i (https://static.falabella.io/product-b2c-ui/450cb007/_next/static/chunks/framework-663f14bc8ac481eb.js:9:121372)
+    at o2 (https://static.falabella.io/product-b2c-ui/450cb007/_next/static/chunks/framework-663f14bc8ac481eb.js:9:107116)
+    at o0 (https://static.falabella.io/product-b2c-ui/450cb007/_next/static/chunks/framework-663f14bc8ac481eb.js:9:107044)
+    at oJ (https://static.falabella.io/product-b2c-ui/450cb007/_next/static/chunks/framework-663f14bc8ac481eb.js:9:106907)
+    at oA (https://static.falabella.io/product-b2c-ui/450cb007/_next/static/chunks/framework-663f14bc8ac481eb.js:9:102021)
+    at x (https://static.falabella.io/product-b2c-ui/450cb007/_next/static/chunks/framework-663f14bc8ac481eb.js:33:1374)
+    at T (https://static.falabella.io/product-b2c-ui/450cb007/_next/static/chunks/framework-663f14bc8ac481eb.js:33:1904)
+[ 2882081ms] Uncaught Error: Minified React error #418; visit https://reactjs.org/docs/error-decoder.html?invariant=418 for the full message or use the non-minified dev environment for full errors and additional helpful warnings.
+    at lR (https://static.falabella.io/product-b2c-ui/450cb007/_next/static/chunks/framework-663f14bc8ac481eb.js:9:47102)
+    at i (https://static.falabella.io/product-b2c-ui/450cb007/_next/static/chunks/framework-663f14bc8ac481eb.js:9:121372)
+    at o2 (https://static.falabella.io/product-b2c-ui/450cb007/_next/static/chunks/framework-663f14bc8ac481eb.js:9:107116)
+    at o0 (https://static.falabella.io/product-b2c-ui/450cb007/_next/static/chunks/framework-663f14bc8ac481eb.js:9:107044)
+    at oJ (https://static.falabella.io/product-b2c-ui/450cb007/_next/static/chunks/framework-663f14bc8ac481eb.js:9:106907)
+    at oA (https://static.falabella.io/product-b2c-ui/450cb007/_next/static/chunks/framework-663f14bc8ac481eb.js:9:102021)
+    at x (https://static.falabella.io/product-b2c-ui/450cb007/_next/static/chunks/framework-663f14bc8ac481eb.js:33:1374)
+    at T (https://static.falabella.io/product-b2c-ui/450cb007/_next/static/chunks/framework-663f14bc8ac481eb.js:33:1904)
+[ 2882081ms] Uncaught Error: Minified React error #418; visit https://reactjs.org/docs/error-decoder.html?invariant=418 for the full message or use the non-minified dev environment for full errors and additional helpful warnings.
+    at lR (https://static.falabella.io/product-b2c-ui/450cb007/_next/static/chunks/framework-663f14bc8ac481eb.js:9:47102)
+    at i (https://static.falabella.io/product-b2c-ui/450cb007/_next/static/chunks/framework-663f14bc8ac481eb.js:9:121372)
+    at o2 (https://static.falabella.io/product-b2c-ui/450cb007/_next/static/chunks/framework-663f14bc8ac481eb.js:9:107116)
+    at o0 (https://static.falabella.io/product-b2c-ui/450cb007/_next/static/chunks/framework-663f14bc8ac481eb.js:9:107044)
+    at oJ (https://static.falabella.io/product-b2c-ui/450cb007/_next/static/chunks/framework-663f14bc8ac481eb.js:9:106907)
+    at oA (https://static.falabella.io/product-b2c-ui/450cb007/_next/static/chunks/framework-663f14bc8ac481eb.js:9:102021)
+    at x (https://static.falabella.io/product-b2c-ui/450cb007/_next/static/chunks/framework-663f14bc8ac481eb.js:33:1374)
+    at T (https://static.falabella.io/product-b2c-ui/450cb007/_next/static/chunks/framework-663f14bc8ac481eb.js:33:1904)
+[ 2882081ms] Uncaught Error: Minified React error #418; visit https://reactjs.org/docs/error-decoder.html?invariant=418 for the full message or use the non-minified dev environment for full errors and additional helpful warnings.
+    at lR (https://static.falabella.io/product-b2c-ui/450cb007/_next/static/chunks/framework-663f14bc8ac481eb.js:9:47102)
+    at i (https://static.falabella.io/product-b2c-ui/450cb007/_next/static/chunks/framework-663f14bc8ac481eb.js:9:121372)
+    at o2 (https://static.falabella.io/product-b2c-ui/450cb007/_next/static/chunks/framework-663f14bc8ac481eb.js:9:107116)
+    at o0 (https://static.falabella.io/product-b2c-ui/450cb007/_next/static/chunks/framework-663f14bc8ac481eb.js:9:107044)
+    at oJ (https://static.falabella.io/product-b2c-ui/450cb007/_next/static/chunks/framework-663f14bc8ac481eb.js:9:106907)
+    at oA (https://static.falabella.io/product-b2c-ui/450cb007/_next/static/chunks/framework-663f14bc8ac481eb.js:9:102021)
+    at x (https://static.falabella.io/product-b2c-ui/450cb007/_next/static/chunks/framework-663f14bc8ac481eb.js:33:1374)
+    at T (https://static.falabella.io/product-b2c-ui/450cb007/_next/static/chunks/framework-663f14bc8ac481eb.js:33:1904)
+[ 2882081ms] Uncaught Error: Minified React error #418; visit https://reactjs.org/docs/error-decoder.html?invariant=418 for the full message or use the non-minified dev environment for full errors and additional helpful warnings.
+    at lR (https://static.falabella.io/product-b2c-ui/450cb007/_next/static/chunks/framework-663f14bc8ac481eb.js:9:47102)
+    at i (https://static.falabella.io/product-b2c-ui/450cb007/_next/static/chunks/framework-663f14bc8ac481eb.js:9:121372)
+    at o2 (https://static.falabella.io/product-b2c-ui/450cb007/_next/static/chunks/framework-663f14bc8ac481eb.js:9:107116)
+    at o0 (https://static.falabella.io/product-b2c-ui/450cb007/_next/static/chunks/framework-663f14bc8ac481eb.js:9:107044)
+    at oJ (https://static.falabella.io/product-b2c-ui/450cb007/_next/static/chunks/framework-663f14bc8ac481eb.js:9:106907)
+    at oA (https://static.falabella.io/product-b2c-ui/450cb007/_next/static/chunks/framework-663f14bc8ac481eb.js:9:102021)
+    at x (https://static.falabella.io/product-b2c-ui/450cb007/_next/static/chunks/framework-663f14bc8ac481eb.js:33:1374)
+    at T (https://static.falabella.io/product-b2c-ui/450cb007/_next/static/chunks/framework-663f14bc8ac481eb.js:33:1904)
+[ 2882081ms] Uncaught Error: Minified React error #418; visit https://reactjs.org/docs/error-decoder.html?invariant=418 for the full message or use the non-minified dev environment for full errors and additional helpful warnings.
+    at lR (https://static.falabella.io/product-b2c-ui/450cb007/_next/static/chunks/framework-663f14bc8ac481eb.js:9:47102)
+    at i (https://static.falabella.io/product-b2c-ui/450cb007/_next/static/chunks/framework-663f14bc8ac481eb.js:9:121372)
+    at o2 (https://static.falabella.io/product-b2c-ui/450cb007/_next/static/chunks/framework-663f14bc8ac481eb.js:9:107116)
+    at o0 (https://static.falabella.io/product-b2c-ui/450cb007/_next/static/chunks/framework-663f14bc8ac481eb.js:9:107044)
+    at oJ (https://static.falabella.io/product-b2c-ui/450cb007/_next/static/chunks/framework-663f14bc8ac481eb.js:9:106907)
+    at oA (https://static.falabella.io/product-b2c-ui/450cb007/_next/static/chunks/framework-663f14bc8ac481eb.js:9:102021)
+    at x (https://static.falabella.io/product-b2c-ui/450cb007/_next/static/chunks/framework-663f14bc8ac481eb.js:33:1374)
+    at T (https://static.falabella.io/product-b2c-ui/450cb007/_next/static/chunks/framework-663f14bc8ac481eb.js:33:1904)
+[ 2882081ms] Uncaught Error: Minified React error #418; visit https://reactjs.org/docs/error-decoder.html?invariant=418 for the full message or use the non-minified dev environment for full errors and additional helpful warnings.
+    at lR (https://static.falabella.io/product-b2c-ui/450cb007/_next/static/chunks/framework-663f14bc8ac481eb.js:9:47102)
+    at i (https://static.falabella.io/product-b2c-ui/450cb007/_next/static/chunks/framework-663f14bc8ac481eb.js:9:121372)
+    at o2 (https://static.falabella.io/product-b2c-ui/450cb007/_next/static/chunks/framework-663f14bc8ac481eb.js:9:107116)
+    at o0 (https://static.falabella.io/product-b2c-ui/450cb007/_next/static/chunks/framework-663f14bc8ac481eb.js:9:107044)
+    at oJ (https://static.falabella.io/product-b2c-ui/450cb007/_next/static/chunks/framework-663f14bc8ac481eb.js:9:106907)
+    at oA (https://static.falabella.io/product-b2c-ui/450cb007/_next/static/chunks/framework-663f14bc8ac481eb.js:9:102021)
+    at x (https://static.falabella.io/product-b2c-ui/450cb007/_next/static/chunks/framework-663f14bc8ac481eb.js:33:1374)
+    at T (https://static.falabella.io/product-b2c-ui/450cb007/_next/static/chunks/framework-663f14bc8ac481eb.js:33:1904)
+[ 2882081ms] Uncaught Error: Minified React error #418; visit https://reactjs.org/docs/error-decoder.html?invariant=418 for the full message or use the non-minified dev environment for full errors and additional helpful warnings.
+    at lR (https://static.falabella.io/product-b2c-ui/450cb007/_next/static/chunks/framework-663f14bc8ac481eb.js:9:47102)
+    at i (https://static.falabella.io/product-b2c-ui/450cb007/_next/static/chunks/framework-663f14bc8ac481eb.js:9:121372)
+    at o2 (https://static.falabella.io/product-b2c-ui/450cb007/_next/static/chunks/framework-663f14bc8ac481eb.js:9:107116)
+    at o0 (https://static.falabella.io/product-b2c-ui/450cb007/_next/static/chunks/framework-663f14bc8ac481eb.js:9:107044)
+    at oJ (https://static.falabella.io/product-b2c-ui/450cb007/_next/static/chunks/framework-663f14bc8ac481eb.js:9:106907)
+    at oA (https://static.falabella.io/product-b2c-ui/450cb007/_next/static/chunks/framework-663f14bc8ac481eb.js:9:102021)
+    at x (https://static.falabella.io/product-b2c-ui/450cb007/_next/static/chunks/framework-663f14bc8ac481eb.js:33:1374)
+    at T (https://static.falabella.io/product-b2c-ui/450cb007/_next/static/chunks/framework-663f14bc8ac481eb.js:33:1904)
+[ 2882081ms] Uncaught Error: Minified React error #418; visit https://reactjs.org/docs/error-decoder.html?invariant=418 for the full message or use the non-minified dev environment for full errors and additional helpful warnings.
+    at lR (https://static.falabella.io/product-b2c-ui/450cb007/_next/static/chunks/framework-663f14bc8ac481eb.js:9:47102)
+    at i (https://static.falabella.io/product-b2c-ui/450cb007/_next/static/chunks/framework-663f14bc8ac481eb.js:9:121372)
+    at o2 (https://static.falabella.io/product-b2c-ui/450cb007/_next/static/chunks/framework-663f14bc8ac481eb.js:9:107116)
+    at o0 (https://static.falabella.io/product-b2c-ui/450cb007/_next/static/chunks/framework-663f14bc8ac481eb.js:9:107044)
+    at oJ (https://static.falabella.io/product-b2c-ui/450cb007/_next/static/chunks/framework-663f14bc8ac481eb.js:9:106907)
+    at oA (https://static.falabella.io/product-b2c-ui/450cb007/_next/static/chunks/framework-663f14bc8ac481eb.js:9:102021)
+    at x (https://static.falabella.io/product-b2c-ui/450cb007/_next/static/chunks/framework-663f14bc8ac481eb.js:33:1374)
+    at T (https://static.falabella.io/product-b2c-ui/450cb007/_next/static/chunks/framework-663f14bc8ac481eb.js:33:1904)
+[ 2882081ms] Uncaught Error: Minified React error #418; visit https://reactjs.org/docs/error-decoder.html?invariant=418 for the full message or use the non-minified dev environment for full errors and additional helpful warnings.
+    at lR (https://static.falabella.io/product-b2c-ui/450cb007/_next/static/chunks/framework-663f14bc8ac481eb.js:9:47102)
+    at i (https://static.falabella.io/product-b2c-ui/450cb007/_next/static/chunks/framework-663f14bc8ac481eb.js:9:121372)
+    at o2 (https://static.falabella.io/product-b2c-ui/450cb007/_next/static/chunks/framework-663f14bc8ac481eb.js:9:107116)
+    at o0 (https://static.falabella.io/product-b2c-ui/450cb007/_next/static/chunks/framework-663f14bc8ac481eb.js:9:107044)
+    at oJ (https://static.falabella.io/product-b2c-ui/450cb007/_next/static/chunks/framework-663f14bc8ac481eb.js:9:106907)
+    at oA (https://static.falabella.io/product-b2c-ui/450cb007/_next/static/chunks/framework-663f14bc8ac481eb.js:9:102021)
+    at x (https://static.falabella.io/product-b2c-ui/450cb007/_next/static/chunks/framework-663f14bc8ac481eb.js:33:1374)
+    at T (https://static.falabella.io/product-b2c-ui/450cb007/_next/static/chunks/framework-663f14bc8ac481eb.js:33:1904)
+[ 2882081ms] Uncaught Error: Minified React error #418; visit https://reactjs.org/docs/error-decoder.html?invariant=418 for the full message or use the non-minified dev environment for full errors and additional helpful warnings.
+    at lR (https://static.falabella.io/product-b2c-ui/450cb007/_next/static/chunks/framework-663f14bc8ac481eb.js:9:47102)
+    at i (https://static.falabella.io/product-b2c-ui/450cb007/_next/static/chunks/framework-663f14bc8ac481eb.js:9:121372)
+    at o2 (https://static.falabella.io/product-b2c-ui/450cb007/_next/static/chunks/framework-663f14bc8ac481eb.js:9:107116)
+    at o0 (https://static.falabella.io/product-b2c-ui/450cb007/_next/static/chunks/framework-663f14bc8ac481eb.js:9:107044)
+    at oJ (https://static.falabella.io/product-b2c-ui/450cb007/_next/static/chunks/framework-663f14bc8ac481eb.js:9:106907)
+    at oA (https://static.falabella.io/product-b2c-ui/450cb007/_next/static/chunks/framework-663f14bc8ac481eb.js:9:102021)
+    at x (https://static.falabella.io/product-b2c-ui/450cb007/_next/static/chunks/framework-663f14bc8ac481eb.js:33:1374)
+    at T (https://static.falabella.io/product-b2c-ui/450cb007/_next/static/chunks/framework-663f14bc8ac481eb.js:33:1904)
+[ 2882081ms] Uncaught Error: Minified React error #418; visit https://reactjs.org/docs/error-decoder.html?invariant=418 for the full message or use the non-minified dev environment for full errors and additional helpful warnings.
+    at lR (https://static.falabella.io/product-b2c-ui/450cb007/_next/static/chunks/framework-663f14bc8ac481eb.js:9:47102)
+    at i (https://static.falabella.io/product-b2c-ui/450cb007/_next/static/chunks/framework-663f14bc8ac481eb.js:9:121549)
+    at o2 (https://static.falabella.io/product-b2c-ui/450cb007/_next/static/chunks/framework-663f14bc8ac481eb.js:9:107116)
+    at o0 (https://static.falabella.io/product-b2c-ui/450cb007/_next/static/chunks/framework-663f14bc8ac481eb.js:9:107044)
+    at oJ (https://static.falabella.io/product-b2c-ui/450cb007/_next/static/chunks/framework-663f14bc8ac481eb.js:9:106907)
+    at oA (https://static.falabella.io/product-b2c-ui/450cb007/_next/static/chunks/framework-663f14bc8ac481eb.js:9:102021)
+    at x (https://static.falabella.io/product-b2c-ui/450cb007/_next/static/chunks/framework-663f14bc8ac481eb.js:33:1374)
+    at T (https://static.falabella.io/product-b2c-ui/450cb007/_next/static/chunks/framework-663f14bc8ac481eb.js:33:1904)
+[ 2882081ms] Uncaught Error: Minified React error #418; visit https://reactjs.org/docs/error-decoder.html?invariant=418 for the full message or use the non-minified dev environment for full errors and additional helpful warnings.
+    at lR (https://static.falabella.io/product-b2c-ui/450cb007/_next/static/chunks/framework-663f14bc8ac481eb.js:9:47102)
+    at i (https://static.falabella.io/product-b2c-ui/450cb007/_next/static/chunks/framework-663f14bc8ac481eb.js:9:121372)
+    at o2 (https://static.falabella.io/product-b2c-ui/450cb007/_next/static/chunks/framework-663f14bc8ac481eb.js:9:107116)
+    at o0 (https://static.falabella.io/product-b2c-ui/450cb007/_next/static/chunks/framework-663f14bc8ac481eb.js:9:107044)
+    at oJ (https://static.falabella.io/product-b2c-ui/450cb007/_next/static/chunks/framework-663f14bc8ac481eb.js:9:106907)
+    at oA (https://static.falabella.io/product-b2c-ui/450cb007/_next/static/chunks/framework-663f14bc8ac481eb.js:9:102021)
+    at x (https://static.falabella.io/product-b2c-ui/450cb007/_next/static/chunks/framework-663f14bc8ac481eb.js:33:1374)
+    at T (https://static.falabella.io/product-b2c-ui/450cb007/_next/static/chunks/framework-663f14bc8ac481eb.js:33:1904)
+[ 2882081ms] Uncaught Error: Minified React error #418; visit https://reactjs.org/docs/error-decoder.html?invariant=418 for the full message or use the non-minified dev environment for full errors and additional helpful warnings.
+    at lR (https://static.falabella.io/product-b2c-ui/450cb007/_next/static/chunks/framework-663f14bc8ac481eb.js:9:47102)
+    at i (https://static.falabella.io/product-b2c-ui/450cb007/_next/static/chunks/framework-663f14bc8ac481eb.js:9:121372)
+    at o2 (https://static.falabella.io/product-b2c-ui/450cb007/_next/static/chunks/framework-663f14bc8ac481eb.js:9:107116)
+    at o0 (https://static.falabella.io/product-b2c-ui/450cb007/_next/static/chunks/framework-663f14bc8ac481eb.js:9:107044)
+    at oJ (https://static.falabella.io/product-b2c-ui/450cb007/_next/static/chunks/framework-663f14bc8ac481eb.js:9:106907)
+    at oA (https://static.falabella.io/product-b2c-ui/450cb007/_next/static/chunks/framework-663f14bc8ac481eb.js:9:102021)
+    at x (https://static.falabella.io/product-b2c-ui/450cb007/_next/static/chunks/framework-663f14bc8ac481eb.js:33:1374)
+    at T (https://static.falabella.io/product-b2c-ui/450cb007/_next/static/chunks/framework-663f14bc8ac481eb.js:33:1904)
+[ 2882081ms] Uncaught Error: Minified React error #418; visit https://reactjs.org/docs/error-decoder.html?invariant=418 for the full message or use the non-minified dev environment for full errors and additional helpful warnings.
+    at lR (https://static.falabella.io/product-b2c-ui/450cb007/_next/static/chunks/framework-663f14bc8ac481eb.js:9:47102)
+    at i (https://static.falabella.io/product-b2c-ui/450cb007/_next/static/chunks/framework-663f14bc8ac481eb.js:9:121372)
+    at o2 (https://static.falabella.io/product-b2c-ui/450cb007/_next/static/chunks/framework-663f14bc8ac481eb.js:9:107116)
+    at o0 (https://static.falabella.io/product-b2c-ui/450cb007/_next/static/chunks/framework-663f14bc8ac481eb.js:9:107044)
+    at oJ (https://static.falabella.io/product-b2c-ui/450cb007/_next/static/chunks/framework-663f14bc8ac481eb.js:9:106907)
+    at oA (https://static.falabella.io/product-b2c-ui/450cb007/_next/static/chunks/framework-663f14bc8ac481eb.js:9:102021)
+    at x (https://static.falabella.io/product-b2c-ui/450cb007/_next/static/chunks/framework-663f14bc8ac481eb.js:33:1374)
+    at T (https://static.falabella.io/product-b2c-ui/450cb007/_next/static/chunks/framework-663f14bc8ac481eb.js:33:1904)
+[ 2882081ms] Uncaught Error: Minified React error #418; visit https://reactjs.org/docs/error-decoder.html?invariant=418 for the full message or use the non-minified dev environment for full errors and additional helpful warnings.
+    at lR (https://static.falabella.io/product-b2c-ui/450cb007/_next/static/chunks/framework-663f14bc8ac481eb.js:9:47102)
+    at i (https://static.falabella.io/product-b2c-ui/450cb007/_next/static/chunks/framework-663f14bc8ac481eb.js:9:121372)
+    at o2 (https://static.falabella.io/product-b2c-ui/450cb007/_next/static/chunks/framework-663f14bc8ac481eb.js:9:107116)
+    at o0 (https://static.falabella.io/product-b2c-ui/450cb007/_next/static/chunks/framework-663f14bc8ac481eb.js:9:107044)
+    at oJ (https://static.falabella.io/product-b2c-ui/450cb007/_next/static/chunks/framework-663f14bc8ac481eb.js:9:106907)
+    at oA (https://static.falabella.io/product-b2c-ui/450cb007/_next/static/chunks/framework-663f14bc8ac481eb.js:9:102021)
+    at x (https://static.falabella.io/product-b2c-ui/450cb007/_next/static/chunks/framework-663f14bc8ac481eb.js:33:1374)
+    at T (https://static.falabella.io/product-b2c-ui/450cb007/_next/static/chunks/framework-663f14bc8ac481eb.js:33:1904)
+[ 2882081ms] Uncaught Error: Minified React error #418; visit https://reactjs.org/docs/error-decoder.html?invariant=418 for the full message or use the non-minified dev environment for full errors and additional helpful warnings.
+    at lR (https://static.falabella.io/product-b2c-ui/450cb007/_next/static/chunks/framework-663f14bc8ac481eb.js:9:47102)
+    at i (https://static.falabella.io/product-b2c-ui/450cb007/_next/static/chunks/framework-663f14bc8ac481eb.js:9:121372)
+    at o2 (https://static.falabella.io/product-b2c-ui/450cb007/_next/static/chunks/framework-663f14bc8ac481eb.js:9:107116)
+    at o0 (https://static.falabella.io/product-b2c-ui/450cb007/_next/static/chunks/framework-663f14bc8ac481eb.js:9:107044)
+    at oJ (https://static.falabella.io/product-b2c-ui/450cb007/_next/static/chunks/framework-663f14bc8ac481eb.js:9:106907)
+    at oA (https://static.falabella.io/product-b2c-ui/450cb007/_next/static/chunks/framework-663f14bc8ac481eb.js:9:102021)
+    at x (https://static.falabella.io/product-b2c-ui/450cb007/_next/static/chunks/framework-663f14bc8ac481eb.js:33:1374)
+    at T (https://static.falabella.io/product-b2c-ui/450cb007/_next/static/chunks/framework-663f14bc8ac481eb.js:33:1904)
+[ 2882081ms] Uncaught Error: Minified React error #418; visit https://reactjs.org/docs/error-decoder.html?invariant=418 for the full message or use the non-minified dev environment for full errors and additional helpful warnings.
+    at lR (https://static.falabella.io/product-b2c-ui/450cb007/_next/static/chunks/framework-663f14bc8ac481eb.js:9:47102)
+    at i (https://static.falabella.io/product-b2c-ui/450cb007/_next/static/chunks/framework-663f14bc8ac481eb.js:9:121372)
+    at o2 (https://static.falabella.io/product-b2c-ui/450cb007/_next/static/chunks/framework-663f14bc8ac481eb.js:9:107116)
+    at o0 (https://static.falabella.io/product-b2c-ui/450cb007/_next/static/chunks/framework-663f14bc8ac481eb.js:9:107044)
+    at oJ (https://static.falabella.io/product-b2c-ui/450cb007/_next/static/chunks/framework-663f14bc8ac481eb.js:9:106907)
+    at oA (https://static.falabella.io/product-b2c-ui/450cb007/_next/static/chunks/framework-663f14bc8ac481eb.js:9:102021)
+    at x (https://static.falabella.io/product-b2c-ui/450cb007/_next/static/chunks/framework-663f14bc8ac481eb.js:33:1374)
+    at T (https://static.falabella.io/product-b2c-ui/450cb007/_next/static/chunks/framework-663f14bc8ac481eb.js:33:1904)
+[ 2882081ms] Uncaught Error: Minified React error #423; visit https://reactjs.org/docs/error-decoder.html?invariant=423 for the full message or use the non-minified dev environment for full errors and additional helpful warnings.
+    at i (https://static.falabella.io/product-b2c-ui/450cb007/_next/static/chunks/framework-663f14bc8ac481eb.js:9:121036)
+    at o2 (https://static.falabella.io/product-b2c-ui/450cb007/_next/static/chunks/framework-663f14bc8ac481eb.js:9:107116)
+    at o0 (https://static.falabella.io/product-b2c-ui/450cb007/_next/static/chunks/framework-663f14bc8ac481eb.js:9:107044)
+    at oJ (https://static.falabella.io/product-b2c-ui/450cb007/_next/static/chunks/framework-663f14bc8ac481eb.js:9:106907)
+    at oj (https://static.falabella.io/product-b2c-ui/450cb007/_next/static/chunks/framework-663f14bc8ac481eb.js:9:103694)
+    at oA (https://static.falabella.io/product-b2c-ui/450cb007/_next/static/chunks/framework-663f14bc8ac481eb.js:9:102249)
+    at x (https://static.falabella.io/product-b2c-ui/450cb007/_next/static/chunks/framework-663f14bc8ac481eb.js:33:1374)
+    at T (https://static.falabella.io/product-b2c-ui/450cb007/_next/static/chunks/framework-663f14bc8ac481eb.js:33:1904)
+[ 2882125ms] [LOG] assistantHelperTheme: {primary: #0072CE, primarySoft: #C2DDF3, secondary: #343E49, text: #0D151C, foreground: #FFFFFF} @ https://static.falabella.io/product-b2c-ui/450cb007/_next/static/chunks/pages/_app-68788af49fae21cc.js:8
+[ 2882162ms] [LOG] [Flowbox] Interceptor instalado @ :141
+[ 2882308ms] [LOG] assistantHelperTheme: {primary: #0072CE, primarySoft: #C2DDF3, secondary: #343E49, text: #0D151C, foreground: #FFFFFF} @ https://static.falabella.io/product-b2c-ui/450cb007/_next/static/chunks/pages/_app-68788af49fae21cc.js:8
+[ 2882347ms] [LOG] assistantHelperTheme: {primary: #0072CE, primarySoft: #C2DDF3, secondary: #343E49, text: #0D151C, foreground: #FFFFFF} @ https://static.falabella.io/product-b2c-ui/450cb007/_next/static/chunks/pages/_app-68788af49fae21cc.js:8
+[ 2882405ms] [WARNING] %cYou are using a cased client name (%cFalabella%c) in the bv.js URL.
+        Please use this URL instead: %chttps://apps.bazaarvoice.com/deployments/falabella/sodimac_standalone/production/es_CL/bv.js%c.
+        For details, see the Conversations Implementation section of https://knowledge.bazaarvoice.com. color: #0b6392; font-size:1.1em; text-decoration:none; font-weight:normal; color:black; font-size:1.1em; font-weight:bold; color: #0b6392; font-size:1.1em; text-decoration:none; font-weight:normal; font-size:1.0em; font-weight:lighter; color: #0b6392; font-size:1.1em; text-decoration:none; font-weight:normal; @ https://apps.bazaarvoice.com/bv.js:23
+[ 2883060ms] [INFO] AR_VWR_INF: Version: 1.11.8 @ https://ar-viewer.motiondisplays.com/static/js/main.7d0e3607.chunk.js:1
+[ 2887013ms] [LOG] click_open_chatbot: {"assistant_conversation_id":"eyJjIjoiSlhPVnZmVnlSWmlDQzM0MmVWR0V1USIsInIiOjEsInQiOiJjbCIsImUiOjE3OTY5MzkwODB9.uCoteM98s4DU1h9To7W7-g"}  @ https://edge.fullstory.com/s/fs.js:2
+[ 2887013ms] [LOG] assistantHelperTheme: {primary: #0072CE, primarySoft: #C2DDF3, secondary: #343E49, text: #0D151C, foreground: #FFFFFF} @ https://edge.fullstory.com/s/fs.js:2
+[ 2887395ms] [LOG] chat bot opened @ https://edge.fullstory.com/s/fs.js:2
+[ 4461927ms] [LOG] do nothing @ https://edge.fullstory.com/s/fs.js:2
+[ 4461929ms] [LOG] do nothing @ https://edge.fullstory.com/s/fs.js:2

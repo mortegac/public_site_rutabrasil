@@ -1,4 +1,5 @@
 import Image from "next/image";
+import Link from "next/link";
 
 export default function RutaLivingPromo() {
   return (
@@ -16,12 +17,12 @@ export default function RutaLivingPromo() {
             <p className="text-brand-light text-sm mb-8">
               Explora costos de vida, ciudades y pasos para organizar una mudanza.
             </p>
-            <a
-              href="#"
+            <Link
+              href="/vivir-en-brasil"
               className="bg-gold text-brand font-bold px-7 py-3 rounded-full hover:opacity-90 transition-opacity inline-block text-sm"
             >
               Explorar orientación →
-            </a>
+            </Link>
           </div>
 
           <div className="flex-1 self-stretch min-h-[240px] relative hidden md:block">
