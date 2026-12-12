@@ -9,7 +9,7 @@ import { fetchPlannerRates } from "@/lib/plannerv3/api";
 import { EMPTY_DRAFT, insertItem, moveItem, removeItem, saveItem, type Draft } from "@/lib/plannerv3/edit";
 import { budgetOf, generate, toCatalog } from "@/lib/plannerv3/itinerary";
 import { DEFAULT_SETTINGS, MAX_INTERESTS, PACES, type Days, type Interest, type Item, type Settings } from "@/lib/plannerv3/types";
-import { useLoad } from "./useLoad";
+import { useLoad } from "../plannerv2/useLoad";
 
 const destinationsLoader = () => fetchDestinations();
 const ratesLoader = () => fetchPlannerRates();

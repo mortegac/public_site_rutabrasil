@@ -20,8 +20,8 @@ export function useLoad<T>(key: string | null, load: (key: string) => Promise<T>
     load(key).then(
       (data) => setResults((r) => ({ ...r, [key]: { data } })),
       (error) => {
-        console.warn("plannerv2: consulta fallida", error);
-        cached.current.delete(key);
+        // La clave queda marcada: solo retry() vuelve a consultar (sin bucle de reintentos).
+        console.warn("planner: consulta fallida", error);
         setResults((r) => ({ ...r, [key]: { error: true } }));
       },
     );
@@ -30,6 +30,7 @@ export function useLoad<T>(key: string | null, load: (key: string) => Promise<T>
   const retry = useCallback(() => {
     if (key === null) return;
     // Quitar el resultado vuelve a disparar el efecto.
+    cached.current.delete(key);
     setResults((r) => Object.fromEntries(Object.entries(r).filter(([k]) => k !== key)));
   }, [key]);
 
