@@ -39,6 +39,9 @@ export async function generateMetadata({
   return {
     title,
     description,
+    // Contenido creado por usuarios: se puede compartir, pero no se indexa.
+    robots: { index: false, follow: false },
+    alternates: { canonical: `/viaje/${hash}` },
     openGraph: { title, description, type: "website" },
     twitter: { card: "summary", title, description },
   };

@@ -7,6 +7,7 @@ export const metadata: Metadata = {
   title: "RutaBusiness · RutaPartners — Programa comercial",
   description:
     "Conecta tu negocio turístico en Brasil con viajeros de Latinoamérica. Alianzas para proveedores, guías y colaboradores de RutaBrasil.",
+  alternates: { canonical: "/partners" },
 };
 
 const PERFILES = [

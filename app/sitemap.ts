@@ -1,8 +1,9 @@
 import type { MetadataRoute } from "next";
 import { ALL_DESTINATIONS } from "@/lib/destinations";
 import { BLOG_POSTS } from "@/lib/posts";
+import { SITE_URL } from "@/lib/site";
 
-const BASE = "https://www.rutabrasil.com";
+const BASE = SITE_URL;
 
 export default function sitemap(): MetadataRoute.Sitemap {
   const destinations = ALL_DESTINATIONS.map((d) => ({
@@ -49,24 +50,6 @@ export default function sitemap(): MetadataRoute.Sitemap {
       lastModified: new Date(),
       changeFrequency: "monthly",
       priority: 0.6,
-    },
-    {
-      url: `${BASE}/#destinos`,
-      lastModified: new Date(),
-      changeFrequency: "weekly",
-      priority: 0.9,
-    },
-    {
-      url: `${BASE}/#rutas`,
-      lastModified: new Date(),
-      changeFrequency: "monthly",
-      priority: 0.8,
-    },
-    {
-      url: `${BASE}/#regiones`,
-      lastModified: new Date(),
-      changeFrequency: "monthly",
-      priority: 0.8,
     },
     ...destinations,
     ...blogPosts,

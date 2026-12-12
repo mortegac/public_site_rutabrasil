@@ -8,6 +8,7 @@ export const metadata: Metadata = {
   title: "Vivir en Brasil — RutaLiving",
   description:
     "Orientación para mudarte a Brasil: costos de vida por ciudad, visas y residencia, y los pasos para organizar tu mudanza desde Latinoamérica.",
+  alternates: { canonical: "/vivir-en-brasil" },
 };
 
 const CIUDADES = [

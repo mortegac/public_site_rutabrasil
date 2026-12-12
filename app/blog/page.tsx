@@ -6,6 +6,7 @@ export const metadata: Metadata = {
   title: "Blog · Brasil sin filtro",
   description:
     "Artículos de viaje sobre Brasil: destinos, guías prácticas, playas y tips para viajeros en español.",
+  alternates: { canonical: "/blog" },
 };
 
 export default function BlogIndexPage() {

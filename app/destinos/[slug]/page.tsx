@@ -32,6 +32,7 @@ export async function generateMetadata({
   return {
     title: `${d.name}, ${d.state}`,
     description: `${d.tagline}. Qué hacer, actividades y precios reales en ${d.name}, ${d.macro}.`,
+    alternates: { canonical: `/destinos/${d.slug}` },
     openGraph: {
       title: `${d.name} — ${d.tagline}`,
       description: `Qué hacer, actividades y precios en ${d.name}, ${d.state}.`,

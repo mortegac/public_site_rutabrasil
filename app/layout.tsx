@@ -2,6 +2,7 @@ import type { Metadata } from "next";
 import { Poppins, Montserrat } from "next/font/google";
 import Script from "next/script";
 import "./globals.css";
+import { SITE_URL } from "@/lib/site";
 
 const GTM_ID = "GTM-KQXWRGKT";
 
@@ -26,7 +27,7 @@ const montserrat = Montserrat({
 /* ══════════════════════════════════════════════
    SEO + GEO + AEO METADATA
 ══════════════════════════════════════════════ */
-const BASE_URL = "https://rutabrasil.co";
+const BASE_URL = SITE_URL;
 
 export const metadata: Metadata = {
   metadataBase: new URL(BASE_URL),
@@ -88,13 +89,9 @@ export const metadata: Metadata = {
   },
 
   // ── Canonical ──
-  alternates: {
-    canonical: BASE_URL,
-    languages: {
-      "es-419": BASE_URL,
-      "es-ES": `${BASE_URL}/es-es`,
-    },
-  },
+  // Solo vale para la portada: cada página declara su propio canonical
+  // (si lo heredara, todo el sitio se declararía duplicado de la portada).
+  alternates: { canonical: "/" },
 };
 
 /* ══════════════════════════════════════════════
