@@ -19,7 +19,7 @@ export const CHECKLIST_POSTS: BlogPost[] = [
     readTime: 3,
     publishedAt: "2026-12-11",
     heroImage: "https://picsum.photos/seed/confirmar-alojamiento-y-transporte-brasil/1400/700",
-    galleryImages: gallery("confirmar-alojamiento-y-transporte-brasil"),
+    galleryImages: [],
     body: `# Cómo confirmar tu alojamiento y transporte en Brasil
 
 Unos días antes de salir, dedica una hora a revisar cada reserva. Un error en una fecha o una dirección mal entendida cuesta mucho más cuando ya estás en destino.
@@ -89,7 +89,7 @@ Con todo confirmado, organiza tu viaje día por día en el [planificador de Ruta
     readTime: 3,
     publishedAt: "2026-12-11",
     heroImage: "https://picsum.photos/seed/seguro-de-viaje-brasil/1400/700",
-    galleryImages: gallery("seguro-de-viaje-brasil"),
+    galleryImages: [],
     body: `# Seguro de viaje para Brasil: ¿es obligatorio y qué debe cubrir?
 
 Un accidente en la playa o una infección estomacal pueden arruinar el presupuesto de cualquier viaje. Antes de marcar esta tarea como lista, revisa estos puntos.
@@ -158,7 +158,7 @@ Con el seguro resuelto, arma tu itinerario día por día, con el presupuesto en 
     readTime: 3,
     publishedAt: "2026-12-11",
     heroImage: "https://picsum.photos/seed/medios-de-pago-y-efectivo-brasil/1400/700",
-    galleryImages: gallery("medios-de-pago-y-efectivo-brasil"),
+    galleryImages: [],
     body: `# Medios de pago y efectivo en Brasil: tarjetas, Pix y reales
 
 En Brasil casi todo se paga con tarjeta o celular, pero conviene llegar con más de una opción. Esto es lo que debes preparar.
@@ -226,7 +226,7 @@ Con los pagos resueltos, arma tu itinerario día por día, con el presupuesto en
     readTime: 3,
     publishedAt: "2026-12-11",
     heroImage: "https://picsum.photos/seed/internet-en-brasil-esim-chip-roaming/1400/700",
-    galleryImages: gallery("internet-en-brasil-esim-chip-roaming"),
+    galleryImages: [],
     body: `# Internet en Brasil: roaming, eSIM o chip local
 
 En Brasil casi todo pasa por el teléfono: los mapas, los traslados y la comunicación con posadas, agencias y restaurantes, que suelen atender por [WhatsApp](https://www.whatsapp.com/). Conviene resolver la conexión antes de viajar. Tienes tres caminos y ninguno es el mejor para todos.
@@ -349,7 +349,7 @@ Cuando tengas claras las fechas, organiza tus paseos día por día en el [planif
     readTime: 3,
     publishedAt: "2026-12-11",
     heroImage: "https://picsum.photos/seed/contactos-de-emergencia-en-brasil/1400/700",
-    galleryImages: gallery("contactos-de-emergencia-en-brasil"),
+    galleryImages: [],
     body: `# Contactos de emergencia en Brasil: qué números guardar
 
 Guardar los contactos de emergencia toma diez minutos y te ahorra buscar un número en el peor momento. Anótalos en el celular y también en un papel dentro de tu equipaje, por si te quedas sin batería o sin teléfono.

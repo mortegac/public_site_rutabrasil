@@ -397,12 +397,7 @@ La regla general: a más difícil de llegar, más vale la pena cuando llegás.`,
     readTime: 7,
     publishedAt: "2026-11-28",
     heroImage: LOCAL.autoHero,
-    galleryImages: [
-      IMGS.lagoa,
-      IMGS.jurere,
-      IMGS.joaquina,
-      IMGS.morro,
-    ],
+    galleryImages: [],
     body: `Florianópolis queda a unos 1.800 km de Buenos Aires, 1.500 de Rosario y algo más de 2.000 de Córdoba. No es un viaje corto, pero tampoco es imposible. Y si lo organizas bien, puede ser una de las mejores partes de las vacaciones.
 
 Esta guía reúne todo lo que necesitas saber antes de salir: qué papeles llevar, por dónde cruzar la frontera, cómo manejar dentro de Brasil y algunos consejos de quienes ya hicieron ese recorrido más de una vez.

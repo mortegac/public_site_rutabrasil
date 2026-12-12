@@ -4,9 +4,6 @@ import type { BlogPost } from "./posts";
 // (documentos) tiene un post por país de origen; los slugs están enlazados desde
 // public/planner.html (CHECK_POSTS y DOCS_POSTS): no renombrarlos sin actualizarlo.
 
-const gallery = (seed: string) =>
-  Array.from({ length: 6 }, (_, i) => `https://picsum.photos/seed/${seed}-g${i + 1}/900/600`);
-
 export const CHECKLIST_DOCS_POSTS: BlogPost[] = [
   {
     slug: "documentos-requisitos-entrar-a-brasil",
@@ -17,7 +14,7 @@ export const CHECKLIST_DOCS_POSTS: BlogPost[] = [
     readTime: 3,
     publishedAt: "2026-12-11",
     heroImage: "https://picsum.photos/seed/documentos-requisitos-entrar-a-brasil/1400/700",
-    galleryImages: gallery("documentos-requisitos-entrar-a-brasil"),
+    galleryImages: [],
     body: `# Documentos y requisitos para entrar a Brasil como turista
 
 Antes de comprar pasajes, revisa qué documento te pide Brasil según tu nacionalidad. Las reglas pueden cambiar: confirma siempre en las fuentes oficiales enlazadas.
@@ -93,7 +90,7 @@ Con los documentos en orden, arma tu itinerario día por día en el [planificado
     readTime: 3,
     publishedAt: "2026-12-11",
     heroImage: "https://picsum.photos/seed/requisitos-para-viajar-a-brasil-desde-argentina/1400/700",
-    galleryImages: gallery("requisitos-para-viajar-a-brasil-desde-argentina"),
+    galleryImages: [],
     body: `# Requisitos para viajar a Brasil desde Argentina
 
 Si eres ciudadano argentino, entrar a Brasil como turista es sencillo: no necesitas visa y puedes viajar con tu DNI. Aun así, hay detalles del documento, de los menores y del auto que conviene revisar antes de salir.
@@ -160,7 +157,7 @@ Con los documentos en orden, arma tu itinerario día por día en el [planificado
     readTime: 3,
     publishedAt: "2026-12-11",
     heroImage: "https://picsum.photos/seed/requisitos-para-viajar-a-brasil-desde-chile/1400/700",
-    galleryImages: gallery("requisitos-para-viajar-a-brasil-desde-chile"),
+    galleryImages: [],
     body: `# Requisitos para viajar a Brasil desde Chile
 
 Si eres ciudadano chileno, puedes entrar a Brasil como turista sin visa y con tu cédula de identidad. Estos son los puntos que debes revisar antes de salir, con la fuente oficial de cada uno.
@@ -229,7 +226,7 @@ Con los documentos en orden, arma tu itinerario día por día en el [planificado
     readTime: 3,
     publishedAt: "2026-12-11",
     heroImage: "https://picsum.photos/seed/requisitos-para-viajar-a-brasil-desde-uruguay/1400/700",
-    galleryImages: gallery("requisitos-para-viajar-a-brasil-desde-uruguay"),
+    galleryImages: [],
     body: `# Requisitos para viajar a Brasil desde Uruguay: documentos y trámites
 
 Viajar de Uruguay a Brasil como turista es sencillo, pero hay detalles que conviene revisar en fuentes oficiales antes de llegar a la frontera.
@@ -299,7 +296,7 @@ Con los documentos en orden, arma tu itinerario día por día en el [planificado
     readTime: 3,
     publishedAt: "2026-12-11",
     heroImage: "https://picsum.photos/seed/requisitos-para-viajar-a-brasil-desde-paraguay/1400/700",
-    galleryImages: gallery("requisitos-para-viajar-a-brasil-desde-paraguay"),
+    galleryImages: [],
     body: `# Requisitos para viajar a Brasil desde Paraguay: documentos y trámites
 
 Cruzar de Paraguay a Brasil es habitual, pero hay controles de salida y un requisito sanitario paraguayo que debes revisar en fuentes oficiales.
@@ -374,7 +371,7 @@ Con los documentos en orden, arma tu itinerario día por día en el [planificado
     readTime: 3,
     publishedAt: "2026-12-11",
     heroImage: "https://picsum.photos/seed/requisitos-para-viajar-a-brasil-desde-peru/1400/700",
-    galleryImages: gallery("requisitos-para-viajar-a-brasil-desde-peru"),
+    galleryImages: [],
     body: `# Requisitos para viajar a Brasil desde Perú: documentos, menores y salud
 
 Si viajas de Perú a Brasil como turista, el trámite es sencillo: no necesitas visa y puedes entrar con tu DNI. Aun así, hay detalles que conviene revisar antes de comprar pasajes, sobre todo si viajas con menores o piensas cruzar por tierra.
@@ -434,7 +431,7 @@ Las reglas cambian, así que revisa estos enlaces unos días antes de salir. Con
     readTime: 3,
     publishedAt: "2026-12-11",
     heroImage: "https://picsum.photos/seed/requisitos-para-viajar-a-brasil-desde-colombia/1400/700",
-    galleryImages: gallery("requisitos-para-viajar-a-brasil-desde-colombia"),
+    galleryImages: [],
     body: `# Requisitos para viajar a Brasil desde Colombia: cédula, menores y salud
 
 Para viajar de Colombia a Brasil como turista no necesitas visa y puedes entrar con tu cédula. La condición importante es que el documento sea físico. Aquí tienes lo que piden las autoridades de ambos países.
@@ -504,7 +501,7 @@ Las reglas cambian, así que revisa estos enlaces unos días antes de salir. Con
     readTime: 3,
     publishedAt: "2026-12-11",
     heroImage: "https://picsum.photos/seed/requisitos-para-viajar-a-brasil-desde-mexico/1400/700",
-    galleryImages: gallery("requisitos-para-viajar-a-brasil-desde-mexico"),
+    galleryImages: [],
     body: `# Requisitos para viajar a Brasil desde México: ¿necesitas visa?
 
 La duda más frecuente al viajar de México a Brasil es la visa. La respuesta oficial vigente es que **los ciudadanos mexicanos no necesitan visa** para estancias de turismo de hasta 90 días, pero sí pasaporte y algunos comprobantes.
