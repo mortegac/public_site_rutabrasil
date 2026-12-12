@@ -534,7 +534,7 @@ Florianópolis espera al final del camino. Con los papeles en orden y el trayect
     readTime: 6,
     publishedAt: "2026-12-01",
     heroImage: LOCAL.playasHero,
-    galleryImages: [IMGS.canasvieiras, IMGS.campeche, IMGS.armacao],
+    galleryImages: [],
     body: `# ¿Playa apta o contaminada? Aprende a leer el mapa oficial de las playas de Santa Catarina
 
 Imagina esto: llegaste a Florianópolis, el agua está turquesa, hace 30 grados y la playa parece una postal. Lo que tus ojos no pueden ver es la concentración de *Escherichia coli* por cada 100 mililitros de esa agua. La bacteria no cambia el color del mar. No huele. Y es la diferencia entre unas vacaciones perfectas y tres días encerrado en el baño del hotel con gastroenteritis.
