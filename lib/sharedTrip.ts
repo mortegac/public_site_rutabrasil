@@ -10,7 +10,7 @@ const API_KEY = "da2-uyubpmighzbqji4ilhprcfoyby";
 export interface SharedActivity {
   title: string;
   time: string;
-  cost: number;
+  cost: number | null; // null = precio desconocido (no es gratis)
   note?: string;
 }
 

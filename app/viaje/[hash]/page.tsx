@@ -173,14 +173,14 @@ export default async function SharedTripPage({
                           <div className="min-w-0">
                             <p className="font-semibold text-ink">{a.title}</p>
                             <p className="text-muted text-sm">
-                              {a.cost > 0 ? (
+                              {a.cost === null ? null : a.cost > 0 ? (
                                 formatBRL(a.cost)
                               ) : (
                                 <span className="inline-block bg-[#faf1f1] text-[#bf8080] border border-[#b9e0cb] font-medium text-[10.5px] tracking-[.8px] px-2 py-px rounded-xl align-[1px]">
                                   GRATIS
                                 </span>
                               )}
-                              {a.note ? ` · ${a.note}` : ""}
+                              {a.note ? `${a.cost === null ? "" : " · "}${a.note}` : ""}
                             </p>
                           </div>
                         </li>
