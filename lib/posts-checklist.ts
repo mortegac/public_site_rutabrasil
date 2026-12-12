@@ -288,7 +288,7 @@ Con la conexión resuelta, arma tu itinerario día por día en el [planificador 
     readTime: 3,
     publishedAt: "2026-12-11",
     heroImage: "https://picsum.photos/seed/clima-y-mareas-en-brasil/1400/700",
-    galleryImages: gallery("clima-y-mareas-en-brasil"),
+    galleryImages: [],
     body: `# Clima y mareas en Brasil: dónde consultarlos
 
 Brasil es tan grande que no existe una sola "temporada buena". El clima cambia por región y, en buena parte de la costa, la marea decide si un paseo vale la pena. Estas son las fuentes oficiales y la forma de leerlas.
