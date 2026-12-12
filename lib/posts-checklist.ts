@@ -5,9 +5,6 @@ import { CHECKLIST_DOCS_POSTS } from "./posts-checklist-documentos";
 // (documentos) tiene un post por país de origen; los slugs están enlazados desde
 // public/planner.html (CHECK_POSTS y DOCS_POSTS): no renombrarlos sin actualizarlo.
 
-const gallery = (seed: string) =>
-  Array.from({ length: 6 }, (_, i) => `https://picsum.photos/seed/${seed}-g${i + 1}/900/600`);
-
 export const CHECKLIST_POSTS: BlogPost[] = [
   ...CHECKLIST_DOCS_POSTS,
   {
@@ -415,7 +412,7 @@ Con tus contactos guardados, arma tu itinerario día por día en el [planificado
     readTime: 3,
     publishedAt: "2026-12-11",
     heroImage: "https://picsum.photos/seed/equipaje-para-brasil-que-llevar/1400/700",
-    galleryImages: gallery("equipaje-para-brasil-que-llevar"),
+    galleryImages: [],
     body: `# Equipaje para Brasil: qué llevar según tu destino
 
 Brasil es enorme y no se empaca igual para una playa del nordeste que para el sur en invierno. Esta lista te ayuda a llevar lo necesario sin cargar de más.
