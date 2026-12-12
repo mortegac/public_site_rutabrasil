@@ -1,4 +1,5 @@
 import type { FormEvent } from "react";
+import { emailLimitMessage } from "@/lib/plannerv2/api";
 import { tripPath } from "@/lib/plannerv2/format";
 import { track } from "@/lib/plannerv3/analytics";
 import PhoneField from "../plannerv2/PhoneField";
@@ -23,7 +24,7 @@ export default function SaveShare({ p }: { p: Planner }) {
       {s.saved && (
         <div className="done" role="status">
           <b>Viaje guardado</b>
-          <p>Guardamos tu viaje. Te enviaremos el itinerario a {s.saved.email} (máximo 3 correos al día); revisa también spam.</p>
+          <p>{s.saved.limited ? emailLimitMessage(s.saved.email) : `Guardamos tu viaje. Te enviaremos el itinerario a ${s.saved.email} (máximo 3 correos al día); revisa también spam.`}</p>
           <p>
             <a href={tripPath(s.saved.tripId)} target="_blank" rel="noopener noreferrer">Ver mi viaje guardado</a>
             {" "}(la página puede tardar unos segundos en aparecer).

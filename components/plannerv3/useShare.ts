@@ -30,7 +30,7 @@ export function useShare(p: Planner) {
   const [attempt, setAttempt] = useState(0);
   const [sending, setSending] = useState(false);
   const [error, setError] = useState<{ field: SaveField; message: string } | null>(null);
-  const [saved, setSaved] = useState<{ tripId: string; email: string; key: string; share: string } | null>(null);
+  const [saved, setSaved] = useState<{ tripId: string; limited: boolean; email: string; key: string; share: string } | null>(null);
   const [reopened, setReopened] = useState(false);
   const [message, setMessage] = useState<ShareMessage>({ text: "" });
   const request = useRef<{ id: string; data: string } | null>(null);
@@ -60,8 +60,8 @@ export function useShare(p: Planner) {
     busy.current = true;
     setSending(true);
     try {
-      const tripId = await submitTrip(request.current.id, data, token);
-      setSaved({ tripId, email: email.trim(), key: saveKey, share: shareKey });
+      const { tripId, emailLimitReached } = await submitTrip(request.current.id, data, token);
+      setSaved({ tripId, limited: !!emailLimitReached, email: email.trim(), key: saveKey, share: shareKey });
       setReopened(false);
       track("save_completed", { marketing_opt_in: marketing });
     } catch (e) {

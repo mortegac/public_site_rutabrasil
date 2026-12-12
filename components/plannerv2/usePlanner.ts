@@ -1,7 +1,7 @@
 "use client";
 
 import { useCallback, useMemo, useRef, useState } from "react";
-import { ApiError, fetchDestinations, fetchPlaces, fetchRate, submitTrip } from "@/lib/plannerv2/api";
+import { ApiError, emailLimitMessage, fetchDestinations, fetchPlaces, fetchRate, submitTrip } from "@/lib/plannerv2/api";
 import { todayISO } from "@/lib/plannerv2/format";
 import { generatePlan, toItineraryJson, totals, type Plan } from "@/lib/plannerv2/itinerary";
 import { dialForCountry, isValidPhone } from "@/lib/plannerv2/phone";
@@ -104,10 +104,10 @@ export function usePlanner() {
     busy.current = true;
     setSending(true);
     try {
-      const tripId = await submitTrip(request.current.id, dataJson, token);
+      const { tripId, emailLimitReached } = await submitTrip(request.current.id, dataJson, token);
       clearDraft();
       setResult({ tripId, plan: currentPlan });
-      setToast(`Enviamos tu itinerario a ${c.email.trim()}`);
+      setToast(emailLimitReached ? emailLimitMessage(c.email.trim()) : `Enviamos tu itinerario a ${c.email.trim()}`);
     } catch (error) {
       console.warn("plannerv2: envío fallido", error instanceof Error ? error.name : "");
       const message = error instanceof ApiError && SERVER_MESSAGE.test(error.message)

@@ -119,13 +119,22 @@ export async function fetchRate(moneda: string): Promise<Rate | null> {
   return rate && rate.valorPorBRL > 0 ? rate : null;
 }
 
-export async function submitTrip(requestId: string, dataJson: string, captchaToken: string): Promise<string> {
-  const d = await gql<{ submitPlannerTrip: { tripId: string } | null }>(
-    `mutation($requestId:String!,$dataJson:String!,$captchaToken:String){submitPlannerTrip(requestId:$requestId,dataJson:$dataJson,captchaToken:$captchaToken){tripId}}`,
+export interface Submitted {
+  tripId: string;
+  /** Ya se envió el máximo de correos del día a esa dirección. */
+  emailLimitReached?: boolean | null;
+}
+
+export const emailLimitMessage = (email: string) =>
+  `Ya te enviamos el máximo de 3 correos de hoy a ${email}. Tu viaje quedó guardado: puedes abrirlo desde aquí. Mañana podrás recibir correos de nuevo.`;
+
+export async function submitTrip(requestId: string, dataJson: string, captchaToken: string): Promise<Submitted> {
+  const d = await gql<{ submitPlannerTrip: Submitted | null }>(
+    `mutation($requestId:String!,$dataJson:String!,$captchaToken:String){submitPlannerTrip(requestId:$requestId,dataJson:$dataJson,captchaToken:$captchaToken){tripId emailLimitReached}}`,
     { requestId, dataJson, captchaToken },
   );
   if (!d.submitPlannerTrip) throw new ApiError("Envío: no recibimos confirmación; vuelve a intentarlo.");
-  return d.submitPlannerTrip.tripId;
+  return d.submitPlannerTrip;
 }
 
 export async function registerInterest(tripId: string): Promise<boolean> {
