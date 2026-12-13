@@ -1,15 +1,26 @@
+import Image from "next/image";
 import { useState } from "react";
 import type { DestinationSummary } from "@/lib/plannerv2/api";
 import type { StepProps } from "./stepProps";
 import type { Loaded } from "./useLoad";
-import { Choice, ChoiceGroup, ErrorText, LoadState, inputClass } from "./ui";
+import { Choice, ChoiceGroup, ErrorText, Icon, LoadState, inputClass } from "./ui";
 
 // Estilos que el catálogo declara por destino (Destination.estilosJson).
 const STYLES: Record<string, string> = {
   PLAYA: "Playas", NATURALEZA: "Naturaleza", CULTURA: "Cultura", AVENTURA: "Aventura", RELAX: "Relax", CIUDAD: "Ciudad", FIESTA: "Fiesta",
 };
-// Orden editorial: los destinos más turísticos primero; el resto, alfabético (así llegan de la API).
-const TOP = ["rio-de-janeiro", "florianopolis", "buzios", "arraial-do-cabo", "foz-do-iguacu", "ilha-grande", "salvador"];
+// Destacados (orden editorial): se muestran como card con foto; el resto, alfabético (así llegan de la API).
+const FEATURED: Record<string, { tagline: string; image?: string }> = {
+  "rio-de-janeiro": { tagline: "Cultura, playas y ciudad", image: "/destinations/cards/rio-de-janeiro.jpg" },
+  florianopolis: { tagline: "Naturaleza y vida costera", image: "/destinations/cards/florianopolis.jpg" },
+  buzios: { tagline: "Playas y noches animadas", image: "/destinations/buzios.jpg" },
+  "arraial-do-cabo": { tagline: "Aguas turquesas y paseos en barco" }, // falta la foto
+  "foz-do-iguacu": { tagline: "Aventura y naturaleza", image: "/destinations/cards/foz-do-iguacu.jpg" },
+  "ilha-grande": { tagline: "Isla, selva y playas", image: "/destinations/ilha-grande.jpg" },
+  salvador: { tagline: "Historia y cultura afrobrasileña", image: "/destinations/salvador.jpg" },
+  maragogi: { tagline: "Relax y aguas cristalinas", image: "/destinations/cards/maragogi.jpg" },
+};
+const TOP = Object.keys(FEATURED);
 const rank = (d: DestinationSummary) => (TOP.indexOf(d.slug) + 1) || TOP.length + 1;
 
 const plain = (s: string) => s.normalize("NFD").replace(/\p{M}/gu, "").toLowerCase();
@@ -49,16 +60,31 @@ export default function DestinationStep({ prefs, update, errors, destinations }:
 
       {prefs.destinationName && <p className="mb-2 text-sm font-bold text-brand">Elegido: {prefs.destinationName}</p>}
       <p role="status" className="sr-only">{shown.length} destinos visibles</p>
-      <div className="grid max-h-[26rem] gap-2 overflow-y-auto p-1 sm:grid-cols-2">
-        {shown.map((d) => (
-          <Choice
-            key={d.id}
-            title={d.nombre}
-            hint={[d.estado, d.estilos.map((s) => STYLES[s] ?? s).join(", ")].filter(Boolean).join(" · ")}
-            selected={prefs.destinationId === d.id}
-            onClick={() => update({ destinationId: d.id, destinationName: d.nombre })}
-          />
-        ))}
+      <div className="grid max-h-[36rem] gap-2 overflow-y-auto p-1 sm:grid-cols-2">
+        {shown.map((d) => {
+          const featured = FEATURED[d.slug];
+          const selected = prefs.destinationId === d.id;
+          const select = () => update({ destinationId: d.id, destinationName: d.nombre });
+          if (!featured) {
+            return (
+              <Choice key={d.id} title={d.nombre} selected={selected} onClick={select}
+                hint={[d.estado, d.estilos.map((s) => STYLES[s] ?? s).join(", ")].filter(Boolean).join(" · ")} />
+            );
+          }
+          return (
+            <button key={d.id} type="button" aria-pressed={selected} onClick={select}
+              className={`relative cursor-pointer overflow-hidden rounded-2xl border-2 bg-white text-left transition-colors motion-reduce:transition-none ${selected ? "border-teal" : "border-brand/15 hover:border-teal/60"}`}>
+              <span className="relative block aspect-[4/3] bg-linear-to-br from-teal to-brand">
+                {featured.image && <Image src={featured.image} alt="" fill sizes="(min-width: 640px) 300px, 100vw" className="object-cover" />}
+              </span>
+              <span className="block p-3">
+                <span className="block font-bold text-ink break-words">{d.nombre}</span>
+                <span className="block text-sm text-muted">{featured.tagline}</span>
+              </span>
+              {selected && <span className="absolute right-2 top-2 grid size-7 place-items-center rounded-full bg-brand text-white"><Icon name="check" size={16} /></span>}
+            </button>
+          );
+        })}
       </div>
       {!shown.length && (
         <p className="text-muted">
