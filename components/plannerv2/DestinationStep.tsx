@@ -10,11 +10,12 @@ const STYLES: Record<string, string> = {
   PLAYA: "Playas", NATURALEZA: "Naturaleza", CULTURA: "Cultura", AVENTURA: "Aventura", RELAX: "Relax", CIUDAD: "Ciudad", FIESTA: "Fiesta",
 };
 // Destacados (orden editorial): se muestran como card con foto; el resto, alfabético (así llegan de la API).
-const FEATURED: Record<string, { tagline: string; image?: string }> = {
+const FEATURED: Record<string, { tagline: string; image: string; credit?: { author: string; source: string } }> = {
   "rio-de-janeiro": { tagline: "Cultura, playas y ciudad", image: "/destinations/cards/rio-de-janeiro.jpg" },
   florianopolis: { tagline: "Naturaleza y vida costera", image: "/destinations/cards/florianopolis.jpg" },
   buzios: { tagline: "Playas y noches animadas", image: "/destinations/buzios.jpg" },
-  "arraial-do-cabo": { tagline: "Aguas turquesas y paseos en barco" }, // falta la foto
+  "arraial-do-cabo": { tagline: "Aguas turquesas y paseos en barco", image: "/destinations/cards/arraial-do-cabo.jpg",
+    credit: { author: "Adriane Rado", source: "https://commons.wikimedia.org/wiki/File:Arraial_do_Cabo-RJ_Trilha_da_Praia_do_Forno.jpg" } },
   "foz-do-iguacu": { tagline: "Aventura y naturaleza", image: "/destinations/cards/foz-do-iguacu.jpg" },
   "ilha-grande": { tagline: "Isla, selva y playas", image: "/destinations/ilha-grande.jpg" },
   salvador: { tagline: "Historia y cultura afrobrasileña", image: "/destinations/salvador.jpg" },
@@ -73,9 +74,9 @@ export default function DestinationStep({ prefs, update, errors, destinations }:
           }
           return (
             <button key={d.id} type="button" aria-pressed={selected} onClick={select}
-              className={`relative cursor-pointer overflow-hidden rounded-2xl border-2 bg-white text-left transition-colors motion-reduce:transition-none ${selected ? "border-teal" : "border-brand/15 hover:border-teal/60"}`}>
+              className={`relative flex cursor-pointer flex-col overflow-hidden rounded-2xl border-2 bg-white text-left transition-colors motion-reduce:transition-none ${selected ? "border-teal" : "border-brand/15 hover:border-teal/60"}`}>
               <span className="relative block aspect-[4/3] bg-linear-to-br from-teal to-brand">
-                {featured.image && <Image src={featured.image} alt="" fill sizes="(min-width: 640px) 300px, 100vw" className="object-cover" />}
+                <Image src={featured.image} alt="" fill sizes="(min-width: 640px) 300px, 100vw" className="object-cover" />
               </span>
               <span className="block p-3">
                 <span className="block font-bold text-ink break-words">{d.nombre}</span>
@@ -86,6 +87,15 @@ export default function DestinationStep({ prefs, update, errors, destinations }:
           );
         })}
       </div>
+      {shown.map((d) => {
+        const credit = FEATURED[d.slug]?.credit;
+        return credit ? (
+          <p key={d.id} className="mt-2 text-xs text-muted">
+            Foto de {d.nombre}: <a className="underline" href={credit.source} target="_blank" rel="noopener noreferrer">{credit.author}</a>,{" "}
+            <a className="underline" href="https://creativecommons.org/licenses/by-sa/4.0/deed.es" target="_blank" rel="noopener noreferrer">CC BY-SA 4.0</a> (recortada).
+          </p>
+        ) : null;
+      })}
       {!shown.length && (
         <p className="text-muted">
           {unsure ? "Marca uno o más intereses para ver sugerencias." : "No encontramos ese destino. Prueba con otro nombre."}
