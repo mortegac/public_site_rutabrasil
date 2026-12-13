@@ -20,8 +20,11 @@ export function GroupStep({ prefs, update, errors, today }: StepProps & { today:
 }
 
 export function StyleStep({ prefs, update, errors }: StepProps) {
+  // Foco visual en la primera sección sin responder; al completar todo, ninguna se atenúa.
+  const next = (["pace", "interests", "budget", "mobility"] as const).find((k) => !prefs[k].length);
+  const dim = (k: string) => !!next && next !== k;
   const single = (key: "pace" | "budget" | "mobility", legend: string, options: readonly string[]) => (
-    <ChoiceGroup legend={legend} error={errors[key]} errorId={`${key}-error`}>
+    <ChoiceGroup legend={legend} error={errors[key]} errorId={`${key}-error`} dimmed={dim(key)}>
       {options.map((o) => (
         <Choice key={o} title={o} selected={prefs[key] === o} onClick={() => update({ [key]: o })}
           hint={key === "pace" && o !== UNSURE ? `${activitiesPerDay(o)} actividades por día` : undefined} />
@@ -35,7 +38,7 @@ export function StyleStep({ prefs, update, errors }: StepProps) {
   return (
     <>
       {single("pace", "Ritmo", PACES)}
-      <ChoiceGroup legend="Intereses (puedes marcar varios)" error={errors.interests} errorId="interests-error">
+      <ChoiceGroup legend="Intereses (puedes marcar varios)" error={errors.interests} errorId="interests-error" dimmed={dim("interests")}>
         {INTERESTS.map((o) => <Choice key={o} title={o} selected={prefs.interests.includes(o)} onClick={() => toggle(o)} />)}
       </ChoiceGroup>
       {single("budget", "Nivel de presupuesto", BUDGETS)}

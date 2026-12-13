@@ -79,7 +79,7 @@ function Planner() {
               {step === STEP.destination && <DestinationStep {...stepProps} destinations={p.destinations} />}
               {step === STEP.group && <GroupStep {...stepProps} today={p.today} />}
               {step === STEP.style && <StyleStep {...stepProps} />}
-              {step === STEP.preview && <PreviewStep prefs={p.prefs} plan={p.plan} places={p.places} />}
+              {step === STEP.preview && <PreviewStep prefs={p.prefs} plan={p.plan} places={p.places} rate={p.rate.data ?? null} />}
               {step === STEP.email && <EmailStep {...contactProps} />}
               {step === STEP.name && <NameStep {...contactProps} />}
               {step === STEP.phone && <PhoneStep {...contactProps} onToken={p.setToken} />}

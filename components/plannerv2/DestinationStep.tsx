@@ -8,14 +8,18 @@ import { Choice, ChoiceGroup, ErrorText, LoadState, inputClass } from "./ui";
 const STYLES: Record<string, string> = {
   PLAYA: "Playas", NATURALEZA: "Naturaleza", CULTURA: "Cultura", AVENTURA: "Aventura", RELAX: "Relax", CIUDAD: "Ciudad", FIESTA: "Fiesta",
 };
+// Orden editorial: los destinos más turísticos primero; el resto, alfabético (así llegan de la API).
+const TOP = ["rio-de-janeiro", "florianopolis", "buzios", "arraial-do-cabo", "foz-do-iguacu", "ilha-grande", "salvador"];
+const rank = (d: DestinationSummary) => (TOP.indexOf(d.slug) + 1) || TOP.length + 1;
+
 const plain = (s: string) => s.normalize("NFD").replace(/\p{M}/gu, "").toLowerCase();
 
 export default function DestinationStep({ prefs, update, errors, destinations }: StepProps & { destinations: Loaded<DestinationSummary[]> }) {
   const [query, setQuery] = useState("");
   const [unsure, setUnsure] = useState(false);
   const [wanted, setWanted] = useState<string[]>([]);
-  const all = destinations.data;
-  if (!all) return <LoadState {...destinations} label="los destinos" />;
+  if (!destinations.data) return <LoadState {...destinations} label="los destinos" />;
+  const all = [...destinations.data].sort((a, b) => rank(a) - rank(b));
 
   const score = (d: DestinationSummary) => wanted.filter((w) => d.estilos.includes(w)).length;
   const shown = unsure

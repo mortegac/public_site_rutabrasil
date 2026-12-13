@@ -153,6 +153,15 @@ export function moveItem(plan: Plan, day: number, index: number, delta: -1 | 1):
   return { ...plan, days: plan.days.map((d, i) => (i === day ? { ...d, items: moved, tema: themeOf(moved) } : d)) };
 }
 
+/** Arrastrar y soltar dentro del mismo día. No muta el plan. */
+export function reorderItem(plan: Plan, day: number, from: number, to: number): Plan {
+  const items = plan.days[day]?.items;
+  if (!items?.[from] || !items[to] || from === to) return plan;
+  const moved = items.filter((_, i) => i !== from);
+  moved.splice(to, 0, items[from]);
+  return { ...plan, days: plan.days.map((d, i) => (i === day ? { ...d, items: moved, tema: themeOf(moved) } : d)) };
+}
+
 export function totals(plan: Plan) {
   const items = plan.days.flatMap((d) => d.items);
   const known = items.filter((i) => i.cost !== null);

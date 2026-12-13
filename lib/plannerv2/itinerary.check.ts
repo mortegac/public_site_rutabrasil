@@ -1,7 +1,7 @@
 // npx tsx lib/plannerv2/itinerary.check.ts
 import { strict as assert } from "node:assert";
 import type { CatalogPlace } from "../destinationCatalog";
-import { generatePlan, moveItem, priceOn, swapItem, toItineraryJson, totals, type PlanOptions } from "./itinerary";
+import { generatePlan, moveItem, priceOn, reorderItem, swapItem, toItineraryJson, totals, type PlanOptions } from "./itinerary";
 import { parseDraft } from "./storage";
 
 const prices = [
@@ -47,6 +47,8 @@ assert.equal(swapped.unused.length, short.unused.length);
 assert.equal(short.days[0]!.items[0]!.key, keys[0], "no muta el original");
 assert.equal(moveItem(short, 0, 0, 1).days[0]!.items[1]!.key, keys[0]);
 assert.equal(moveItem(short, 0, 0, -1), short);
+assert.deepEqual(reorderItem(short, 0, 0, 1).days[0]!.items, moveItem(short, 0, 0, 1).days[0]!.items);
+assert.equal(reorderItem(short, 0, 0, 0), short);
 
 assert.equal(parseDraft("{corrupto", 0).step, 0);
 const saved = JSON.stringify({ v: 1, savedAt: 1000, step: 7, prefs: { origin: "Chile", email: "a@b.cl" } });

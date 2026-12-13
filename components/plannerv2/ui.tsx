@@ -58,11 +58,12 @@ export function Choice({ selected, onClick, title, hint, lead, disabled }: {
   );
 }
 
-export function ChoiceGroup({ legend, error, errorId, columns = "grid-cols-2", children }: {
-  legend: string; error?: string; errorId?: string; columns?: string; children: ReactNode;
+export function ChoiceGroup({ legend, error, errorId, columns = "grid-cols-2", dimmed, children }: {
+  legend: string; error?: string; errorId?: string; columns?: string; dimmed?: boolean; children: ReactNode;
 }) {
   return (
-    <fieldset className="mb-6 min-w-0" aria-describedby={error ? errorId : undefined}>
+    // Atenuado solo para guiar la vista: sigue siendo clicable y se restaura al pasar el cursor o enfocar.
+    <fieldset className={`mb-6 min-w-0 transition motion-reduce:transition-none ${dimmed && !error ? "opacity-45 grayscale hover:opacity-100 hover:grayscale-0 focus-within:opacity-100 focus-within:grayscale-0" : ""}`} aria-describedby={error ? errorId : undefined}>
       <legend className="mb-2 font-bold text-ink">{legend}</legend>
       <div className={`grid gap-2 ${columns}`}>{children}</div>
       <ErrorText id={errorId}>{error}</ErrorText>
