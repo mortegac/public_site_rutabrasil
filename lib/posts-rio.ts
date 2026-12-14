@@ -62,7 +62,7 @@ Exposiciones entretenidas, una arquitectura muy llamativa y una zona agradable p
 ## 7. Pedra do Sal: 6/10
 ![La Pedra do Sal de día. Foto: Teresacmatta, CC BY-SA 4.0](${IMG}/pedra.jpg)
 
-Roda de samba gratuita en la calle. La gran noche es el **lunes**, aproximadamente de 19 h a 00 h, y la lluvia puede cancelarla. Se llena muchísimo: cuida el teléfono y lleva solo lo necesario. Más datos en [Pedra do Sal](https://pedradosal.rio.br/) (sitio no oficial).
+Roda de samba gratuita en la calle. La gran noche es el **lunes**, aproximadamente de 19 h a 00 h, y la lluvia puede cancelarla. Se llena muchísimo y el entorno es riesgoso: antes de ir, lee [cómo ir con seguridad](/blog/pedra-do-sal-como-ir-con-seguridad). Más datos en [Pedra do Sal](https://pedradosal.rio.br/) (sitio no oficial).
 
 ## Cómo combinarlos
 - **Lunes:** Pedra do Sal por la noche.
