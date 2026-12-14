@@ -16,6 +16,10 @@ There are no tests. TypeScript errors surface via `npm run build` — always run
 
 **ALWAYS use agents and /skills.** For every task, pick the most suitable skill/agent for the job — e.g. `frontend-design` for UI/UX work, `code-reviewer` after writing code, `planner` for complex features, `build-error-resolver` when builds fail, `security-reviewer` for sensitive code. Launch independent agents in parallel.
 
+## Roadmap
+
+**ALWAYS add pending work to the roadmap.** Anything left undone, paused, blocked or deferred in any project of this ecosystem (web, backend, admin, planner) must be registered in the `RoadmapFeature` table (visible in the admin at `/panel/roadmap`) with title, description, product, status and priority, without waiting to be asked. Check existing entries first to avoid duplicates, and tell the user which codes (`F-0xx`) were added or updated. This only writes data: it never authorizes modifying or redeploying the backend.
+
 ## Icons
 
 Extract icons from **SVG Repo** (e.g. https://www.svgrepo.com/vectors/lock/). Always pick the **minimal outline/line style**: ~2px stroke, rounded caps/joins, no fills, simple geometry (like a stroked padlock outline). Inline the SVG in the markup and color it via `stroke`/`fill` with brand tokens — never use emoji as icons in UI.
