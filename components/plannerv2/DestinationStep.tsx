@@ -15,7 +15,7 @@ const FEATURED: Record<string, { tagline: string; image: string }> = {
   florianopolis: { tagline: "Naturaleza y vida costera", image: "/destinations/cards/florianopolis.jpg" },
   buzios: { tagline: "Playas y noches animadas", image: "/destinations/buzios.jpg" },
   // Foto de dominio público (PDM): https://www.flickr.com/photos/163189519@N03/26706120167
-  "arraial-do-cabo": { tagline: "Aguas turquesas y paseos en barco", image: "/destinations/cards/arraial-do-cabo-fenda.jpg" },
+  "arraial-do-cabo": { tagline: "Aguas turquesas y paseos en barco", image: "/destinations/cards/arraial-do-cabo-mar.jpg" },
   "foz-do-iguacu": { tagline: "Aventura y naturaleza", image: "/destinations/cards/foz-do-iguacu.jpg" },
   "ilha-grande": { tagline: "Isla, selva y playas", image: "/destinations/ilha-grande.jpg" },
   salvador: { tagline: "Historia y cultura afrobrasileña", image: "/destinations/salvador.jpg" },
