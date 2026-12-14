@@ -192,7 +192,12 @@ Metro hasta la estación **Uruguaiana**. Recorre la Rua da Alfândega, Senhor do
     publishedAt: "2026-12-14",
     heroImage: `${IMG}/vidigal.jpg`,
     galleryImages: [],
-    body: `Subir a Vidigal o Rocinha en mototaxi es uno de los planes que más se comparten en redes. Antes de hacerlo, conviene saber qué dicen las fuentes oficiales y cómo elegir con quién ir.
+    body: `Vidigal y Rocinha son dos favelas de la zona sur de Río de Janeiro. En Brasil se llama favela a un barrio popular que creció sin planificación formal, muchas veces en las laderas de los cerros, con vida y comercio propios, y que en varios casos convive con la presencia de grupos armados.
+
+- **Rocinha** está entre los barrios de Gávea y São Conrado. Según el censo 2022 del [IBGE](https://www.ibge.gov.br/), es la favela más poblada de Brasil, con unos 72 mil habitantes.
+- **Vidigal** es bastante más pequeña. Está en la ladera del Morro Dois Irmãos, entre Leblon y São Conrado, y es conocida por sus vistas al mar y por ser el punto de partida del sendero hacia la cima del cerro.
+
+Subir a Vidigal o Rocinha en mototaxi es uno de los planes que más se comparten en redes. Antes de hacerlo, conviene saber qué dicen las fuentes oficiales y cómo elegir con quién ir.
 
 ## Primero, los riesgos
 
