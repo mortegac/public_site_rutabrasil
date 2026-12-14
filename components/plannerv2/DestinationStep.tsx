@@ -10,12 +10,12 @@ const STYLES: Record<string, string> = {
   PLAYA: "Playas", NATURALEZA: "Naturaleza", CULTURA: "Cultura", AVENTURA: "Aventura", RELAX: "Relax", CIUDAD: "Ciudad", FIESTA: "Fiesta",
 };
 // Destacados (orden editorial): se muestran como card con foto; el resto, alfabético (así llegan de la API).
-const FEATURED: Record<string, { tagline: string; image: string; credit?: { author: string; source: string } }> = {
+const FEATURED: Record<string, { tagline: string; image: string }> = {
   "rio-de-janeiro": { tagline: "Cultura, playas y ciudad", image: "/destinations/cards/rio-de-janeiro.jpg" },
   florianopolis: { tagline: "Naturaleza y vida costera", image: "/destinations/cards/florianopolis.jpg" },
   buzios: { tagline: "Playas y noches animadas", image: "/destinations/buzios.jpg" },
-  "arraial-do-cabo": { tagline: "Aguas turquesas y paseos en barco", image: "/destinations/cards/arraial-do-cabo.jpg",
-    credit: { author: "Adriane Rado", source: "https://commons.wikimedia.org/wiki/File:Arraial_do_Cabo-RJ_Trilha_da_Praia_do_Forno.jpg" } },
+  // Foto de dominio público (PDM): https://www.flickr.com/photos/163189519@N03/26706120167
+  "arraial-do-cabo": { tagline: "Aguas turquesas y paseos en barco", image: "/destinations/cards/arraial-do-cabo-fenda.jpg" },
   "foz-do-iguacu": { tagline: "Aventura y naturaleza", image: "/destinations/cards/foz-do-iguacu.jpg" },
   "ilha-grande": { tagline: "Isla, selva y playas", image: "/destinations/ilha-grande.jpg" },
   salvador: { tagline: "Historia y cultura afrobrasileña", image: "/destinations/salvador.jpg" },
@@ -26,7 +26,9 @@ const rank = (d: DestinationSummary) => (TOP.indexOf(d.slug) + 1) || TOP.length 
 
 const plain = (s: string) => s.normalize("NFD").replace(/\p{M}/gu, "").toLowerCase();
 
-export default function DestinationStep({ prefs, update, errors, destinations }: StepProps & { destinations: Loaded<DestinationSummary[]> }) {
+type Props = StepProps & { destinations: Loaded<DestinationSummary[]>; onPick: (patch: { destinationId: string; destinationName: string }) => void };
+
+export default function DestinationStep({ prefs, errors, destinations, onPick }: Props) {
   const [query, setQuery] = useState("");
   const [unsure, setUnsure] = useState(false);
   const [wanted, setWanted] = useState<string[]>([]);
@@ -65,7 +67,7 @@ export default function DestinationStep({ prefs, update, errors, destinations }:
         {shown.map((d) => {
           const featured = FEATURED[d.slug];
           const selected = prefs.destinationId === d.id;
-          const select = () => update({ destinationId: d.id, destinationName: d.nombre });
+          const select = () => onPick({ destinationId: d.id, destinationName: d.nombre });
           if (!featured) {
             return (
               <Choice key={d.id} title={d.nombre} selected={selected} onClick={select}
@@ -87,15 +89,6 @@ export default function DestinationStep({ prefs, update, errors, destinations }:
           );
         })}
       </div>
-      {shown.map((d) => {
-        const credit = FEATURED[d.slug]?.credit;
-        return credit ? (
-          <p key={d.id} className="mt-2 text-xs text-muted">
-            Foto de {d.nombre}: <a className="underline" href={credit.source} target="_blank" rel="noopener noreferrer">{credit.author}</a>,{" "}
-            <a className="underline" href="https://creativecommons.org/licenses/by-sa/4.0/deed.es" target="_blank" rel="noopener noreferrer">CC BY-SA 4.0</a> (recortada).
-          </p>
-        ) : null;
-      })}
       {!shown.length && (
         <p className="text-muted">
           {unsure ? "Marca uno o más intereses para ver sugerencias." : "No encontramos ese destino. Prueba con otro nombre."}

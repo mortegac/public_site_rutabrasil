@@ -75,6 +75,11 @@ export function usePlanner() {
     setErrors({});
     persist({ prefs: { ...prefs, ...patch }, step });
   };
+  /** Elegir destino guarda y avanza: ese paso no pide nada más. */
+  const pick = (patch: Partial<Prefs>) => {
+    setErrors({});
+    persist({ prefs: { ...prefs, ...patch }, step: step + 1 });
+  };
   const updateContact = (patch: Partial<Contact>) => {
     setErrors({});
     setContact((c) => ({ ...c, ...patch }));
@@ -153,7 +158,7 @@ export function usePlanner() {
 
   return {
     prefs, step, errors, today, plan, destinations, places, rate, sending, result, toast,
-    contact: fullContact, update, updateContact, setToken, next, reset,
+    contact: fullContact, update, pick, updateContact, setToken, next, reset,
     back: () => go(Math.max(0, step - 1)),
     notify: setToast,
     clearToast: useCallback(() => setToast(""), []),

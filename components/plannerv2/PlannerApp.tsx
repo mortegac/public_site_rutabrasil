@@ -76,7 +76,7 @@ function Planner() {
               <h2 id="step-title" tabIndex={-1} className="mt-4! mb-4! text-2xl! font-extrabold text-brand">{STEP_TITLES[step]}</h2>
 
               {step === STEP.origin && <OriginStep {...stepProps} />}
-              {step === STEP.destination && <DestinationStep {...stepProps} destinations={p.destinations} />}
+              {step === STEP.destination && <DestinationStep {...stepProps} destinations={p.destinations} onPick={p.pick} />}
               {step === STEP.group && <GroupStep {...stepProps} today={p.today} />}
               {step === STEP.style && <StyleStep {...stepProps} />}
               {step === STEP.preview && <PreviewStep prefs={p.prefs} plan={p.plan} places={p.places} rate={p.rate.data ?? null} />}
