@@ -13,6 +13,7 @@ export interface BlogPost {
 import { CHECKLIST_POSTS } from "./posts-checklist";
 import { RIO_POSTS } from "./posts-rio";
 import { RIO_POSTS_2 } from "./posts-rio-2";
+import { TRAMITE_POSTS } from "./posts-tramites";
 import { withRelated } from "./posts-rio-related";
 
 // Verified Unsplash CDN URLs for Florianópolis locations (all HTTP 200 confirmed)
@@ -739,6 +740,7 @@ Multiplica: (noches × alojamiento) + (días × comida × personas) + (días × 
 En el planificador de RutaBrasil cada actividad trae su precio real en reales, y el total se convierte a tu moneda (CLP, ARS, etc.) con la tasa del día. Así sabes cuánto cuesta tu viaje antes de salir de casa.`,
   },
   ...CHECKLIST_POSTS,
+  ...TRAMITE_POSTS,
   ...withRelated([...RIO_POSTS, ...RIO_POSTS_2]),
 ];
 

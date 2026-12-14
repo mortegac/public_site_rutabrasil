@@ -28,7 +28,7 @@ const COLS = [
     title: "Recursos",
     links: [
       { label: "Pix para extranjeros", href: "/#preguntas" },
-      { label: "Cómo sacar el CPF", href: "https://www.gov.br/pt-br/servicos/inscrever-no-cpf", external: true },
+      { label: "Cómo sacar el CPF", href: "/blog/como-sacar-el-cpf" },
       { label: "Apps esenciales", href: "/#preguntas" },
       { label: "Visas y residencia", href: "/#vivir-en-brasil" },
       { label: "Costo de vida", href: "/#vivir-en-brasil" },
