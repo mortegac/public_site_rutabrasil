@@ -27,9 +27,29 @@ Más allá de Copacabana e Ipanema hay playas rodeadas de selva. La selección e
 Selva de un lado, mar azul del otro y muy buenas olas para surf. Se llega en auto, taxi o aplicación. Los cupos de estacionamiento son pocos: ve temprano.
 
 ## Praia do Secreto
-[Ver en Google Maps](https://www.google.com/maps/search/?api=1&query=Praia+do+Secreto%2C+Recreio+dos+Bandeirantes%2C+Rio+de+Janeiro)
+[Ver en Google Maps](https://www.google.com/maps/search/?api=1&query=-23.0364287%2C-43.4953014)
 
-Una piscina natural entre rocas, con poca arena, entre Macumba y Prainha. Se baja a pie por un sendero corto y empinado. Solo vale con marea baja y **con mar agitado es peligrosa**. [Cómo llegar](https://www.fuiserviajante.com/rio-de-janeiro/praia-do-secreto/index.html).
+![Piscina natural de Praia do Secreto](${IMG}/secreto.jpg)
+
+Es una piscina natural entre rocas, de agua transparente y casi sin arena, entre Praia da Macumba y Prainha, en el Recreio dos Bandeirantes. Es pequeña, así que se llena rápido. Puedes leer opiniones de otros viajeros en [Tripadvisor](https://www.tripadvisor.cl/Attraction_Review-g303506-d7834914-Reviews-Praia_do_Secreto-Rio_de_Janeiro_State_of_Rio_de_Janeiro.html).
+
+### Cómo llegar
+
+![Mapa de la ruta desde el Recreio hasta Praia do Secreto](${IMG}/mapa-secreto.jpg)
+
+- **En auto:** desde el Recreio sigue la costa por Praia da Macumba y continúa por Estrada do Pontal hacia la Avenida Estado da Guanabara. En el mapa son unos 2,5 km. Guíate por el punto del mapa más que por un número de calle.
+- **En transporte público:** toma el metro hasta Jardim Oceânico y luego el BRT hasta el Recreio. Desde allí, lo más simple es [una aplicación de transporte](https://www.99app.com/). Acuerda o prevé el regreso, porque la señal de celular es mala.
+- **Estacionamiento:** la playa no tiene uno propio. Se usan el Mirante do Roncador, a unos 430 m, o los lugares permitidos en Estrada do Pontal.
+- **A pie:** el sendero es corto, de 5 a 15 minutos, pero termina en una bajada por roca de unos 15 metros, resbaladiza. No es accesible para personas con movilidad reducida.
+
+### Antes de ir
+
+![Rocas y oleaje en Praia do Secreto, con la Pedra do Pontal al fondo](${IMG}/secreto-rocas.jpg)
+
+- Ve con **marea baja**, temprano y en día de semana. Con marea alta o mar agitado la piscina es peligrosa.
+- No hay salvavidas, baños ni quioscos. Lleva agua y llévate tu basura.
+- Las rocas resbalan y se calientan mucho: usa calzado con buen agarre.
+- Los fines de semana de verano se [limita el ingreso de vehículos](https://www.em.com.br/nacional/2026/12/7553463-rio-de-janeiro-tera-controle-de-acesso-as-praias-com-revista-de-banhistas-a-partir-deste-domingo.html) en la zona de Prainha y Grumari.
 
 ## Joatinga
 [Ver en Google Maps](https://www.google.com/maps/search/?api=1&query=Praia+da+Joatinga%2C+Rio+de+Janeiro)
@@ -50,7 +70,7 @@ Sin edificios cerca, solo selva y montaña, con una franja de arena amplia. Igua
 
 ![Praia do Perigoso vista desde el sendero](${IMG}/perigoso.jpg)
 
-En Barra de Guaratiba. Solo se llega por sendero (cerca de 1 hora, de dificultad media y con mucho sol) o en bote. No hay servicios: lleva agua, ve temprano y en grupo. [Detalle del sendero](https://www.vamostrilhar.com.br/aventuras/roteiro-da-trilha-da-pedra-da-tartaruga-e-praia-do-perigoso-guaratiba-rj/).\n\n---\n\n**Créditos de las fotos:** [Prainha](https://commons.wikimedia.org/wiki/File:Prainha.BarradaTijuca.JPG) de Freundzehn (dominio público); [Joatinga](https://commons.wikimedia.org/wiki/File:Praia_da_Joatinga_%283540816388%29.jpg) de Rodrigo Soldon ([CC BY 2.0](https://creativecommons.org/licenses/by/2.0)); [Grumari](https://commons.wikimedia.org/wiki/File:Praia_de_Grumari_by_Diego_Baravelli_01.jpg) de Diego Baravelli ([CC BY-SA 4.0](https://creativecommons.org/licenses/by-sa/4.0)); [Perigoso](https://commons.wikimedia.org/wiki/File:Praia_do_Perigoso_-_Rio.jpg) de VinnyWiki ([CC BY-SA 4.0](https://creativecommons.org/licenses/by-sa/4.0)).`,
+En Barra de Guaratiba. Solo se llega por sendero (cerca de 1 hora, de dificultad media y con mucho sol) o en bote. No hay servicios: lleva agua, ve temprano y en grupo. [Detalle del sendero](https://www.vamostrilhar.com.br/aventuras/roteiro-da-trilha-da-pedra-da-tartaruga-e-praia-do-perigoso-guaratiba-rj/).\n\n---\n\n**Créditos de las fotos:** [Prainha](https://commons.wikimedia.org/wiki/File:Prainha.BarradaTijuca.JPG) de Freundzehn (dominio público); [Piscina de Secreto](https://commons.wikimedia.org/wiki/File:Praia_do_Secreto_-_Rio.jpg) de VinnyWiki ([CC BY-SA 4.0](https://creativecommons.org/licenses/by-sa/4.0)); [Rocas de Secreto](https://commons.wikimedia.org/wiki/File:Praia_do_Secreto_-_Recreio_dos_Bandeirantes.jpg) de Fwellisch ([CC BY-SA 3.0](https://creativecommons.org/licenses/by-sa/3.0)); [Joatinga](https://commons.wikimedia.org/wiki/File:Praia_da_Joatinga_%283540816388%29.jpg) de Rodrigo Soldon ([CC BY 2.0](https://creativecommons.org/licenses/by/2.0)); [Grumari](https://commons.wikimedia.org/wiki/File:Praia_de_Grumari_by_Diego_Baravelli_01.jpg) de Diego Baravelli ([CC BY-SA 4.0](https://creativecommons.org/licenses/by-sa/4.0)); [Perigoso](https://commons.wikimedia.org/wiki/File:Praia_do_Perigoso_-_Rio.jpg) de VinnyWiki ([CC BY-SA 4.0](https://creativecommons.org/licenses/by-sa/4.0)).`,
   },
   {
     ...base,
