@@ -470,7 +470,7 @@ export default async function BlogPostPage({
       {related.length > 0 && (
         <section className="bg-sand/40 py-16" aria-label="Artículos relacionados">
           <div className="max-w-6xl mx-auto px-6">
-            <p className="eyebrow mb-3">Seguí leyendo</p>
+            <p className="eyebrow mb-3">Sigue leyendo</p>
             <h2 className="font-heading font-extrabold text-ink text-[clamp(24px,3vw,36px)] mb-10">
               Más sobre Brasil
             </h2>
