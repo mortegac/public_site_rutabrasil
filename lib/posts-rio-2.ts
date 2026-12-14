@@ -183,4 +183,47 @@ Metro hasta la estación **Uruguaiana**. Recorre la Rua da Alfândega, Senhor do
 - **No compres teléfonos en la calle:** en diciembre de 2026 hubo [un operativo con cientos de celulares robados](https://www.opovo.com.br/noticias/brasil/2026/12/09/mais-de-500-celulares-sao-recuperados-em-operacao-no-rio.html) cerca de Uruguaiana.
 - Cuida el bolso y el teléfono entre la gente.\n\n---\n\n**Créditos de las fotos:** [Saara](https://commons.wikimedia.org/wiki/File:Saara,_Centro_do_Rio_de_Janeiro-RJ.jpg) de Rafael Deminicis ([CC BY 4.0](https://creativecommons.org/licenses/by/4.0)).`,
   },
+  {
+    slug: "vidigal-y-rocinha-con-guia-local",
+    title: "Vidigal y Rocinha con guía local: lo que debes saber antes de subir",
+    excerpt: "Mototaxi, Morro Dois Irmãos, contacto de un guía y, antes que nada, lo que advierten las fuentes oficiales y el operativo de 2026.",
+    category: "Tips",
+    readTime: 5,
+    publishedAt: "2026-12-14",
+    heroImage: `${IMG}/vidigal.jpg`,
+    galleryImages: [],
+    body: `Subir a Vidigal o Rocinha en mototaxi es uno de los planes que más se comparten en redes. Antes de hacerlo, conviene saber qué dicen las fuentes oficiales y cómo elegir con quién ir.
+
+## Primero, los riesgos
+
+- El [gobierno del Reino Unido](https://www.gov.uk/foreign-travel-advice/brazil/safety-and-security) recomienda no entrar en favelas, incluidos los tours que se ofrecen a turistas.
+- El [Departamento de Estado de Estados Unidos](https://travel.state.gov/en/international-travel/travel-advisories/brazil.html) tampoco recomienda visitarlas, ni siquiera con guía.
+- El 20 de abril de 2026, un operativo policial en Vidigal provocó un tiroteo y [unos 200 turistas quedaron varados en el Morro Dois Irmãos](https://www.tribunadosertao.com.br/geral/2026/04/20/890083-policia-civil-realiza-operacao-no-vidigal-e-turistas-ficam-ilhados-durante-tiroteio) hasta que bajaron con escolta.
+
+Ir con un guía local ayuda a orientarte, pero no elimina el riesgo. La decisión es tuya y depende también de lo que cubra tu seguro de viaje.
+
+![Casas de Vidigal al atardecer](${IMG}/vidigal-casas.jpg)
+
+## Si decides ir
+
+- Revisa las noticias del día antes de salir.
+- Ve siempre con un guía que conozca la comunidad y no explores por tu cuenta.
+- En mototaxi, usa casco. No hay tarifa oficial: confirma el precio antes de subir.
+- Pide permiso antes de fotografiar personas y no grabes a nadie armado ni a la policía en operación.
+- Lleva poco efectivo y deja en el alojamiento lo que no necesites.
+
+## Morro Dois Irmãos
+
+El sendero empieza en Vidigal y termina en un mirador sobre Leblon e Ipanema. Muchos grupos salen de madrugada para ver el amanecer. No encontramos un horario oficial, así que confírmalo con tu guía.
+
+## Un guía para contactar
+
+[trilhas_rjj](https://www.instagram.com/trilhas_rjj/) anuncia salidas todos los días a Vidigal y Rocinha, además de senderos como Dois Irmãos, Pedra do Telégrafo y Pedra da Gávea. Contacto por [WhatsApp: +55 21 97545-3375](https://wa.me/5521975453375). Este artículo nace de [uno de sus videos](https://www.instagram.com/reel/DfkataFS28l/).
+
+**RutaBrasil todavía no ha validado a este proveedor.** Antes de pagar, pídele su nombre completo y número de registro de guía y compruébalos en [Cadastur](https://cadastur.turismo.gov.br).
+
+---
+
+**Créditos de las fotos:** [Vidigal y Dois Irmãos](https://commons.wikimedia.org/wiki/File:1_leblon_aerial_2014.jpg) de Chensiyuan ([CC BY-SA 4.0](https://creativecommons.org/licenses/by-sa/4.0)); [Casas de Vidigal](https://commons.wikimedia.org/wiki/File:2019_Vidigal_Favela.jpg) de PLBechly ([CC BY-SA 4.0](https://creativecommons.org/licenses/by-sa/4.0)).`,
+  },
 ];
