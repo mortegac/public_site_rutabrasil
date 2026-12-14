@@ -43,6 +43,7 @@ Related projects in this ecosystem (routes TBD):
 | `web` | This site — public-facing Next.js frontend | `/Users/manu/_PROYECTOS/BRASIL/_CODE/public_site_rutabrasil` | https://github.com/mortegac/public_site_rutabrasil |
 | `backend` | API / serverless backend | `/Users/manu/_PROYECTOS/BRASIL/_CODE/rutabrasil-backend` | https://github.com/mortegac/rutabrasil-backend |
 | `admin` | Internal admin panel | `/Users/manu/_PROYECTOS/BRASIL/_CODE/rutabrasil-adminweb` | https://github.com/mortegac/rutabrasil-adminweb |
+| `planner` | PWA planner.rutabrasil.co | `/Users/manu/_PROYECTOS/BRASIL/_CODE/plannerPWA` | https://github.com/mortegac/rutabrasil.plannerPWA |
 
 **NEVER push to any remote other than the repositories listed above.** Do not cross-deploy between projects or accounts without explicit instruction.
 
