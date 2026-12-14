@@ -64,7 +64,7 @@ export const BLOG_POSTS: BlogPost[] = [
     slug: "florianopolis-isla-de-la-magia",
     title: "Florianópolis: La isla de la magia que nadie te cuenta",
     excerpt:
-      "Floripa tiene 42 playas, ostras más frescas que el mar y un tráfico en enero que te va a hacer replantear tus decisiones de vida. La guía honesta que necesitabas.",
+      "Florianópolis tiene 42 playas, ostras más frescas que el mar y un tráfico en enero que te va a hacer replantear tus decisiones de vida. La guía honesta que necesitabas.",
     category: "Destinos",
     readTime: 5,
     publishedAt: "2026-11-28",
@@ -81,7 +81,7 @@ Los florianopolitanos la llaman *Ilha da Magia* — la Isla de la Magia — y no
 
 42 playas en 675 kilómetros cuadrados. No hay otra ciudad en Brasil que concentre tanta diversidad costera en tan poco espacio. Playas de agua mansa para familias, rompientes para surfistas serios, calas sin infraestructura a las que solo se llega caminando una hora por selva, playas de dunas donde puedes hacer sandboarding, playas en bahías abrigadas donde el agua llega a 26 grados en febrero.
 
-La clave está en saber cuál quieres, porque ir a Floripa y quedarse en la primera playa que encuentras es como ir a París y no salir del aeropuerto.
+La clave está en saber cuál quieres, porque ir a Florianópolis y quedarse en la primera playa que encuentras es como ir a París y no salir del aeropuerto.
 
 ## El vibe
 ![Lagoa da Conceição — el corazón social de la isla](${LOCAL.lagoaSection})
@@ -105,7 +105,7 @@ La respuesta correcta no es "en verano". La respuesta correcta es: **depende de 
 ## Lo que no te van a contar en las guías brillantes
 ![Ponte Hercílio Luz iluminada — el ícono de Florianópolis](${IMGS.hercilio})
 
-Floripa tiene sus contradicciones. Las mismas playas que son espectaculares en abril se convierten en pesadillas logísticas en enero. El sistema de buses es, para ponerlo gentilmente, una obra en progreso permanente: casi todas las líneas pasan por el terminal central, así que ir de una playa a otra en bus puede llevarte el doble del tiempo que a pie.
+Florianópolis tiene sus contradicciones. Las mismas playas que son espectaculares en abril se convierten en pesadillas logísticas en enero. El sistema de buses es, para ponerlo gentilmente, una obra en progreso permanente: casi todas las líneas pasan por el terminal central, así que ir de una playa a otra en bus puede llevarte el doble del tiempo que a pie.
 
 Los precios en temporada son reales. Un açaí de 500 gramos que cuesta R$15 en abril sube a R$35 en enero en la misma esquina. Las corrientes en las playas del este (Praia Mole, Joaquina) son peligrosas: son *playas de tombo*, donde la profundidad aumenta abruptamente cerca de la orilla.
 
@@ -113,7 +113,7 @@ Pero ninguna de esas cosas es una razón para no ir. Son razones para ir en el m
   },
   {
     slug: "10-rincones-de-floripa-sin-palabras",
-    title: "Los 10 rincones de Floripa que te van a dejar sin palabras",
+    title: "Los 10 rincones de Florianópolis que te van a dejar sin palabras",
     excerpt:
       "Desde una aldea azoriana con ostras a R$15 la docena hasta el puente colgante más grande de Brasil. Los spots concretos, sin filtros de brochure.",
     category: "Destinos",
@@ -127,7 +127,7 @@ Pero ninguna de esas cosas es una razón para no ir. Son razones para ir en el m
       IMGS.hercilio,
       IMGS.morro,
     ],
-    body: `# Los 10 rincones de Floripa que te van a dejar sin palabras
+    body: `# Los 10 rincones de Florianópolis que te van a dejar sin palabras
 
 Una isla con 42 playas tiene el problema opuesto al del resto del mundo: el problema no es encontrar algo para hacer, sino elegir qué dejar afuera. Esta es la lista que armamos — no de los lugares más instagrameados, sino de los que genuinamente justifican el vuelo.
 
@@ -147,7 +147,7 @@ Pero lo que hace a la Lagoa irreemplazable es una sola cosa: desde los embarcade
 
 Ubicado en el extremo sur de la isla, Ribeirão da Ilha produce más del 90% de las mejores ostras del país. La Rodovia Baldicero Filomeno tiene una fila de restaurantes donde las ostras vienen directamente de los cultivos en la bahía. El precio fuera de temporada: R$15–R$25 la docena.
 
-Además de la comida, es uno de los pocos lugares de Floripa donde todavía se puede ver la herencia azoriana intacta: casas coloniales del siglo XVIII, calles de adoquines, la **Igreja de Nossa Senhora da Lapa** (1806) construida con cal y aceite de ballena.
+Además de la comida, es uno de los pocos lugares de Florianópolis donde todavía se puede ver la herencia azoriana intacta: casas coloniales del siglo XVIII, calles de adoquines, la **Igreja de Nossa Senhora da Lapa** (1806) construida con cal y aceite de ballena.
 
 ---
 
@@ -163,7 +163,7 @@ No hay camino de acceso. No hay quioscos, no hay estacionamiento, no hay señal 
 ## 4. Forte de São José da Ponta Grossa — 1740 y contando
 ![Forte de São José da Ponta Grossa, Florianópolis — fortaleza colonial del siglo XVIII](${IMGS.forte})
 
-Construido por los portugueses en 1740, este fuerte tiene vistas directas sobre la Baía Norte. Dentro del complejo hay una capilla original, la casa del comandante restaurada, y —esto es lo que a nadie le parece real hasta que lo ve— una señora que enseña encaje de bolillos (*renda de bilro*) a la sombra de un cañón del siglo XVIII. Floripa es así.
+Construido por los portugueses en 1740, este fuerte tiene vistas directas sobre la Baía Norte. Dentro del complejo hay una capilla original, la casa del comandante restaurada, y —esto es lo que a nadie le parece real hasta que lo ve— una señora que enseña encaje de bolillos (*renda de bilro*) a la sombra de un cañón del siglo XVIII. Florianópolis es así.
 
 ---
 
@@ -209,7 +209,7 @@ Y el **Puente Hercílio Luz**: inaugurado en 1926, el puente colgante más largo
 ## 10. Morro da Cruz — La vista que lo resume todo
 ![Morro da Cruz, Florianópolis — mirador con vista de 360° sobre la isla](${IMGS.morro})
 
-A 235 metros sobre el nivel del mar, el Morro da Cruz es el mirador más alto de la isla. Desde arriba se ve el centro, los dos puentes, la Baía Norte, la Baía Sul, el continente, y si el día está claro, hasta las primeras dunas de la costa este. Es el lugar desde donde Floripa te muestra lo que es de una sola vez.`,
+A 235 metros sobre el nivel del mar, el Morro da Cruz es el mirador más alto de la isla. Desde arriba se ve el centro, los dos puentes, la Baía Norte, la Baía Sul, el continente, y si el día está claro, hasta las primeras dunas de la costa este. Es el lugar desde donde Florianópolis te muestra lo que es de una sola vez.`,
   },
   {
     slug: "guia-practica-primera-vez-florianopolis",
@@ -229,7 +229,7 @@ A 235 metros sobre el nivel del mar, el Morro da Cruz es el mirador más alto de
     ],
     body: `# Guía práctica para tu primera vez en Florianópolis
 
-Floripa es una de esas ciudades que se visita mejor cuando llegás sabiendo qué esperar. No porque sea complicada —no lo es— sino porque las decisiones que tomás antes de llegar (cuándo ir, dónde quedarte, si alquilás auto o no) determinan en gran medida si vas a tener una experiencia increíble o una de "bueno, no fue tan especial".
+Florianópolis es una de esas ciudades que se visita mejor cuando llegás sabiendo qué esperar. No porque sea complicada —no lo es— sino porque las decisiones que tomás antes de llegar (cuándo ir, dónde quedarte, si alquilás auto o no) determinan en gran medida si vas a tener una experiencia increíble o una de "bueno, no fue tan especial".
 
 ---
 
@@ -239,7 +239,7 @@ Floripa es una de esas ciudades que se visita mejor cuando llegás sabiendo qué
 
 La opción más directa: vuelo a Florianópolis desde Aeroparque (AEP) o Ezeiza (EZE). Duración aproximada: 2 horas 30 minutos. Aerolíneas Argentinas y LATAM operan esta ruta; JetSMART tiene opciones low-cost. Precios en temporada baja: desde USD 130 ida. En enero: puedes pagar USD 400–750 o más si compras tarde.
 
-**En bus**: Flecha Bus desde Retiro conecta con Floripa, con trasbordo en la frontera Paso de los Libres–Uruguaiana. Duración: 27-30 horas. Costo: USD 75–170. Los buses de larga distancia en el sur de Brasil son cómodos (asientos reclinables, wifi, aire). Es una opción real si tienes tiempo.
+**En bus**: Flecha Bus desde Retiro conecta con Florianópolis, con trasbordo en la frontera Paso de los Libres–Uruguaiana. Duración: 27-30 horas. Costo: USD 75–170. Los buses de larga distancia en el sur de Brasil son cómodos (asientos reclinables, wifi, aire). Es una opción real si tienes tiempo.
 
 ### Desde Santiago de Chile
 
@@ -302,7 +302,7 @@ Este es el punto donde mucha gente se frustra si no viene preparada.
   },
   {
     slug: "playas-de-floripa-cual-es-la-tuya",
-    title: "Las playas de Floripa: cuál es la tuya según cómo viajes",
+    title: "Las playas de Florianópolis: cuál es la tuya según cómo viajes",
     excerpt:
       "42 playas en una isla. Algunas para champagne y DJs, otras para caminar dos horas por la selva antes de ver a alguien. La guía para elegir la tuya sin equivocarte.",
     category: "Playas",
@@ -316,9 +316,9 @@ Este es el punto donde mucha gente se frustra si no viene preparada.
       IMGS.lagoinha,
       IMGS.armacao,
     ],
-    body: `# Las playas de Floripa: cuál es la tuya según cómo viajes
+    body: `# Las playas de Florianópolis: cuál es la tuya según cómo viajes
 
-42 playas. No es una metáfora ni un número redondeado — son 42 playas efectivas, con caracteres tan distintos entre sí que decir "voy a la playa en Floripa" sin especificar cuál es como decir "voy a comer en Buenos Aires" sin decir dónde.
+42 playas. No es una metáfora ni un número redondeado — son 42 playas efectivas, con caracteres tan distintos entre sí que decir "voy a la playa en Florianópolis" sin especificar cuál es como decir "voy a comer en Buenos Aires" sin decir dónde.
 
 La lógica sigue un mapa claro: el norte tiene bahías abrigadas con agua calmada, perfectas para familias. El este tiene el Atlántico abierto con olas reales y la escena social más activa. El sur tiene las playas más salvajes. El oeste da a la bahía interior, calmado y colonial.
 
@@ -329,7 +329,7 @@ La lógica sigue un mapa claro: el norte tiene bahías abrigadas con agua calmad
 
 Hagamos las cosas claras desde el principio: Jurerê Internacional no es una playa. Es un estilo de vida que usa el mar como decorado. Tiene **P12**, uno de los clubes de playa más grandes de Brasil, con piletas, DJs de la tarde a la madrugada, cabanas y un código de vestimenta implícito que todos entienden sin que nadie lo diga.
 
-**Para quién**: el que viene a Floripa a ver y a que lo vean, con billetera disponible.
+**Para quién**: el que viene a Florianópolis a ver y a que lo vean, con billetera disponible.
 
 **Contra real**: la playa tiene literalmente 2 metros de ancho en marea alta. La arena es el pretexto, no el producto.
 
@@ -338,18 +338,18 @@ Hagamos las cosas claras desde el principio: Jurerê Internacional no es una pla
 ## Si viajás a surfear (en serio): Joaquina y Praia Mole
 ![Praia da Joaquina, Florianópolis — olas de campeonato y dunas únicas](${IMGS.joaquina})
 
-**Joaquina** es la playa de surf institucional de Floripa. Sede de competencias de la WSL, 3 kilómetros de rompiente, olas de 1 a 3 metros en buenos swells. Las dunas a su costado tienen iluminación nocturna, así que si las olas están andando a las 7 de la tarde, seguís surfando.
+**Joaquina** es la playa de surf institucional de Florianópolis. Sede de competencias de la WSL, 3 kilómetros de rompiente, olas de 1 a 3 metros en buenos swells. Las dunas a su costado tienen iluminación nocturna, así que si las olas están andando a las 7 de la tarde, seguís surfando.
 
-**Praia Mole** es más corta y más hollow. Las corrientes son potentes — el Cuerpo de Bomberos la clasifica como la playa más peligrosa de Floripa para nadadores inexpertos. El surf es espectacular. No es una playa para turistas que quieren meterse al agua sin saber lo que hacen.
+**Praia Mole** es más corta y más hollow. Las corrientes son potentes — el Cuerpo de Bomberos la clasifica como la playa más peligrosa de Florianópolis para nadadores inexpertos. El surf es espectacular. No es una playa para turistas que quieren meterse al agua sin saber lo que hacen.
 
-Praia Mole tiene también la escena más intensa de Floripa después del agua: el sector derecho tiene bares con música hasta tarde, el sector izquierdo es el punto de encuentro LGBT más visible de la isla.
+Praia Mole tiene también la escena más intensa de Florianópolis después del agua: el sector derecho tiene bares con música hasta tarde, el sector izquierdo es el punto de encuentro LGBT más visible de la isla.
 
 ---
 
 ## Si viajás en familia con chicos: Canasvieiras o Ingleses
 ![Canasvieiras, Florianópolis — aguas calmadas perfectas para familias](${IMGS.canasvieiras})
 
-El norte de la isla tiene lo que las familias necesitan: agua calmada, profundidad gradual, infraestructura completa. **Canasvieiras** es el polo histórico del turismo argentino en Floripa. El agua llega a 26°C en febrero, es transparente y queda de rodillas a 50 metros de la orilla.
+El norte de la isla tiene lo que las familias necesitan: agua calmada, profundidad gradual, infraestructura completa. **Canasvieiras** es el polo histórico del turismo argentino en Florianópolis. El agua llega a 26°C en febrero, es transparente y queda de rodillas a 50 metros de la orilla.
 
 **Ingleses** es más grande, más barata y ligeramente menos saturada. El extremo norte tiene algo de surf los días de viento, que da a los adolescentes algo que hacer.
 
@@ -367,7 +367,7 @@ El norte de la isla tiene lo que las familias necesitan: agua calmada, profundid
 ## Si viajás a conquistar el lugar más difícil: Lagoinha do Leste
 ![Lagoinha do Leste, Florianópolis — la playa más remota de la isla, solo accesible a pie](${IMGS.lagoinha})
 
-La promesa: la playa más bonita de Floripa, sin discusión para la mayoría de los que la conocen.
+La promesa: la playa más bonita de Florianópolis, sin discusión para la mayoría de los que la conocen.
 
 La condición: hay que ganársela. Dos horas de trekking desde Pântano do Sul o Matadeiro, por selva, con subidas. Del otro lado: una playa pequeña con agua verde intensa, sin kioscos, sin infraestructura, sin señal.
 
@@ -692,7 +692,7 @@ Si es tu primera vez y quieres equilibrio, la **Lagoa da Conceição** es la mej
 
 ## Qué no te puedes perder
 
-- Atardecer en la **Lagoa da Conceição** y ostras en **Santo Antônio de Lisboa** (Floripa produce la mayoría de las ostras de Brasil).
+- Atardecer en la **Lagoa da Conceição** y ostras en **Santo Antônio de Lisboa** (Florianópolis produce la mayoría de las ostras de Brasil).
 - Sandboard en las **dunas de la Joaquina**.
 - Pastel de camarón en el **Mercado Público** del centro histórico.
 - Si tienes energía, la trilha a **Lagoinha do Leste**, una de las playas más lindas del país.
@@ -719,7 +719,7 @@ Arma tu itinerario día a día, con presupuesto en tu moneda, en el planificador
 
 ## Los cuatro grandes gastos
 
-1. **Alojamiento.** Es el mayor gasto. En destinos consolidados (Río, Florianópolis, Maragogi) una posada cómoda ronda R$250–500 por noche; en temporada alta puede duplicarse.
+1. **Alojamiento.** Es el mayor gasto. En destinos consolidados (Río de Janeiro, Florianópolis, Maragogi) una posada cómoda ronda R$250–500 por noche; en temporada alta puede duplicarse.
 2. **Alimentación.** Comer bien en Brasil es accesible: los restaurantes "por kilo" al mediodía permiten comer completo por R$35–60. Reserva lo caro para las cenas especiales.
 3. **Transporte.** Vuelos internos, traslados aeropuerto-playa y los desplazamientos entre playas. En islas y pueblos sin auto, suma barcos, buggys y barco-taxis.
 4. **Paseos y actividades.** El rubro que más se subestima: catamaranes, buceo, parques y entradas. Un solo paseo estrella puede costar R$150–400 por persona.

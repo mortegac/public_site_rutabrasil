@@ -7,37 +7,47 @@ export const RIO_POSTS_2: BlogPost[] = [
   {
     ...base,
     slug: "playas-secretas-de-rio-de-janeiro",
-    title: "Playas secretas de Río: 5 rincones lejos de la multitud",
+    title: "Playas secretas de Río de Janeiro: 5 rincones lejos de la multitud",
     excerpt:
       "Prainha, Secreto, Joatinga, Grumari y Perigoso: cómo llegar a cada una, qué riesgos tiene y qué cambia en el verano 2027.",
     category: "Playas",
     readTime: 4,
     heroImage: `${IMG}/grumari.jpg`,
-    body: `# Playas secretas de Río
+    body: `# Playas secretas de Río de Janeiro
 
 Más allá de Copacabana e Ipanema hay playas rodeadas de selva. La selección es de [@visitrio](https://www.instagram.com/p/Dgs3abRlG70/); los accesos y advertencias los revisamos en diciembre de 2026.
 
 **Este verano:** los fines de semana, de 7 h a 21 h, hay [controles de acceso y revisión de bolsos en las playas](https://ncnews.com.br/2026/12/11/rio-tera-revistas-nas-praias-para-barrar-armas-drogas-e-caixas-de-som-no-verao/), y no se permiten parlantes. En Prainha y Grumari se limita la cantidad de autos.
 
 ## Prainha
+[Ver en Google Maps](https://www.google.com/maps/search/?api=1&query=Prainha%2C+Recreio+dos+Bandeirantes%2C+Rio+de+Janeiro)
+
 ![Prainha, entre cerros y mar](${IMG}/prainha.jpg)
 
 Selva de un lado, mar azul del otro y muy buenas olas para surf. Se llega en auto, taxi o aplicación. Los cupos de estacionamiento son pocos: ve temprano.
 
 ## Praia do Secreto
+[Ver en Google Maps](https://www.google.com/maps/search/?api=1&query=Praia+do+Secreto%2C+Recreio+dos+Bandeirantes%2C+Rio+de+Janeiro)
+
 Una piscina natural entre rocas, con poca arena, entre Macumba y Prainha. Se baja a pie por un sendero corto y empinado. Solo vale con marea baja y **con mar agitado es peligrosa**. [Cómo llegar](https://www.fuiserviajante.com/rio-de-janeiro/praia-do-secreto/index.html).
 
 ## Joatinga
+[Ver en Google Maps](https://www.google.com/maps/search/?api=1&query=Praia+da+Joatinga%2C+Rio+de+Janeiro)
+
 ![Praia da Joatinga](${IMG}/joatinga.jpg)
 
 Pequeña, entre São Conrado y Barra. Se entra gratis por un condominio desde la Estrada do Joá: lleva documento, porque la portería puede frenar el ingreso en días llenos. La marea alta cubre la arena. [Guía de acceso](https://planrio.com/joatinga-beach-guide).
 
 ## Grumari
+[Ver en Google Maps](https://www.google.com/maps/search/?api=1&query=Praia+de+Grumari%2C+Rio+de+Janeiro)
+
 ![Praia de Grumari](${IMG}/grumari.jpg)
 
 Sin edificios cerca, solo selva y montaña, con una franja de arena amplia. Igual que Prainha, conviene llegar temprano.
 
 ## Praia do Perigoso
+[Ver en Google Maps](https://www.google.com/maps/search/?api=1&query=Praia+do+Perigoso%2C+Barra+de+Guaratiba%2C+Rio+de+Janeiro)
+
 ![Praia do Perigoso vista desde el sendero](${IMG}/perigoso.jpg)
 
 En Barra de Guaratiba. Solo se llega por sendero (cerca de 1 hora, de dificultad media y con mucho sol) o en bote. No hay servicios: lleva agua, ve temprano y en grupo. [Detalle del sendero](https://www.vamostrilhar.com.br/aventuras/roteiro-da-trilha-da-pedra-da-tartaruga-e-praia-do-perigoso-guaratiba-rj/).\n\n---\n\n**Créditos de las fotos:** [Prainha](https://commons.wikimedia.org/wiki/File:Prainha.BarradaTijuca.JPG) de Freundzehn (dominio público); [Joatinga](https://commons.wikimedia.org/wiki/File:Praia_da_Joatinga_%283540816388%29.jpg) de Rodrigo Soldon ([CC BY 2.0](https://creativecommons.org/licenses/by/2.0)); [Grumari](https://commons.wikimedia.org/wiki/File:Praia_de_Grumari_by_Diego_Baravelli_01.jpg) de Diego Baravelli ([CC BY-SA 4.0](https://creativecommons.org/licenses/by-sa/4.0)); [Perigoso](https://commons.wikimedia.org/wiki/File:Praia_do_Perigoso_-_Rio.jpg) de VinnyWiki ([CC BY-SA 4.0](https://creativecommons.org/licenses/by-sa/4.0)).`,
@@ -47,11 +57,11 @@ En Barra de Guaratiba. Solo se llega por sendero (cerca de 1 hora, de dificultad
     slug: "restaurantes-con-vista-en-rio-de-janeiro",
     title: "13 restaurantes con vista en Río de Janeiro",
     excerpt:
-      "Rooftops, mesas frente a la bahía de Guanabara y clásicos de barrio: trece lugares para comer mirando Río, ordenados por zona.",
+      "Rooftops, mesas frente a la bahía de Guanabara y clásicos de barrio: trece lugares para comer mirando Río de Janeiro, ordenados por zona.",
     category: "Guías",
     readTime: 4,
     heroImage: `${IMG}/urca.jpg`,
-    body: `# Restaurantes con vista en Río
+    body: `# Restaurantes con vista en Río de Janeiro
 
 La selección es de [@rjgourmet](https://www.instagram.com/p/Dg0Bmj_lcWd/), con texto de @maygasparini. En diciembre de 2026 no encontramos señales de cierre de ninguno, pero reserva y confirma horarios antes de ir.
 
@@ -89,7 +99,7 @@ La selección es de [@rjgourmet](https://www.instagram.com/p/Dg0Bmj_lcWd/), con 
     heroImage: "/images/rio/pedra.jpg",
     body: `# Pedra do Sal con seguridad
 
-La Pedra do Sal es uno de los sambas callejeros más queridos de Río. Las recomendaciones base son de [@rioparachilenos.oficial](https://www.instagram.com/p/Dgp7NIulVNs/); los antecedentes los revisamos en prensa.
+La Pedra do Sal es uno de los sambas callejeros más queridos de Río de Janeiro. Las recomendaciones base son de [@rioparachilenos.oficial](https://www.instagram.com/p/Dgp7NIulVNs/); los antecedentes los revisamos en prensa.
 
 ## Antes de decidir
 El entorno es riesgoso. En octubre de 2026 [murió un turista mexicano tras un asalto en la zona](https://www.tribunadosertao.com.br/rj-em-foco/2026/10/02/989224-turista-mexicano-morto-na-pedra-do-sal-apos-assalto-passava-ferias-pela-primeira-vez-no-rio-com-primo-e-amigo), de madrugada, y en mayo [asaltaron a seis extranjeros al salir](https://www.acessa.com/noticias/2026/05/325998-quatro-turistas-americanos-e-dois-russos-sao-assaltados-apos-sairem-da-pedra-do-sal-no-rio.html).
@@ -116,13 +126,13 @@ La entrada es gratuita: es un espacio público. No pagues por supuestas áreas V
   {
     ...base,
     slug: "5-planes-de-una-manana-en-rio-de-janeiro",
-    title: "Río en una mañana: 5 lugares que se sienten como un viaje",
+    title: "Río de Janeiro en una mañana: 5 lugares que se sienten como un viaje",
     excerpt:
       "Parque Lage, café en el Forte, Praia Vermelha, Largo do Boticário y Mirante Dona Marta: elige uno y llega temprano.",
     category: "Destinos",
     readTime: 3,
     heroImage: `${IMG}/marta.jpg`,
-    body: `# Cinco planes para una mañana en Río
+    body: `# Cinco planes para una mañana en Río de Janeiro
 
 No necesitas un día entero para cambiar de ritmo. La idea es de [@passeio_carioca_](https://www.instagram.com/p/Dg3fn53mLrM/): elige **un solo lugar por mañana** y llega temprano.
 
@@ -150,15 +160,15 @@ Gratis, de 8 h a 17 h, con una de las mejores vistas del Pan de Azúcar ([Parque
   {
     ...base,
     slug: "compras-baratas-en-rio-saara-uruguaiana",
-    title: "Compras baratas en Río: guía del Saara y Uruguaiana",
+    title: "Compras baratas en Río de Janeiro: guía del Saara y Uruguaiana",
     excerpt:
-      "Souvenirs, camisetas, bolsos y regalos a buen precio en el Centro de Río: cómo llegar, cuándo ir y diez tiendas para empezar.",
+      "Souvenirs, camisetas, bolsos y regalos a buen precio en el Centro de Río de Janeiro: cómo llegar, cuándo ir y diez tiendas para empezar.",
     category: "Tips",
     readTime: 3,
     heroImage: `${IMG}/saara.jpg`,
     body: `# Compras en el Saara
 
-Alrededor de Uruguaiana está el gran polo de comercio popular del Centro de Río, conocido como Saara. La lista de tiendas es de [@matheustarzan](https://www.instagram.com/reel/DgXzpPvgsUN/).
+Alrededor de Uruguaiana está el gran polo de comercio popular del Centro de Río de Janeiro, conocido como Saara. La lista de tiendas es de [@matheustarzan](https://www.instagram.com/reel/DgXzpPvgsUN/).
 
 ## Cómo llegar y cuándo
 ![Calle comercial del Saara](${IMG}/saara.jpg)

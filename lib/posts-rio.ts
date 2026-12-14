@@ -15,7 +15,7 @@ export const RIO_POSTS: BlogPost[] = [
     galleryImages: [],
     body: `# Qué hacer en Río de Janeiro
 
-No todos los clásicos de Río pesan lo mismo cuando tienes pocos días. Las notas de esta guía son las que dio la viajera **@cammycarassai** en [su publicación de Instagram](https://www.instagram.com/p/DgfVjPylVU-/); los datos prácticos los revisamos en diciembre de 2026. Precios y horarios cambian, así que confírmalos en el enlace oficial antes de ir.
+No todos los clásicos de Río de Janeiro pesan lo mismo cuando tienes pocos días. Las notas de esta guía son las que dio la viajera **@cammycarassai** en [su publicación de Instagram](https://www.instagram.com/p/DgfVjPylVU-/); los datos prácticos los revisamos en diciembre de 2026. Precios y horarios cambian, así que confírmalos en el enlace oficial antes de ir.
 
 | Plan | Nota | Entrada aproximada |
 |------|------|--------------------|
@@ -90,7 +90,7 @@ Si prefieres moverte, mira las [rutas en bicicleta o trotando](/blog/rio-de-jane
     galleryImages: [],
     body: `# Río de Janeiro en bicicleta o trotando
 
-Río se recorre muy bien sobre dos ruedas o corriendo. Las cinco rutas de esta guía parten de [esta publicación de @mambawater](https://www.instagram.com/p/Dga6DApGqsR/); los mapas son nuestros, trazados sobre OpenStreetMap, y son orientativos: úsalos para ubicarte, no como navegación.
+Río de Janeiro se recorre muy bien sobre dos ruedas o corriendo. Las cinco rutas de esta guía parten de [esta publicación de @mambawater](https://www.instagram.com/p/Dga6DApGqsR/); los mapas son nuestros, trazados sobre OpenStreetMap, y son orientativos: úsalos para ubicarte, no como navegación.
 
 | Ruta | En bici | Trotando | Dificultad |
 |------|---------|----------|------------|
@@ -133,7 +133,7 @@ Al otro lado de la bahía: Charitas, São Francisco, Icaraí y el Museo de Arte 
 - **Calor:** en verano sal temprano y lleva agua.
 - **Seguridad:** evita horarios solitarios y no lleves objetos de valor a la vista.
 
-Combínalo con [7 planes en Río y si valen la pena](/blog/que-hacer-en-rio-de-janeiro-vale-la-pena) y, camino a Paraty, con la [Ilha das Couves](/blog/ilha-das-couves-ubatuba-desde-paraty-y-rio).
+Combínalo con [7 planes en Río de Janeiro y si valen la pena](/blog/que-hacer-en-rio-de-janeiro-vale-la-pena) y, camino a Paraty, con la [Ilha das Couves](/blog/ilha-das-couves-ubatuba-desde-paraty-y-rio).
 
 ---
 
@@ -143,7 +143,7 @@ Combínalo con [7 planes en Río y si valen la pena](/blog/que-hacer-en-rio-de-j
     slug: "ilha-das-couves-ubatuba-desde-paraty-y-rio",
     title: "Ilha das Couves: la escapada de agua cristalina cerca de Paraty",
     excerpt:
-      "Una isla pequeña de Ubatuba a la que solo se llega en barco: cómo ir desde Paraty o Río, cupos, turnos, precios y las reglas que cambian en enero de 2027.",
+      "Una isla pequeña de Ubatuba a la que solo se llega en barco: cómo ir desde Paraty o Río de Janeiro, cupos, turnos, precios y las reglas que cambian en enero de 2027.",
     category: "Playas",
     readTime: 4,
     publishedAt: "2026-12-14",
@@ -176,7 +176,7 @@ Un quiosco-restaurante con baño y un sendero de unos 5 minutos a la Praia de Fo
 Enero es el mes más lluvioso; junio y agosto, los más secos y con el mar normalmente más tranquilo ([climatología de Ubatuba](https://www.climatempo.com.br/climatologia/570/ubatuba-br)). Revisa el pronóstico antes de salir.
 
 ## Arma el viaje
-Si vienes desde Río, aprovecha estos [7 planes en la ciudad](/blog/que-hacer-en-rio-de-janeiro-vale-la-pena) y las [rutas en bicicleta o trotando](/blog/rio-de-janeiro-en-bicicleta-o-trotando) antes de bajar hacia Paraty.
+Si vienes desde Río de Janeiro, aprovecha estos [7 planes en la ciudad](/blog/que-hacer-en-rio-de-janeiro-vale-la-pena) y las [rutas en bicicleta o trotando](/blog/rio-de-janeiro-en-bicicleta-o-trotando) antes de bajar hacia Paraty.
 
 ---
 
