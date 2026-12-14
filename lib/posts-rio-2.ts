@@ -261,4 +261,138 @@ El sendero empieza en Vidigal y termina en un mirador sobre Leblon e Ipanema. Mu
 
 **Créditos de las fotos:** [Vidigal y Dois Irmãos](https://commons.wikimedia.org/wiki/File:1_leblon_aerial_2014.jpg) de Chensiyuan ([CC BY-SA 4.0](https://creativecommons.org/licenses/by-sa/4.0)); [Casas de Vidigal](https://commons.wikimedia.org/wiki/File:2019_Vidigal_Favela.jpg) de PLBechly ([CC BY-SA 4.0](https://creativecommons.org/licenses/by-sa/4.0)).`,
   },
+  {
+    ...base,
+    slug: "museos-en-rio-de-janeiro-fuera-de-lo-obvio",
+    title: "Museos en Río de Janeiro: 5 para salir de lo obvio",
+    excerpt:
+      "Carmen Miranda, bomberos, dos casas museo en Niterói y una en Cantagalo: direcciones, horarios y lo que conviene confirmar antes de ir.",
+    category: "Guías",
+    readTime: 3,
+    heroImage: `${IMG}/carmen.jpg`,
+    body: `# Cinco museos para salir de lo obvio
+
+Río de Janeiro es también el nombre del estado, y sus museos van mucho más allá del [Museu do Amanhã](/blog/que-hacer-en-rio-de-janeiro-vale-la-pena). Esta selección es del [Gobierno del Estado (@govrj)](https://www.instagram.com/p/Dgm6eVTEce2/). Antes de armar la ruta, ten en cuenta que **solo dos están en la ciudad de Río de Janeiro**, dos están en Niterói, al otro lado de la bahía, y uno en Cantagalo, en el interior del estado.
+
+Horarios y entradas consultados el 14 de diciembre de 2026. No encontramos el calendario de fin de año de ninguno: confirma antes de ir, sobre todo entre el 24 de diciembre y el 2 de enero.
+
+## En la ciudad de Río de Janeiro
+
+### Museu Carmen Miranda
+[Ver en Google Maps](https://www.google.com/maps/search/?api=1&query=Museu+Carmen+Miranda%2C+Flamengo%2C+Rio+de+Janeiro)
+
+![Trajes y fotografías en el Museu Carmen Miranda, en una foto de 2018](${IMG}/carmen.jpg)
+
+Figurines, accesorios, fotografías, discos y objetos personales de la artista que llevó la cultura brasileña al mundo.
+
+- **Dirección:** Avenida Rui Barbosa, s/n, en el Aterro do Flamengo.
+- **Horario:** miércoles a viernes, de 11 h a 17 h; sábados, domingos y feriados, de 12 h a 17 h. Una [nota oficial de 2023](https://cultura.rj.gov.br/museu-carmen-miranda-reabre-no-rio-nesta-sexta-feira/) incluía también el martes; la publicación reciente del Gobierno ya no.
+- **Entrada:** gratuita.
+
+### Museu Histórico do Corpo de Bombeiros
+[Ver en Google Maps](https://www.google.com/maps/search/?api=1&query=Pra%C3%A7a+da+Rep%C3%BAblica%2C+45%2C+Centro%2C+Rio+de+Janeiro)
+
+![Cuartel central de Bomberos en la Praça da República](${IMG}/bombeiros.jpg)
+
+Equipos contra incendios, carros tirados por animales, uniformes, fotos y documentos del cuerpo de bomberos más antiguo de Brasil, creado en 1856.
+
+- **Dirección:** Praça da República, 45, Centro.
+- **Horario:** martes a sábado, de 9 h a 16 h; cierra los feriados ([sitio oficial](https://www.cbmerj.rj.gov.br/?p=1251)). La página no indica cobro.
+- **Antes de ir:** en la entrada te identifican y te dan una credencial, así que lleva documento. No se admite gente sin camiseta ni en traje de baño. No hay estacionamiento.
+- **Visitas guiadas:** se reservan antes, de martes a jueves, escribiendo a chcultural@cbmerj.rj.gov.br.
+
+## En Niterói
+
+Los dos museos están en el barrio de Ingá, así que puedes verlos la misma tarde. Desde el Centro de Río de Janeiro se puede cruzar en barca desde la [Praça XV](https://www.google.com/maps/search/?api=1&query=Esta%C3%A7%C3%A3o+das+Barcas+Pra%C3%A7a+XV%2C+Rio+de+Janeiro) hasta la [Praça Arariboia](https://www.google.com/maps/search/?api=1&query=Pra%C3%A7a+Arariboia%2C+Niter%C3%B3i) y seguir en auto de aplicación.
+
+### Museu do Ingá
+[Ver en Google Maps](https://www.google.com/maps/search/?api=1&query=Museu+do+Ing%C3%A1%2C+Rua+Presidente+Pedreira%2C+78%2C+Niter%C3%B3i)
+
+![Salón Dorado del Museu do Ingá](${IMG}/inga.jpg)
+
+Historia política, social y cultural del estado, obras de arte y una arquitectura que merece la visita.
+
+- **Dirección:** Rua Presidente Pedreira, 78.
+- **Horario:** miércoles a domingo, de 12 h a 17 h ([registro nacional de museos](https://visite.museus.gov.br/instituicoes/museu-de-historia-e-artes-do-estado-do-rio-de-janeiro-museu-do-inga-2/)). Vimos una referencia oficial que llega solo hasta el sábado: si vas un domingo, confírmalo.
+- **Entrada:** gratuita.
+
+### Museu Antônio Parreiras
+[Ver en Google Maps](https://www.google.com/maps/search/?api=1&query=Museu+Ant%C3%B4nio+Parreiras%2C+Rua+Tiradentes%2C+47%2C+Niter%C3%B3i)
+
+![Fachada del Museu Antônio Parreiras](${IMG}/parreiras.jpg)
+
+La antigua casa y taller del pintor, con cuadros, estudios, documentos y objetos personales. En noviembre de 2026 [reabrió el taller restaurado](https://cidadedeniteroi.com/agenda/museu-historico-de-niteroi-conclui-restauracao-e-abre-novo-espaco-ao-publico/) con una nueva exposición.
+
+- **Dirección:** Rua Tiradentes, 47.
+- **Horario:** miércoles a domingo, de 12 h a 17 h.
+- **Entrada:** gratuita.
+
+## En el interior del estado
+
+### Casa de Cultura Euclides da Cunha
+[Ver en Google Maps](https://www.google.com/maps/search/?api=1&query=Casa+de+Euclides+da+Cunha%2C+Rua+Maria+Zulmira+Torres%2C+Cantagalo%2C+RJ)
+
+Dedicada al escritor y periodista autor de *Os Sertões*. Está en Cantagalo, lejos de la capital: solo tiene sentido si tu ruta pasa por esa zona.
+
+- **Dirección:** Rua Maria Zulmira Torres, s/n, São Vicente de Paulo, Cantagalo.
+- **Horario:** martes a viernes, de 9 h a 21 h. El sábado abre a las 9 h, pero el cierre no coincide entre fuentes: 18 h según el Gobierno y 16 h según el [registro nacional de museos](https://visite.museus.gov.br/instituicoes/casa-de-euclides-da-cunha/). Llega antes de las 16 h.
+
+---
+
+**Créditos de las fotos:** [Museu Carmen Miranda](https://commons.wikimedia.org/wiki/File:Museu_Carmen_Miranda.jpg) de la Secretaria de Cultura, Governo do Rio de Janeiro ([CC BY 2.0 BR](https://creativecommons.org/licenses/by/2.0/br/)); [Cuartel de Bomberos](https://commons.wikimedia.org/wiki/File:Quartel_do_Comando_Geral_do_Corpo_de_Bombeiros_-_CBMERJ.jpg) de Halley Pacheco de Oliveira ([CC BY-SA 3.0](https://creativecommons.org/licenses/by-sa/3.0)); [Museu do Ingá](https://commons.wikimedia.org/wiki/File:Sal%C3%A3o_Dourado,_Museu_do_Ing%C3%A1.jpg) de Solon26125 ([CC BY-SA 4.0](https://creativecommons.org/licenses/by-sa/4.0)); [Museu Antônio Parreiras](https://commons.wikimedia.org/wiki/File:Museu_Ant%C3%B4nio_Parreiras,_Niter%C3%B3i._Fachada._02.jpg) de Marcilio.carmo ([CC BY-SA 4.0](https://creativecommons.org/licenses/by-sa/4.0)).`,
+  },
+  {
+    ...base,
+    slug: "ano-nuevo-en-rio-de-janeiro-2027",
+    title: "Año Nuevo en Río de Janeiro 2027: fiesta en Copacabana",
+    excerpt:
+      "Artistas y fuegos ya anunciados para el 31 de diciembre, lo que aún falta por confirmar y cómo organizar tu noche.",
+    category: "Guías",
+    readTime: 3,
+    heroImage: `${IMG}/fogos.jpg`,
+    body: `# Año Nuevo en Río de Janeiro 2027
+
+La noche del 31 de diciembre, Copacabana reúne una multitud frente al mar para ver los fuegos artificiales y los conciertos gratuitos. Esta guía es para la **virada de 2026 a 2027**, con datos consultados el 14 de diciembre de 2026.
+
+La idea parte de un [reel de Turismo Gay RJ](https://www.instagram.com/reel/Dg5xskwyXEl/), que muestra el montaje en la arena y ofrece un grupo para quienes viajan solos, con reserva por mensaje o en [su sitio](https://www.turismogayrj.com/). Es un servicio comercial de terceros que no hemos evaluado. La fiesta es pública y puedes vivirla por tu cuenta.
+
+![Fuegos artificiales en Copacabana, Año Nuevo 2013](${IMG}/reveillon-fogos.jpg)
+
+## Lo que ya está anunciado
+La fuente es la [programación oficial de Riotur](https://riotur.rio/editorial/rio-reveillon-2027-programacao/), publicada el 19 de noviembre. Puede cambiar.
+
+- **26 de diciembre:** concierto gratuito de Zeca Pagodinho, Alcione y Jorge Aragão en el Palco Rio.
+- **31 de diciembre, Palco Rio (desde las 18 h):** DJ JP, Djavan, Simone Mendes, Xande de Pilares con Revelação, Pedro Sampaio, Unidos do Viradouro y un invitado sorpresa.
+- **31 de diciembre, segundo escenario:** Monobloco con la Orquestra Petrobras Sinfônica, Gilsons, BK, Yan y Beija-Flor.
+- **Palco Leme:** música gospel, con artistas por confirmar.
+- **Medianoche:** 12 minutos de fuegos lanzados desde 19 balsas, además de un show de drones inspirado en Harry Potter.
+
+El Palco Rio se instala frente al Copacabana Palace: [Ver en Google Maps](https://www.google.com/maps/search/?api=1&query=Copacabana+Palace%2C+Avenida+Atl%C3%A2ntica%2C+1702%2C+Rio+de+Janeiro)
+
+## Lo que todavía no está anunciado
+No encontramos, para este año:
+
+- El horario de cada artista.
+- El esquema especial del metrô, su precio y la venta de pasajes.
+- Los cortes de calles, buses y taxis.
+- Los controles de acceso y los objetos prohibidos para esa noche.
+
+Revisa las novedades en [Riotur](https://riotur.rio/) y [MetrôRio](https://www.metrorio.com.br/).
+
+## Cómo organizarte
+En la virada anterior, el metrô [solo admitía pasajes especiales con horario](https://www.tribunadosertao.com.br/rj-em-foco/2025/12/31/838411-confira-os-horarios-e-regras-do-metro-para-o-reveillon-em-copacabana) desde las 19 h, y Copacabana se cerró al tráfico. Tómalo como referencia, no como regla para este año.
+
+- **Alojamiento:** si puedes dormir a distancia caminable, te ahorras el regreso más difícil.
+- **Llegada:** ve temprano. El año pasado se recomendó la estación [Siqueira Campos](https://www.google.com/maps/search/?api=1&query=Esta%C3%A7%C3%A3o+Siqueira+Campos%2C+Copacabana%2C+Rio+de+Janeiro).
+- **Dónde pararte:** fuera del frente de los escenarios hay menos apretujones y los fuegos se ven a lo largo de la [playa de Copacabana](https://www.google.com/maps/search/?api=1&query=Praia+de+Copacabana%2C+Rio+de+Janeiro) y desde el [Leme](https://www.google.com/maps/search/?api=1&query=Praia+do+Leme%2C+Rio+de+Janeiro).
+- **Qué llevar:** ropa fresca, poco dinero, una copia del documento y el teléfono guardado. Evita joyas y mochilas grandes.
+- **En grupo:** acuerda un punto de encuentro, porque la señal del celular puede fallar.
+
+## La tradición
+Mucha gente viste de blanco, para pedir paz, y salta siete olas después de la medianoche. Si entras al agua, no pases de la orilla: es de noche y hay mucha gente.
+
+---
+
+**Créditos de las fotos:** [Fuegos en Copacabana](https://commons.wikimedia.org/wiki/File:Fireworks_%288333336004%29.jpg) y [portada](https://commons.wikimedia.org/wiki/File:Feliz_2013_%288332275903%29.jpg) de Leandro Neumann Ciuffo ([CC BY 2.0](https://creativecommons.org/licenses/by/2.0)), Año Nuevo 2013.`,
+  },
 ];
