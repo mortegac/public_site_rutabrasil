@@ -2,6 +2,7 @@ import type { MetadataRoute } from "next";
 import { ALL_DESTINATIONS } from "@/lib/destinations";
 import { BLOG_POSTS } from "@/lib/posts";
 import { SITE_URL } from "@/lib/site";
+import { LEGAL_LINKS } from "@/lib/legal-links";
 
 const BASE = SITE_URL;
 
@@ -51,6 +52,7 @@ export default function sitemap(): MetadataRoute.Sitemap {
       changeFrequency: "monthly",
       priority: 0.6,
     },
+    ...LEGAL_LINKS.map((l) => ({ url: `${BASE}${l.href}`, changeFrequency: "yearly" as const, priority: 0.2 })),
     ...destinations,
     ...blogPosts,
   ];
