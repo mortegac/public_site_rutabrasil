@@ -1,5 +1,5 @@
 import Link from "next/link";
-import Plans from "@/components/partners/Plans";
+import Tabs from "@/components/partners/Tabs";
 import SignupForm from "@/components/partners/SignupForm";
 import { BUSINESS_STEPS } from "@/components/partners/content";
 import { CardGrid, Journey, Section, Shell, pageMetadata, primaryCta, secondaryCta } from "@/components/partners/ui";
@@ -38,27 +38,32 @@ export default function BusinessPage() {
         </>
       }
     >
-      <Section id="rubros" title="Elige tu rubro">
-        <CardGridLinks />
-      </Section>
-
-      <Section id="beneficios" title="Lo que estamos preparando" lead="Funciones previstas; todavía no están disponibles.">
-        <CardGrid
-          items={[
-            { title: "Perfil comercial en español", text: "Tus servicios explicados en el idioma del viajero, con contacto por WhatsApp." },
-            { title: "Presencia en RutaPlanner", text: "Sugerencias según ciudad, fechas, presupuesto e intereses, con los patrocinios identificados." },
-            { title: "Ofertas y promociones", text: "Gestión de tus servicios y promociones segmentadas." },
-            { title: "Resultados de tu perfil", text: "Estadísticas comerciales para decidir qué mejorar." },
+      <Section id="programa" title="Tu negocio en RutaBusiness">
+        <Tabs
+          label="Información del programa"
+          tabs={[
+            { id: "rubros", label: "Elige tu rubro", content: <CardGridLinks /> },
+            {
+              id: "beneficios",
+              label: "Lo que estamos preparando",
+              lead: "Funciones previstas; todavía no están disponibles.",
+              content: (
+                <CardGrid
+                  items={[
+                    { title: "Perfil comercial en español", text: "Tus servicios explicados en el idioma del viajero, con contacto por WhatsApp." },
+                    { title: "Presencia en RutaPlanner", text: "Sugerencias según ciudad, fechas, presupuesto e intereses, con los patrocinios identificados." },
+                    { title: "Ofertas y promociones", text: "Gestión de tus servicios y promociones segmentadas." },
+                    { title: "Resultados de tu perfil", text: "Estadísticas comerciales para decidir qué mejorar." },
+                  ]}
+                />
+              ),
+            },
           ]}
         />
       </Section>
 
       <Section id="recorrido" title="El recorrido de tu negocio">
         <Journey tone="brand" steps={BUSINESS_STEPS} />
-      </Section>
-
-      <Section id="planes" title="Planes propuestos">
-        <Plans />
       </Section>
 
       <Section id="solicitud" title="Registra tu negocio" lead="Envía tus datos para que revisemos la solicitud manualmente.">
