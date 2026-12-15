@@ -5,6 +5,13 @@ const nextConfig: NextConfig = {
     // ponytail: /planner serves the standalone static prototype; port to React when it needs app integration
     return [{ source: "/planner", destination: "/planner.html" }];
   },
+  async redirects() {
+    // Enlaces antiguos del aviso de privacidad (nombre mal escrito y el que usaba la PWA).
+    return [
+      { source: "/aviso-de-privacidade", destination: "/aviso-de-privacidad", permanent: true },
+      { source: "/privacidad", destination: "/aviso-de-privacidad", permanent: true },
+    ];
+  },
   cacheComponents: true,
   partialPrefetching: true,
   turbopack: {

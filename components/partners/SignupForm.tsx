@@ -236,7 +236,7 @@ export default function SignupForm({ kind, defaultType }: { kind: SignupKind; de
           />
           <span>
             Acepto el{" "}
-            <Link href="/aviso-de-privacidade" target="_blank" className="font-bold underline">aviso de privacidad</Link>{" "}
+            <Link href="/aviso-de-privacidad" target="_blank" className="font-bold underline">aviso de privacidad</Link>{" "}
             y los{" "}
             <Link href="/terminos-de-uso" target="_blank" className="font-bold underline">términos de uso</Link>.
           </span>

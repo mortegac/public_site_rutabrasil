@@ -5,7 +5,7 @@ import LegalPage from "@/components/legal/LegalPage";
 export const metadata: Metadata = {
   title: "Aviso de privacidad",
   description: "Qué datos recoge rutabrasil.co, para qué los usa y cómo pedir que se corrijan o eliminen.",
-  alternates: { canonical: "/aviso-de-privacidade" },
+  alternates: { canonical: "/aviso-de-privacidad" },
 };
 
 export default function Page() {

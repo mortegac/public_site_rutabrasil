@@ -25,7 +25,7 @@ export default function Page() {
       <h2>Responsabilidad</h2>
       <p>Hasta donde lo permita la ley, no respondemos por pérdidas derivadas de decisiones tomadas solo con la información del sitio ni por los servicios de terceros. Nada de esto limita los derechos que te reconoce la ley como consumidor.</p>
       <h2>Privacidad y cambios</h2>
-      <p>Consulta el <Link href="/aviso-de-privacidade">aviso de privacidad</Link>. Podemos actualizar estas condiciones; la fecha de arriba indica la versión vigente. Dudas: <a href="mailto:hola@rutabrasil.co">hola@rutabrasil.co</a>.</p>
+      <p>Consulta el <Link href="/aviso-de-privacidad">aviso de privacidad</Link>. Podemos actualizar estas condiciones; la fecha de arriba indica la versión vigente. Dudas: <a href="mailto:hola@rutabrasil.co">hola@rutabrasil.co</a>.</p>
     </LegalPage>
   );
 }
