@@ -41,7 +41,7 @@ export default async function VerticalPage({ params }: Props) {
       actions={
         <>
           <a href="#solicitud" className={primaryCta}>Registrar mi negocio</a>
-          <Link href="/business#planes" className={secondaryCta}>Ver planes propuestos</Link>
+          <Link href="/business#programa" className={secondaryCta}>Ver el programa</Link>
         </>
       }
     >
