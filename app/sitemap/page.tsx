@@ -50,7 +50,7 @@ export default async function SitemapPage() {
     <main className="mx-auto max-w-5xl px-5 pb-20 pt-[150px] font-body text-ink">
       <h1 className="mb-8 font-heading text-4xl font-extrabold text-brand">Mapa del sitio</h1>
       {STATIC_GROUPS.slice(0, 1).map((g) => <List key={g.title} title={g.title} links={g.links} />)}
-      <List title="Destinos" links={destinations} />
+      <List title="Destinos" links={[["Todos los destinos por región", "/destinos"] as const, ...destinations]} />
       <section className="mb-8">
         <h2 className="mb-3 font-heading text-2xl font-extrabold text-brand">
           <Link href="/blog" className="hover:underline">Blog</Link>

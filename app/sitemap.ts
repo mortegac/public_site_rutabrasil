@@ -52,6 +52,7 @@ export default async function sitemap(): Promise<MetadataRoute.Sitemap> {
       priority: 0.6,
     },
     ...[
+      "/destinos",
       "/sitemap",
       "/partners/afiliados",
       "/business",
