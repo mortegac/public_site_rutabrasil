@@ -3,6 +3,8 @@ import { fetchDestinationList } from "@/lib/destinationCatalog";
 import { BLOG_POSTS } from "@/lib/posts";
 import { LEGAL_LINKS } from "@/lib/legal-links";
 import { pageMetadata } from "@/components/partners/ui";
+import Navbar from "@/components/sections/Navbar";
+import Footer from "@/components/sections/Footer";
 
 export const metadata = pageMetadata(
   "/sitemap",
@@ -47,6 +49,8 @@ export default async function SitemapPage() {
   const destinations = (await fetchDestinationList()).map((d) => [d.name, `/destinos/${d.slug}`] as const);
 
   return (
+    <>
+      <Navbar />
     <main className="mx-auto max-w-5xl px-5 pb-20 pt-[150px] font-body text-ink">
       <h1 className="mb-8 font-heading text-4xl font-extrabold text-brand">Mapa del sitio</h1>
       {STATIC_GROUPS.slice(0, 1).map((g) => <List key={g.title} title={g.title} links={g.links} />)}
@@ -62,5 +66,7 @@ export default async function SitemapPage() {
       </section>
       {STATIC_GROUPS.slice(1).map((g) => <List key={g.title} title={g.title} links={g.links} />)}
     </main>
+      <Footer />
+    </>
   );
 }

@@ -2,6 +2,8 @@ import { fetchDestinationList } from "@/lib/destinationCatalog";
 import { FEATURED_DESTINATIONS } from "@/lib/destinations";
 import DestinationCard from "@/components/ui/DestinationCard";
 import { pageMetadata } from "@/components/partners/ui";
+import Navbar from "@/components/sections/Navbar";
+import Footer from "@/components/sections/Footer";
 
 export const metadata = pageMetadata(
   "/destinos",
@@ -17,6 +19,8 @@ export default async function DestinosPage() {
   const featured = FEATURED_DESTINATIONS.map((f) => all.find((d) => d.slug === f.slug) ?? f);
 
   return (
+    <>
+      <Navbar />
     <main className="mx-auto max-w-[1440px] px-[5%] pb-20 pt-[150px] font-body text-ink">
       <h1 className="mb-2 font-heading text-4xl font-extrabold text-brand">Destinos en Brasil</h1>
       <p className="mb-10 max-w-[620px] text-muted">
@@ -44,5 +48,7 @@ export default async function DestinosPage() {
         ) : null;
       })}
     </main>
+      <Footer />
+    </>
   );
 }
