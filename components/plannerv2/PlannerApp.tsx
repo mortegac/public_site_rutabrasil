@@ -55,7 +55,7 @@ function Planner() {
       <Hero compact={step > 0 || !!result} />
       <div ref={top} className="grid scroll-mt-3 gap-4 lg:grid-cols-[3fr_2fr] lg:gap-6">
         <div className="min-w-0 lg:contents">
-          <Summary prefs={p.prefs} plan={p.plan} rate={p.rate.data ?? null} />
+          <Summary prefs={p.prefs} plan={p.plan} rate={p.rate.data ?? null} budget={p.budget} tariffs={p.tariffs} />
         </div>
         <section className="min-w-0 rounded-2xl border border-brand/10 bg-white/70 p-3 sm:p-6 lg:order-first lg:row-start-1 lg:col-start-1">
           {result ? (

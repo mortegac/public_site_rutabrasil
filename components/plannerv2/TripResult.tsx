@@ -16,17 +16,27 @@ export default function TripResult({ tripId, prefs, initialPlan, rate, notify, o
 }) {
   const [plan, setPlan] = useState(initialPlan);
   const [tab, setTab] = useState<(typeof TABS)[number]>("Itinerario");
+  const [sharing, setSharing] = useState(false);
+  const [shareNote, setShareNote] = useState("");
   const travelers = Number(prefs.adults) + Number(prefs.children);
   const path = tripPath(tripId);
 
-  const share = async () => {
-    const url = `${window.location.origin}${path}`;
+  const absolute = () => `${window.location.origin}${path}`;
+
+  const copyLink = async () => {
+    const url = absolute();
     try {
       await navigator.clipboard.writeText(url);
-      notify("Enlace copiado. Puede tardar unos segundos en estar disponible.");
+      setShareNote("Enlace copiado. Puede tardar unos segundos en estar disponible.");
     } catch {
-      notify(`No pudimos copiar. Copia este enlace: ${url}`);
+      setShareNote(`No pudimos copiar. Copia este enlace: ${url}`);
     }
+  };
+
+  const whatsapp = () => {
+    const url = `https://wa.me/?text=${encodeURIComponent(`Mira nuestro viaje a ${prefs.destinationName}: ${absolute()}`)}`;
+    if (window.open(url, "_blank", "noopener,noreferrer")) setShareNote("Abrimos WhatsApp con el enlace de tu viaje.");
+    else setShareNote(`Tu navegador bloqueó la ventana. Abre WhatsApp desde aquí: ${url}`);
   };
 
   const onKey = (e: KeyboardEvent<HTMLDivElement>) => {
@@ -45,9 +55,32 @@ export default function TripResult({ tripId, prefs, initialPlan, rate, notify, o
         {prefs.days} días · {travelers} {travelers === 1 ? "viajero" : "viajeros"} · Ritmo {prefs.pace === "No sé" ? "equilibrado" : prefs.pace.toLowerCase()}
       </p>
       <div className="mb-4 flex flex-wrap gap-2">
-        <button type="button" className={`${btnPrimary} inline-flex items-center gap-2`} onClick={share}><Icon name="share" />Compartir</button>
         <a className={`${btnGhost} inline-flex items-center`} href={path} target="_blank" rel="noopener noreferrer">Ver en línea</a>
         <button type="button" className={btnGhost} onClick={onReset}>Crear otro viaje</button>
+      </div>
+      <div className="mb-4 rounded-2xl bg-linear-to-r from-gold to-[#fdd96a] p-4 text-brand">
+        <div className="flex flex-col gap-3 sm:flex-row sm:items-center sm:justify-between">
+          <div className="flex items-center gap-3">
+            <span className="grid size-11 shrink-0 place-items-center rounded-full bg-brand text-white"><Icon name="share" /></span>
+            <div>
+              <p className="font-heading text-lg font-extrabold">¡Tu viaje está listo para compartir!</p>
+              <p className="text-sm">Envíaselo a tu grupo por WhatsApp o redes y planifiquen juntos.</p>
+            </div>
+          </div>
+          <button type="button" aria-expanded={sharing} aria-controls="share-panel" onClick={() => setSharing((v) => !v)}
+            className="min-h-11 shrink-0 cursor-pointer rounded-full bg-brand px-6 font-bold text-white">
+            Compartir mi viaje →
+          </button>
+        </div>
+        {sharing && (
+          <div id="share-panel" className="mt-4 rounded-xl bg-white p-4">
+            <div className="flex flex-wrap gap-2">
+              <button type="button" className={btnGhost} onClick={whatsapp}>Enviar por WhatsApp</button>
+              <button type="button" className={btnGhost} onClick={copyLink}>Copiar enlace</button>
+            </div>
+            <p role="status" className="mt-2 text-sm text-muted break-words">{shareNote}</p>
+          </div>
+        )}
       </div>
       <div role="tablist" aria-label="Secciones del viaje" onKeyDown={onKey} className="mb-4 flex flex-wrap gap-2">
         {TABS.map((t) => (

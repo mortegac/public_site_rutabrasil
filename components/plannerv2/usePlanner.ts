@@ -8,6 +8,8 @@ import { dialForCountry, isValidPhone } from "@/lib/plannerv2/phone";
 import { clearDraft, loadDraft, saveDraft, type Draft } from "@/lib/plannerv2/storage";
 import { CURRENCY_BY_COUNTRY, DEFAULT_PREFS, STEP, UNSURE, type Contact, type FieldErrors, type Prefs } from "@/lib/plannerv2/types";
 import { stepForServerError, validateStep } from "@/lib/plannerv2/validate";
+import { fetchPlannerRates } from "@/lib/plannerv3/api";
+import { budgetOf } from "@/lib/plannerv2/budget";
 import { useLoad } from "./useLoad";
 
 const EMPTY_CONTACT: Contact = { email: "", name: "", dial: "", phone: "", consent: false, marketing: false };
@@ -35,6 +37,7 @@ function initialDraft(): Draft {
 }
 
 const destinationsLoader = () => fetchDestinations();
+const ratesLoader = () => fetchPlannerRates();
 
 export function usePlanner() {
   const [draft, setDraft] = useState(initialDraft);
@@ -52,6 +55,7 @@ export function usePlanner() {
   const destinations = useLoad("destinations", destinationsLoader);
   const places = useLoad(prefs.destinationId || null, fetchPlaces);
   const rate = useLoad(CURRENCY_BY_COUNTRY[prefs.origin] ?? null, fetchRate);
+  const tariffs = useLoad("rates", ratesLoader);
 
   const plan = useMemo(() => {
     const days = Number(prefs.days);
@@ -62,6 +66,8 @@ export function usePlanner() {
       interests: prefs.interests.filter((i) => i !== UNSURE),
     });
   }, [places.data, prefs, today]);
+
+  const budget = useMemo(() => budgetOf(prefs, plan, tariffs.data ?? null), [prefs, plan, tariffs.data]);
 
   const persist = (next: Draft) => {
     setDraft(next);
@@ -157,7 +163,7 @@ export function usePlanner() {
   };
 
   return {
-    prefs, step, errors, today, plan, destinations, places, rate, sending, result, toast,
+    prefs, step, errors, today, plan, budget, tariffs, destinations, places, rate, sending, result, toast,
     contact: fullContact, update, pick, updateContact, setToken, next, reset,
     back: () => go(Math.max(0, step - 1)),
     notify: setToast,
