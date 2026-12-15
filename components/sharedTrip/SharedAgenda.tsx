@@ -43,7 +43,8 @@ export default function SharedAgenda({ view, destino }: { view: TripView; destin
               return (
                 <Fragment key={i}>
                   {prev && (
-                    <li className="ml-8 space-y-2 border-l-2 border-dashed border-[#e3d6b4] py-3 pl-4 text-sm text-ink" aria-label="Cómo llegar a la siguiente actividad">
+                    <li className="relative ml-8 space-y-2 border-l-2 border-dashed border-[#e3d6b4] py-3 pl-9 text-sm text-ink" aria-label="Cómo llegar a la siguiente actividad">
+                      {Number.isFinite(direct) && <span className="absolute left-[-1px] top-1/2 -translate-x-1/2 -translate-y-1/2 whitespace-nowrap rounded-full border border-[#e3d6b4] bg-cream px-2 py-0.5 text-xs font-bold text-muted" title={`En línea recta desde ${prev.title}`}>{km(direct)}</span>}
                       <h4 className="flex items-center gap-2 font-bold"><Icon name="bus" /> Traslado en transporte público</h4>
                       {direct < 600 ? (
                         <p className="flex items-center gap-2 font-semibold text-brand"><Icon name="walk" /> Está cerca: unos {walkMin(direct)} min caminando</p>
