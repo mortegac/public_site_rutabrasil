@@ -12,7 +12,8 @@ export const metadata = pageMetadata(
 );
 
 const ZONES = ["Norte", "Nordeste", "Centro-Oeste", "Sudeste", "Sul"] as const;
-const GRID = "grid grid-cols-1 gap-5 sm:grid-cols-2 lg:grid-cols-3 xl:grid-cols-4";
+const GRID_FEATURED = "grid grid-cols-1 gap-6 sm:grid-cols-2";
+const GRID = "grid grid-cols-1 gap-6 sm:grid-cols-2 lg:grid-cols-3";
 
 export default async function DestinosPage() {
   const all = await fetchDestinationList();
@@ -21,16 +22,16 @@ export default async function DestinosPage() {
   return (
     <>
       <Navbar />
-    <main className="mx-auto max-w-[1440px] px-[5%] pb-20 pt-[150px] font-body text-ink">
-      <h1 className="mb-2 font-heading text-4xl font-extrabold text-brand">Destinos en Brasil</h1>
+    <main className="mx-auto w-full max-w-[1440px] px-[5%] pb-20 pt-[150px] font-body text-ink">
+      <h1 className="mb-2 font-heading font-extrabold text-brand !text-[clamp(32px,4vw,52px)]">Destinos en Brasil</h1>
       <p className="mb-10 max-w-[620px] text-muted">
         {all.length} destinos organizados por región, con días ideales y nivel de presupuesto orientativos.
       </p>
 
       <section className="mb-14" aria-labelledby="destacados">
         <h2 id="destacados" className="mb-5 font-heading text-2xl font-extrabold text-brand">Destinos destacados</h2>
-        <div className={GRID}>
-          {featured.map((d) => <DestinationCard key={d.slug} dest={d} />)}
+        <div className={GRID_FEATURED}>
+          {featured.map((d) => <DestinationCard key={d.slug} dest={d} featured />)}
         </div>
       </section>
 
