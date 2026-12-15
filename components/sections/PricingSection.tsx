@@ -1,6 +1,8 @@
 "use client";
 
 import { useState } from "react";
+import PhoneField from "@/components/plannerv2/PhoneField";
+import { formatPhone, isValidPhone } from "@/lib/plannerv2/phone";
 
 interface Plan {
   badge: string;
@@ -120,7 +122,9 @@ export default function PricingSection() {
 }
 
 function WaitlistModal({ plan, onClose }: { plan: string; onClose: () => void }) {
-  const [form, setForm] = useState({ name: "", email: "", phone: "" });
+  const [form, setForm] = useState({ name: "", email: "" });
+  const [dial, setDial] = useState("+56");
+  const [digits, setDigits] = useState("");
   const [sent, setSent] = useState(false);
   const [error, setError] = useState("");
 
@@ -128,13 +132,14 @@ function WaitlistModal({ plan, onClose }: { plan: string; onClose: () => void })
     e.preventDefault();
     if (form.name.trim().length < 2) return setError("Escribe tu nombre (al menos 2 letras).");
     if (!/^[^\s@]+@[^\s@]+\.[^\s@]+$/.test(form.email.trim())) return setError("Escribe un correo válido, ej: nombre@dominio.com.");
-    if (form.phone.replace(/\D/g, "").length < 8) return setError("Escribe un teléfono válido (al menos 8 dígitos).");
+    if (digits.length < 6 || isValidPhone(`${dial}${digits}`) === false) return setError("Teléfono: escribe un número válido para el país elegido.");
+    const phone = `${dial} ${formatPhone(dial, digits)}`;
     setError("");
     // Lista de espera: se guarda en el navegador hasta conectar el backend de captación.
     try {
       const key = "rb-waitlist";
       const prev = JSON.parse(localStorage.getItem(key) || "[]");
-      prev.push({ plan, ...form, ts: new Date().toISOString() });
+      prev.push({ plan, ...form, phone, ts: new Date().toISOString() });
       localStorage.setItem(key, JSON.stringify(prev));
     } catch {}
     setSent(true);
@@ -173,10 +178,7 @@ function WaitlistModal({ plan, onClose }: { plan: string; onClose: () => void })
                 Email
                 <input type="email" value={form.email} onChange={(e) => setForm({ ...form, email: e.target.value })} placeholder="nombre@dominio.com" className="mt-1 w-full border border-gray-300 rounded-lg px-3 py-2.5 text-sm font-normal outline-none focus:border-brand" />
               </label>
-              <label className="text-sm font-semibold text-ink">
-                Teléfono / WhatsApp
-                <input type="tel" value={form.phone} onChange={(e) => setForm({ ...form, phone: e.target.value })} placeholder="+56 9 9939 8171" className="mt-1 w-full border border-gray-300 rounded-lg px-3 py-2.5 text-sm font-normal outline-none focus:border-brand" />
-              </label>
+              <PhoneField dial={dial} phone={digits} onChange={(p) => { if (p.dial !== undefined) setDial(p.dial); if (p.phone !== undefined) setDigits(p.phone); }} />
               {error && <p className="text-sm text-red-600">{error}</p>}
               <button type="submit" className="mt-2 bg-gold text-brand rounded-full px-6 py-3 text-sm font-bold hover:brightness-95 transition">Apuntarme a la lista →</button>
             </form>

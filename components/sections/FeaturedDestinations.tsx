@@ -27,9 +27,7 @@ export default function FeaturedDestinations() {
           </p>
         </div>
         <Link
-          href="https://www.google.com/maps/search/?api=1&query=Brasil"
-          target="_blank"
-          rel="noopener noreferrer"
+          href="/destinos"
           className="shrink-0 text-sm font-bold text-brand border-b-2 border-gold pb-0.5 hover:border-teal transition-colors"
         >
           Explorar mapa de Brasil →

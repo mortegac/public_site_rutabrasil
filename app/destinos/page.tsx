@@ -1,7 +1,8 @@
 import { fetchDestinationList } from "@/lib/destinationCatalog";
 import { FEATURED_DESTINATIONS } from "@/lib/destinations";
-import DestinationCard from "@/components/ui/DestinationCard";
-import { pageMetadata } from "@/components/partners/ui";
+import DestinationBrowser from "@/components/sections/DestinationBrowser";
+import Link from "next/link";
+import { pageMetadata, primaryCta } from "@/components/partners/ui";
 import Navbar from "@/components/sections/Navbar";
 import Footer from "@/components/sections/Footer";
 
@@ -11,9 +12,6 @@ export const metadata = pageMetadata(
   "Todos los destinos de Brasil por región (Norte, Nordeste, Centro-Oeste, Sudeste y Sur) con días ideales, nivel de precios y guía completa."
 );
 
-const ZONES = ["Norte", "Nordeste", "Centro-Oeste", "Sudeste", "Sul"] as const;
-const GRID_FEATURED = "grid grid-cols-1 gap-6 sm:grid-cols-2";
-const GRID = "grid grid-cols-1 gap-6 sm:grid-cols-2 lg:grid-cols-3";
 
 export default async function DestinosPage() {
   const all = await fetchDestinationList();
@@ -28,26 +26,22 @@ export default async function DestinosPage() {
         {all.length} destinos organizados por región, con días ideales y nivel de presupuesto orientativos.
       </p>
 
-      <section className="mb-14" aria-labelledby="destacados">
-        <h2 id="destacados" className="mb-5 font-heading text-2xl font-extrabold text-brand">Destinos destacados</h2>
-        <div className={GRID_FEATURED}>
-          {featured.map((d) => <DestinationCard key={d.slug} dest={d} featured />)}
-        </div>
-      </section>
-
-      {ZONES.map((zone) => {
-        const items = all.filter((d) => d.macro === zone).sort((a, b) => a.name.localeCompare(b.name, "es"));
-        return items.length ? (
-          <section key={zone} className="mb-14" aria-labelledby={`zona-${zone}`}>
-            <h2 id={`zona-${zone}`} className="mb-5 font-heading text-2xl font-extrabold text-brand">
-              {zone} <span className="text-base font-semibold text-muted">({items.length})</span>
-            </h2>
-            <div className={GRID}>
-              {items.map((d) => <DestinationCard key={d.slug} dest={d} />)}
+      <DestinationBrowser
+        featured={featured}
+        all={all}
+        cta={
+        <section className="mb-14 rounded-[20px] bg-brand px-6 py-10 text-white sm:px-12" aria-labelledby="cta-planner">
+            <div className="flex flex-col gap-6 sm:flex-row sm:items-center sm:justify-between">
+              <div className="max-w-[640px]">
+                <p className="mb-2 text-[11px] font-bold uppercase tracking-[2px] text-gold">RutaPlanner · Gratis</p>
+                <h2 id="cta-planner" className="font-heading font-extrabold !text-white !text-[clamp(24px,3vw,34px)]">Planifica tu próximo viaje a Brasil</h2>
+                <p className="mt-2 text-brand-light">Arma tu itinerario día por día, con actividades y presupuesto estimado, usando nuestra herramienta de planificación completamente gratis.</p>
+              </div>
+              <Link href="/planner" className={`${primaryCta} shrink-0 text-center`}>Planificar mi viaje gratis →</Link>
             </div>
           </section>
-        ) : null;
-      })}
+        }
+      />
     </main>
       <Footer />
     </>

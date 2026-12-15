@@ -1,6 +1,5 @@
 import Image from "next/image";
 import Link from "next/link";
-import Badge from "@/components/ui/Badge";
 import type { DestinationInfo } from "@/lib/destinationCatalog";
 
 // Primera frase del resumen cuando el destino aún no tiene frase editorial.
@@ -33,11 +32,7 @@ export default function DestinationCard({ dest, featured = false }: { dest: Dest
           {dest.macro} · {dest.state}
         </p>
         <h3 className="mb-2 font-heading text-2xl font-extrabold leading-tight text-white">{dest.name}</h3>
-        {text && <p className="mb-3 line-clamp-2 text-sm leading-snug text-brand-light">{text}</p>}
-        <div className="flex flex-wrap gap-2">
-          {dest.price && <Badge variant="price">{dest.price}</Badge>}
-          {dest.days && <Badge variant="daysOnDark">{dest.days} días</Badge>}
-        </div>
+        {text && <p className="line-clamp-2 text-sm leading-snug text-brand-light">{text}</p>}
       </div>
     </Link>
   );
