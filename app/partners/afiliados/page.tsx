@@ -5,7 +5,7 @@ import { CardGrid, Journey, Section, Shell, pageMetadata, primaryCta, secondaryC
 
 const TITLE = "RutaPartners: programa de afiliados de viajes a Brasil";
 const DESCRIPTION =
-  "Postula a RutaPartners si eres creador de contenido, agencia o embajador en Latinoamérica. Comisiones propuestas, pendientes de validación.";
+  "Postula a RutaPartners si eres creador de contenido, agencia o embajador en Latinoamérica. Programa en preparación: revisamos las solicitudes manualmente.";
 
 export const metadata = pageMetadata("/partners/afiliados", TITLE, DESCRIPTION);
 
