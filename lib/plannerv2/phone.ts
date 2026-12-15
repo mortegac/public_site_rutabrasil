@@ -26,3 +26,6 @@ export function formatPhone(dial: string, digits: string): string {
 }
 
 export const isValidPhone = (e164: string): boolean | undefined => lib()?.isValidPhoneNumber(e164);
+
+/** País (ISO) de un prefijo telefónico; "+1" se asigna a Estados Unidos. */
+export const isoForDial = (dial: string): string | undefined => PHONE_COUNTRIES.find((c) => c[2] === dial)?.[0];

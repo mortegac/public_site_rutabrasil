@@ -1,5 +1,6 @@
 import Link from "next/link";
 import SignupForm from "@/components/partners/SignupForm";
+import Tabs from "@/components/partners/Tabs";
 import { AFFILIATE_STEPS } from "@/components/partners/content";
 import { CardGrid, Journey, Section, Shell, pageMetadata, primaryCta, secondaryCta } from "@/components/partners/ui";
 
@@ -12,7 +13,7 @@ export const metadata = pageMetadata("/partners/afiliados", TITLE, DESCRIPTION);
 const FAQS = [
   { q: "¿Cuánto puedo ganar con RutaPartners?", a: "No lo sabemos y no prometemos ingresos. Las tasas de comisión son una propuesta pendiente de validación y el programa todavía no genera ni paga comisiones." },
   { q: "¿Sobre qué monto se calcularía la comisión?", a: "Sobre ingresos elegibles efectivamente cobrados, descontando devoluciones e impuestos aplicables según las condiciones. No se paga por registros." },
-  { q: "¿Recibo mi enlace al enviar la solicitud?", a: "No. La solicitud se revisa manualmente y todavía no existen enlaces de seguimiento, códigos promocionales ni panel." },
+  { q: "¿Cuándo recibiré mi enlace de afiliado?", a: "Una vez enviada tu solicitud, nuestro equipo revisará tu perfil y te notificará por correo electrónico sobre su aprobación y los próximos pasos. Estamos preparando las herramientas que te permitirán comenzar a generar ingresos con RutaPartners, incluyendo enlaces de afiliación personalizados, códigos promocionales y un panel para gestionar tus conversiones y comisiones. Te informaremos cuando estas funcionalidades estén disponibles." },
   { q: "¿Tengo que invertir dinero?", a: "La propuesta no contempla inversión inicial y enviar la solicitud no tiene costo." },
   { q: "¿Necesito una audiencia mínima?", a: "No hay un mínimo definido. Cuéntanos quién te sigue o a quién asesoras para evaluar tu solicitud." },
 ];
@@ -36,24 +37,39 @@ export default function AfiliadosPage() {
         </>
       }
     >
-      <Section id="para-quien" title="Para quién es">
-        <CardGrid
-          items={[
+      <Section id="programa" title="El programa">
+        <Tabs
+          label="Información del programa"
+          tabs={[
+            {
+              id: "para-quien",
+              label: "Para quién es",
+              content: (
+                <CardGrid
+                  items={[
             { title: "Creadores de contenido", text: "Si publicas sobre viajes, playas o vida en Brasil y tu comunidad te pide recomendaciones." },
             { title: "Agencias de viajes", text: "Si vendes Brasil y quieres sumar herramientas de planificación para tus clientes." },
             { title: "Embajadores", text: "Si vives o viajas seguido a Brasil y orientas a otras personas en español." },
             { title: "Afiliados digitales", text: "Si tienes un sitio, boletín o canal con tráfico interesado en viajar." },
           ]}
-        />
-      </Section>
-
-      <Section id="herramientas" title="Lo que estamos preparando" lead="Ninguna de estas herramientas está disponible todavía.">
-        <CardGrid
-          items={[
+                />
+              ),
+            },
+            {
+              id: "herramientas",
+              label: "Lo que estamos preparando",
+              lead: "Ninguna de estas herramientas está disponible todavía.",
+              content: (
+                <CardGrid
+                  items={[
             { title: "Enlace y código propios", text: "Para identificar las compras que nacen de tu recomendación." },
             { title: "Panel de seguimiento", text: "Para consultar visitas, ventas confirmadas y comisiones." },
             { title: "Material para redes", text: "Piezas gráficas y textos listos para adaptar a tu estilo." },
             { title: "Liquidaciones", text: "Revisión de comisiones aprobadas y pagos, con periodicidad mensual propuesta." },
+          ]}
+                />
+              ),
+            },
           ]}
         />
       </Section>
@@ -62,7 +78,7 @@ export default function AfiliadosPage() {
         <Journey tone="teal" steps={AFFILIATE_STEPS} />
       </Section>
 
-      <Section id="solicitud" title="Envía tu solicitud" lead="La revisamos manualmente. No se crea una cuenta ni se envía un correo automático.">
+      <Section id="solicitud" title="Envía tu solicitud" lead="La revisamos manualmente y te escribimos por correo. No se crea ninguna cuenta ni se realiza ningún cobro.">
         <SignupForm kind="partner" />
         <p className="mt-4 text-sm">
           ¿Tienes un negocio turístico en Brasil? Conoce <Link href="/business" className="font-bold underline">RutaBusiness</Link>. Mientras tanto, puedes explorar <Link href="/planner" className="font-bold underline">RutaPlanner</Link> y el <Link href="/blog" className="font-bold underline">blog</Link>.

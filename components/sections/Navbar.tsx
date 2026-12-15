@@ -3,6 +3,8 @@
 import { useState, useEffect, useRef } from "react";
 import Image from "next/image";
 import Link from "next/link";
+import CountryList from "@/components/ui/CountryList";
+import { COUNTRIES, countryEmoji, countryName } from "@/lib/countries";
 
 const NAV_LINKS = [
   { label: "Destinos",       href: "/#destinos" },
@@ -13,20 +15,6 @@ const NAV_LINKS = [
 ];
 
 const LANGS: Record<string, string> = { es: "Español", pt: "Português", en: "English" };
-const COUNTRIES = "AR AU AT BE BO BR CA CL CN CO CR CU CZ DK DO EC EG SV FI FR DE GR GT HN HU IN ID IE IL IT JP KR MX NL NZ NI NO PA PY PE PH PL PT PR RO RU SA ZA ES SE CH TW TH TR UA AE GB US UY VE VN".split(" ");
-
-function countryEmoji(code: string) {
-  return String.fromCodePoint(...[...code].map((x) => 127397 + x.charCodeAt(0)));
-}
-
-function countryName(code: string, lang: string) {
-  try {
-    return new Intl.DisplayNames([lang], { type: "region" }).of(code) ?? code;
-  } catch {
-    return code;
-  }
-}
-
 type View = "main" | "languages" | "countries";
 
 export default function Navbar() {
@@ -34,7 +22,6 @@ export default function Navbar() {
   const [country, setCountry] = useState("CL");
   const [open, setOpen] = useState(false);
   const [view, setView] = useState<View>("main");
-  const [search, setSearch] = useState("");
   const [mobileOpen, setMobileOpen] = useState(false);
   const panelRef = useRef<HTMLDivElement>(null);
 
@@ -48,7 +35,7 @@ export default function Navbar() {
   }, []);
 
   useEffect(() => {
-    if (!open) { setView("main"); setSearch(""); }
+    if (!open) { setView("main"); }
   }, [open]);
 
   // Close on outside click
@@ -75,9 +62,6 @@ export default function Navbar() {
     setView("main");
   }
 
-  const filteredCountries = COUNTRIES.filter((c) =>
-    countryName(c, lang).toLowerCase().includes(search.toLowerCase())
-  );
 
   return (
     <>
@@ -182,28 +166,7 @@ export default function Navbar() {
                   {view === "countries" && (
                     <>
                       <BackBtn onClick={() => setView("main")} label="País" />
-                      <input
-                        type="search"
-                        placeholder="Buscar país…"
-                        value={search}
-                        onChange={(e) => setSearch(e.target.value)}
-                        className="w-full border border-[#c8d4c0] rounded-xl px-3 py-2 text-sm mb-2 focus:outline-none focus:ring-2 focus:ring-teal bg-white"
-                        autoFocus
-                      />
-                      <div className="max-h-[220px] overflow-y-auto space-y-0.5">
-                        {filteredCountries.map((c) => (
-                          <button
-                            key={c}
-                            onClick={() => selectCountry(c)}
-                            className="w-full text-left px-3 py-2 rounded-xl flex items-center gap-3 hover:bg-[#eaf3ec] transition-colors text-sm text-ink"
-                            aria-pressed={c === country}
-                          >
-                            <span>{countryEmoji(c)}</span>
-                            <span>{countryName(c, lang)}</span>
-                            {c === country && <span className="ml-auto text-teal font-bold">✓</span>}
-                          </button>
-                        ))}
-                      </div>
+                      <CountryList country={country} lang={lang} onSelect={selectCountry} />
                     </>
                   )}
                 </div>

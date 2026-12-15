@@ -2,15 +2,22 @@
 
 import Link from "next/link";
 import { useEffect, useRef, useState, type FormEvent, type ReactNode } from "react";
+import PhoneField from "@/components/plannerv2/PhoneField";
 import Turnstile from "@/components/plannerv2/Turnstile";
+import CountryField from "@/components/ui/CountryField";
+import SignupSuccess from "@/components/partners/SignupSuccess";
+import { COUNTRIES, countryName } from "@/lib/countries";
+import { formatPhone, isoForDial, isValidPhone } from "@/lib/plannerv2/phone";
 import { ApiError, fetchDestinations, gql, type DestinationSummary } from "@/lib/plannerv2/api";
 import {
-  PERFILES, PLANES, TIPOS, signupPayload, validateSignup,
+  PERFILES, PLANES, SOCIALS, TIPOS, joinSocials, signupPayload, validateSignup,
   type BusinessType, type SignupErrors, type SignupKind, type SignupValues,
 } from "@/lib/signup";
 
-const PARTNER_FIELDS = ["nombre", "email", "telefono", "pais", "tipoPerfil", "redes", "audiencia", "mensaje"];
-const BUSINESS_FIELDS = ["nombre", "contacto", "email", "telefono", "tipo", "destinoSlug", "direccion", "sitioWeb", "redes", "mensaje", "plan"];
+// Teléfono y país se guardan aparte (dial + dígitos, código ISO) y se unen al enviar.
+const PARTNER_FIELDS = ["nombre", "email", "tipoPerfil", "audiencia", "mensaje", ...SOCIALS.map(([k]) => `red_${k}`)];
+const BUSINESS_FIELDS = ["nombre", "contacto", "email", "tipo", "destinoSlug", "direccion", "sitioWeb", "redes", "mensaje", "plan"];
+const FOCUS_ORDER = ["nombre", "contacto", "email", "telefono", "pais", "tipoPerfil", "tipo", "destinoSlug", "direccion", "sitioWeb", "plan", "audiencia", "redes", "red_instagram", "mensaje", "consent", "captcha"];
 // Prefijos de los errores por campo que devuelve el servidor ("Campo: explicación").
 const SERVER_LINE = /^(Formulario|Solicitud|Verificación de seguridad|Nombre|Nombre del negocio|Persona de contacto|Correo|Teléfono|País|Tipo de perfil|Tipo de negocio|Plan|Ciudad|Dirección|Sitio web|Redes sociales|Audiencia|Mensaje|Condiciones): /;
 
@@ -26,6 +33,10 @@ export default function SignupForm({ kind, defaultType }: { kind: SignupKind; de
   const [consent, setConsent] = useState(false);
   const [errors, setErrors] = useState<SignupErrors>({});
   const [failure, setFailure] = useState("");
+  const [dial, setDial] = useState("+56");
+  const [digits, setDigits] = useState("");
+  const [countryIso, setCountryIso] = useState("");
+  const [countryTouched, setCountryTouched] = useState(false);
   const [status, setStatus] = useState<"idle" | "sending" | "done">("idle");
   const [token, setToken] = useState("");
   const [captchaRound, setCaptchaRound] = useState(0);
@@ -52,15 +63,36 @@ export default function SignupForm({ kind, defaultType }: { kind: SignupKind; de
     setErrors((e) => ({ ...e, [name]: undefined }));
   }
 
+  function changePhone(patch: { dial?: string; phone?: string }) {
+    const nextDial = patch.dial ?? dial;
+    if (patch.dial !== undefined) setDial(patch.dial);
+    if (patch.phone !== undefined) setDigits(patch.phone);
+    setErrors((e) => ({ ...e, telefono: undefined }));
+    // El país se completa con el del teléfono mientras la persona no lo haya elegido a mano.
+    const iso = isoForDial(nextDial);
+    if (kind === "partner" && !countryTouched && iso && COUNTRIES.includes(iso)) {
+      setCountryIso(iso);
+      setErrors((e) => ({ ...e, pais: undefined }));
+    }
+  }
+
   async function submit(event: FormEvent<HTMLFormElement>) {
     event.preventDefault();
     const form = event.currentTarget;
-    const found: SignupErrors = validateSignup(kind, values, consent);
+    const merged: SignupValues = {
+      ...values,
+      telefono: digits ? `${dial} ${formatPhone(dial, digits)}` : "",
+      ...(kind === "partner" ? { pais: countryIso ? countryName(countryIso, "es") : "", redes: joinSocials(values) } : {}),
+    };
+    const found: SignupErrors = validateSignup(kind, merged, consent);
+    if (kind === "business" && !digits) found.telefono = "Teléfono: ingresa tu número de teléfono o WhatsApp.";
+    else if (digits && isValidPhone(`${dial}${digits}`) === false) found.telefono = "Teléfono: el número no es válido para el país elegido; revisa los dígitos.";
+    if (kind === "partner" && !countryIso) found.pais = "País: elige tu país en la lista.";
     if (!token) found.captcha = "Verificación de seguridad: espera a que se complete o marca la casilla.";
     setErrors(found);
     setFailure("");
-    const first = [...fields, "consent"].find((f) => found[f]);
-    if (first) form.querySelector<HTMLElement>(`[name="${first}"]`)?.focus();
+    const first = FOCUS_ORDER.find((f) => found[f]);
+    if (first) form.querySelector<HTMLElement>(`[name="${first === "redes" ? "red_instagram" : first}"]`)?.focus();
     if (Object.keys(found).length) return;
 
     setStatus("sending");
@@ -68,7 +100,7 @@ export default function SignupForm({ kind, defaultType }: { kind: SignupKind; de
     try {
       await gql(
         `mutation($r:String!,$d:String!,$c:String){ ${mutation}(requestId:$r,dataJson:$d,captchaToken:$c) }`,
-        { r: crypto.randomUUID(), d: JSON.stringify(signupPayload(values)), c: token },
+        { r: crypto.randomUUID(), d: JSON.stringify(signupPayload(Object.fromEntries(Object.entries(merged).filter(([k]) => !k.startsWith("red_"))))), c: token },
       );
       setStatus("done");
     } catch (error) {
@@ -85,14 +117,7 @@ export default function SignupForm({ kind, defaultType }: { kind: SignupKind; de
     }
   }
 
-  if (status === "done") {
-    return (
-      <div ref={doneRef} tabIndex={-1} role="status" className="rounded-2xl border border-sand-dark bg-white p-6 text-ink">
-        <h3 className="font-heading font-bold !mb-2">Recibimos tu solicitud</h3>
-        <p>La revisaremos manualmente. No se envía un correo automático de confirmación y todavía no se crea ninguna cuenta, enlace ni cobro.</p>
-      </div>
-    );
-  }
+  if (status === "done") return <SignupSuccess ref={doneRef} kind={kind} />;
 
   const describe = (name: string) => ({
     id: `${kind}-${name}`,
@@ -118,6 +143,12 @@ export default function SignupForm({ kind, defaultType }: { kind: SignupKind; de
   const input = (name: string, label: string, props: React.InputHTMLAttributes<HTMLInputElement> = {}, wide = false) =>
     field(name, label, <input {...props} {...describe(name)} value={values[name]} onChange={(e) => set(name, e.target.value)} />, wide);
 
+  const phone = (label: string) => (
+    <div className="[&>div]:mb-0">
+      <PhoneField dial={dial} phone={digits} label={label} error={errors.telefono} onChange={changePhone} />
+    </div>
+  );
+
   const select = (name: string, label: string, options: ReadonlyArray<readonly [string, string]>, placeholder?: string) =>
     field(name, label, (
       <select {...describe(name)} value={values[name]} onChange={(e) => set(name, e.target.value)}>
@@ -134,18 +165,37 @@ export default function SignupForm({ kind, defaultType }: { kind: SignupKind; de
           <>
             {input("nombre", "Nombre", { autoComplete: "name" })}
             {input("email", "Correo", { type: "email", autoComplete: "email" })}
-            {input("telefono", "Teléfono (opcional)", { type: "tel", autoComplete: "tel", placeholder: "+56 9 1234 5678" })}
-            {input("pais", "País", { autoComplete: "country-name" })}
+            {phone("Número de teléfono / WhatsApp (opcional)")}
+            {field("pais", "País", <CountryField id="partner-pais" name="pais" value={countryIso} invalid={!!errors.pais} describedBy={errors.pais ? "partner-pais-error" : undefined} onChange={(c) => { setCountryIso(c); setCountryTouched(true); setErrors((e) => ({ ...e, pais: undefined })); }} />)}
             {select("tipoPerfil", "Tipo de perfil", PERFILES, "Elige tu perfil")}
             {input("audiencia", "Audiencia (opcional)", { placeholder: "Por ejemplo: viajeros de Chile" })}
-            {input("redes", "Redes sociales (opcional)", { placeholder: "Usuarios o enlaces" }, true)}
+            <fieldset className="sm:col-span-2" aria-describedby={errors.redes ? "partner-redes-error" : undefined}>
+              <legend className="mb-1 text-sm font-bold text-ink">Redes sociales (ingresa al menos una)</legend>
+              <div className="grid gap-3 sm:grid-cols-2">
+                {SOCIALS.map(([key, label, hint]) => (
+                  <div key={key}>
+                    <label htmlFor={`partner-red_${key}`} className="mb-1 block text-xs font-semibold text-muted">{label}</label>
+                    <input
+                      id={`partner-red_${key}`}
+                      name={`red_${key}`}
+                      placeholder={hint}
+                      maxLength={90}
+                      value={values[`red_${key}`]}
+                      onChange={(e) => { set(`red_${key}`, e.target.value); setErrors((x) => ({ ...x, redes: undefined })); }}
+                      className={`${inputClass} ${errors.redes ? "border-red-700" : "border-[#8a9c91]"}`}
+                    />
+                  </div>
+                ))}
+              </div>
+              {errorText("redes")}
+            </fieldset>
           </>
         ) : (
           <>
             {input("nombre", "Nombre del negocio", { autoComplete: "organization" })}
             {input("contacto", "Persona de contacto", { autoComplete: "name" })}
             {input("email", "Correo", { type: "email", autoComplete: "email" })}
-            {input("telefono", "Teléfono", { type: "tel", autoComplete: "tel", placeholder: "+55 21 99999-0000" })}
+            {phone("Número de teléfono / WhatsApp")}
             {select("tipo", "Tipo de negocio", TIPOS, "Elige el tipo")}
             <div>
               {select(

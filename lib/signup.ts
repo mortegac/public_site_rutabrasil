@@ -48,7 +48,8 @@ export function validateSignup(kind: SignupKind, d: SignupValues, consent: boole
   if (email.length >= 5 && !EMAIL_RE.test(email)) errors.email = "Correo: usa el formato nombre@dominio.com.";
   const tel = take("telefono", "Teléfono", 30, kind === "business" ? 8 : 0);
   if (tel && !/^\+?[\d\s()-]{8,}$/.test(tel)) errors.telefono = "Teléfono: usa solo números con código de país, por ejemplo +55 21 99999-0000.";
-  take("redes", "Redes sociales", 200);
+  const redes = take("redes", "Redes sociales", 400);
+  if (kind === "partner" && !redes) errors.redes = "Redes sociales: ingresa al menos una (Instagram, TikTok, Facebook o X).";
   take("mensaje", "Mensaje", 1000);
   if (kind === "partner") {
     take("pais", "País", 60, 2);
@@ -75,3 +76,14 @@ export function signupPayload(values: SignupValues) {
     .filter(([, v]) => v !== "");
   return { ...Object.fromEntries(filled), consent: true };
 }
+
+export const SOCIALS = [
+  ["instagram", "Instagram", "@usuario o enlace"],
+  ["tiktok", "TikTok", "@usuario o enlace"],
+  ["facebook", "Facebook", "Página o enlace"],
+  ["x", "X", "@usuario o enlace"],
+] as const;
+
+/** Une las redes completadas en una sola línea: "Instagram: @a | TikTok: @b". */
+export const joinSocials = (v: SignupValues) =>
+  SOCIALS.filter(([k]) => v[`red_${k}`]?.trim()).map(([k, label]) => `${label}: ${v[`red_${k}`].trim()}`).join(" | ");

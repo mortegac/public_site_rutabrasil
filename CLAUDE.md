@@ -33,6 +33,11 @@ Extract icons from **SVG Repo** (e.g. https://www.svgrepo.com/vectors/lock/). Al
 - **Every web page or site mentioned in content must be a clickable link** that opens in a new tab: markdown `[label](url)` in post bodies (the blog renderer adds `target="_blank" rel="noopener noreferrer"` to external links automatically).
 - **Validation errors must be field-specific.** Name the exact field, what is wrong and how to fix it (one line per field). Never show generic messages like "Revisa tu nombre, correo y aceptación".
 
+## Forms
+
+- **Always use the shared phone component for any form with a phone number**: `components/plannerv2/PhoneField.tsx` (the one in /planner step 8 of 8: dial-code selector with flag + formatted number, helpers in `lib/plannerv2/phone.ts`). Never use a bare `<input type="tel">`.
+- **Country fields use the header's country selector** (`components/ui/CountryField.tsx` / `CountryList.tsx`, data in `lib/countries.ts`); when a form has both phone and country, prefill the country from the phone's dial code until the user picks one.
+
 ## ⚠️ CRITICAL — AWS Deployment
 
 **NEVER deploy to any AWS account other than `rutabrasil`.**

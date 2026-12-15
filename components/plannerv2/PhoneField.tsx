@@ -3,8 +3,8 @@ import { useState } from "react";
 import { PHONE_COUNTRIES, PHONE_SCRIPT, flagOf, formatPhone } from "@/lib/plannerv2/phone";
 import { ErrorText } from "./ui";
 
-export default function PhoneField({ dial, phone, error, onChange }: {
-  dial: string; phone: string; error?: string; onChange: (patch: { dial?: string; phone?: string }) => void;
+export default function PhoneField({ dial, phone, error, label = "Número de teléfono / WhatsApp", onChange }: {
+  dial: string; phone: string; error?: string; label?: string; onChange: (patch: { dial?: string; phone?: string }) => void;
 }) {
   // Re-renderiza cuando carga la librería para aplicar el formato.
   const [, setReady] = useState(false);
@@ -12,7 +12,7 @@ export default function PhoneField({ dial, phone, error, onChange }: {
   return (
     <div className="mb-4">
       <Script src={PHONE_SCRIPT} onReady={() => setReady(true)} />
-      <label htmlFor="phone" className="mb-1 block font-bold text-ink">Número de teléfono / WhatsApp</label>
+      <label htmlFor="phone" className="mb-1 block font-bold text-ink">{label}</label>
       <div className={`flex min-h-11 items-center gap-1 rounded-lg border bg-white px-2 focus-within:outline-3 focus-within:outline-teal ${error ? "border-red-700" : "border-brand/30"}`}>
         <select aria-label="País del teléfono" value={dial} onChange={(e) => onChange({ dial: e.target.value })} className="min-h-11 max-w-[118px] cursor-pointer bg-transparent">
           {PHONE_COUNTRIES.map(([iso, name, code]) => (
@@ -21,6 +21,7 @@ export default function PhoneField({ dial, phone, error, onChange }: {
         </select>
         <input
           id="phone"
+          name="telefono"
           type="tel"
           autoComplete="tel-national"
           inputMode="tel"
