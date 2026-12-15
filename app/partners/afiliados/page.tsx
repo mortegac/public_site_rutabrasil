@@ -81,7 +81,7 @@ export default function AfiliadosPage() {
       <Section id="solicitud" title="Envía tu solicitud" lead="La revisamos manualmente y te escribimos por correo. No se crea ninguna cuenta ni se realiza ningún cobro.">
         <SignupForm kind="partner" />
         <p className="mt-4 text-sm">
-          ¿Tienes un negocio turístico en Brasil? Conoce <Link href="/business" className="font-bold underline">RutaBusiness</Link>. Mientras tanto, puedes explorar <Link href="/planner" className="font-bold underline">RutaPlanner</Link> y el <Link href="/blog" className="font-bold underline">blog</Link>.
+          ¿Tienes un negocio turístico en Brasil? Conoce <Link href="/business" className="font-bold underline">RutaBusiness</Link>. Mientras tanto, puedes explorar <Link href="/plannerv2" className="font-bold underline">RutaPlanner</Link> y el <Link href="/blog" className="font-bold underline">blog</Link>.
         </p>
       </Section>
     </Shell>

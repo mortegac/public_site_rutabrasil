@@ -18,7 +18,7 @@ export default function TripPlannerForm() {
     e.preventDefault();
     const destName = ALL_DESTINATIONS.find(d => d.slug === destination)?.name ?? '';
     const params = new URLSearchParams({ desde: origin, destino: destName, dias: String(days) });
-    window.location.href = `/planner?${params}`;
+    window.location.href = `/plannerv2?${params}`;
   }
 
   return (

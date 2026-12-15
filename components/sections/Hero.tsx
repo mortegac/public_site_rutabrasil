@@ -24,7 +24,7 @@ export default function Hero({ children }: { children?: ReactNode }) {
             Todo tu viaje, en un solo lugar.
           </p>
           <div className="flex flex-wrap gap-3">
-            <Button href="/planner" variant="primary">
+            <Button href="/plannerv2" variant="primary">
               Crea tu viaje personalizado →
             </Button>
           </div>

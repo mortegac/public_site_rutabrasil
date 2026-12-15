@@ -17,7 +17,7 @@ const BLOG_CATEGORIES = ["Destinos", "Guías", "Playas", "Tips"] as const;
 
 type Pair = readonly [string, string];
 const STATIC_GROUPS: { title: string; links: Pair[] }[] = [
-  { title: "Planifica tu viaje", links: [["Inicio", "/"], ["Planificador de viaje", "/planner"], ["Vivir en Brasil", "/vivir-en-brasil"]] },
+  { title: "Planifica tu viaje", links: [["Inicio", "/"], ["Planificador de viaje", "/plannerv2"], ["Vivir en Brasil", "/vivir-en-brasil"]] },
   {
     title: "Programas comerciales",
     links: [

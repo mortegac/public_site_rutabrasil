@@ -75,7 +75,7 @@ Cada empresa fija sus propias condiciones de edad mínima, tarjeta y garantía. 
 - Descarga el mapa de cada ciudad para usarlo sin internet.
 - Anota aparte las direcciones y los teléfonos de cada alojamiento.
 
-Con todo confirmado, organiza tu viaje día por día en el [planificador de RutaBrasil](/planner).`,
+Con todo confirmado, organiza tu viaje día por día en el [planificador de RutaBrasil](/plannerv2).`,
   },
   {
     slug: "seguro-de-viaje-brasil",
@@ -144,7 +144,7 @@ Si la cobertura es baja o no incluye las actividades que harás, compleméntala 
 
 Avisa a la central de asistencia de tu seguro lo antes posible: muchas pólizas exigen su autorización previa para cubrir los gastos. Guarda informes médicos, recetas y recibos por si debes pedir un reembolso.
 
-Con el seguro resuelto, arma tu itinerario día por día, con el presupuesto en tu moneda, en el [planificador de RutaBrasil](/planner).`,
+Con el seguro resuelto, arma tu itinerario día por día, con el presupuesto en tu moneda, en el [planificador de RutaBrasil](/plannerv2).`,
   },
   {
     slug: "medios-de-pago-y-efectivo-brasil",
@@ -212,7 +212,7 @@ El Banco Central indica que quien llega con moneda extranjera puede venderla a c
 - Lleva una segunda tarjeta, idealmente de otra marca o banco, guardada aparte
 - Anota los teléfonos para bloquear tus tarjetas desde el exterior
 
-Con los pagos resueltos, arma tu itinerario día por día, con el presupuesto en tu moneda, en el [planificador de RutaBrasil](/planner).`,
+Con los pagos resueltos, arma tu itinerario día por día, con el presupuesto en tu moneda, en el [planificador de RutaBrasil](/plannerv2).`,
   },
   {
     slug: "internet-en-brasil-esim-chip-roaming",
@@ -274,7 +274,7 @@ Es habitual encontrar Wi-Fi en alojamientos y aeropuertos, pero la calidad varí
 - Comprueba con el personal el nombre exacto de la red antes de conectarte.
 - Desactiva la conexión automática a redes abiertas y mantén la verificación en dos pasos en tus cuentas.
 
-Con la conexión resuelta, arma tu itinerario día por día en el [planificador de RutaBrasil](/planner).`,
+Con la conexión resuelta, arma tu itinerario día por día en el [planificador de RutaBrasil](/plannerv2).`,
   },
   {
     slug: "clima-y-mareas-en-brasil",
@@ -335,7 +335,7 @@ Los organismos ambientales de varios estados publican informes de balneabilidade
 - Confirma con el operador que la salida se mantiene y a qué hora.
 - Deja un día libre de margen por si el paseo se reprograma por viento o lluvia.
 
-Cuando tengas claras las fechas, organiza tus paseos día por día en el [planificador de RutaBrasil](/planner).`,
+Cuando tengas claras las fechas, organiza tus paseos día por día en el [planificador de RutaBrasil](/plannerv2).`,
   },
   {
     slug: "contactos-de-emergencia-en-brasil",
@@ -401,7 +401,7 @@ Lleva una copia en papel de tu pasaporte o documento de identidad, separada del 
 
 Los requisitos cambian según el estado y el país, así que confirma siempre en las páginas oficiales enlazadas.
 
-Con tus contactos guardados, arma tu itinerario día por día en el [planificador de RutaBrasil](/planner).`,
+Con tus contactos guardados, arma tu itinerario día por día en el [planificador de RutaBrasil](/plannerv2).`,
   },
   {
     slug: "equipaje-para-brasil-que-llevar",
@@ -449,6 +449,6 @@ Brasil controla el ingreso de productos de origen animal y vegetal en el equipaj
 
 Según la [ANAC](https://www.gov.br/anac/pt-br/noticias/2025/regras-sobre-bagagem-de-mao-em-voos-domesticos-nao-sofreram-alteracoes), en vuelos domésticos tienes derecho a llevar hasta 10 kg de equipaje de mano sin costo, pero cada aerolínea define las dimensiones y puede cobrar el exceso. El equipaje despachado depende de la tarifa. Confirma siempre las medidas y condiciones en la página de tu aerolínea antes de comprar.
 
-Con la maleta resuelta, arma tu itinerario día por día en el [planificador de RutaBrasil](/planner).`,
+Con la maleta resuelta, arma tu itinerario día por día en el [planificador de RutaBrasil](/plannerv2).`,
   },
 ];

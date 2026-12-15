@@ -78,7 +78,7 @@ export default async function DestinoPage({
 
   // Zonas con sus lugares (itinerario básico por zona)
   const zonas = [...new Set(places.map((p) => p.zona ?? "General"))];
-  const plannerHref = `/planner?destino=${encodeURIComponent(meta.name)}`;
+  const plannerHref = `/plannerv2?destino=${encodeURIComponent(meta.name)}`;
 
   const jsonLd = {
     "@context": "https://schema.org",

@@ -202,7 +202,7 @@ export default async function SharedTripPage({
               presupuesto estimado y consejos locales. Gratis y sin tarjeta.
             </p>
             <Link
-              href="/planner"
+              href="/plannerv2"
               className="inline-block bg-gold text-brand font-bold px-8 py-3 rounded-full hover:opacity-90 transition-opacity"
             >
               Crear mi viaje gratis →

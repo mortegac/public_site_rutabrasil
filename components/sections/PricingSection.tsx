@@ -105,7 +105,7 @@ export default function PricingSection() {
                 </button>
               ) : (
                 <a
-                  href="/planner"
+                  href="/plannerv2"
                   className="mt-auto border border-gray-300 rounded-full px-6 py-3 text-sm font-semibold text-ink w-full text-center hover:border-brand hover:text-brand transition-colors block"
                 >
                   {plan.cta}

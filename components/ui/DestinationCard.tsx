@@ -7,6 +7,34 @@ const firstSentence = (t?: string | null) => t?.split(/(?<=[.!?])\s/)[0] ?? "";
 
 export default function DestinationCard({ dest, featured = false }: { dest: DestinationInfo; featured?: boolean }) {
   const text = dest.tagline ?? firstSentence(dest.resumen);
+  if (!featured) {
+    // Diseño de las cards del paso 2 del planner: foto arriba, nombre y frase debajo.
+    return (
+      <Link
+        href={`/destinos/${dest.slug}`}
+        aria-label={`Ver ${dest.name}`}
+        className="group flex flex-col overflow-hidden rounded-2xl border-2 border-brand/15 bg-white no-underline transition-colors hover:border-teal/60"
+      >
+        <span className="relative block aspect-[4/3] bg-linear-to-br from-teal to-brand">
+          {dest.image && (
+            <Image
+              src={dest.image}
+              alt={`${dest.name}, ${dest.state}${dest.tagline ? ` — ${dest.tagline}` : ""}`}
+              fill
+              className="object-cover"
+              sizes="(max-width: 640px) 100vw, (max-width: 1024px) 50vw, 33vw"
+            />
+          )}
+        </span>
+        <span className="block p-4">
+          <span className="block break-words font-bold text-ink">{dest.name}</span>
+          <span className="mb-1 block text-[11px] font-bold uppercase tracking-[1.5px] text-teal">{dest.macro} · {dest.state}</span>
+          {text && <span className="line-clamp-2 block text-sm text-muted">{text}</span>}
+        </span>
+      </Link>
+    );
+  }
+
   return (
     <Link
       href={`/destinos/${dest.slug}`}

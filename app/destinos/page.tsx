@@ -37,7 +37,7 @@ export default async function DestinosPage() {
                 <h2 id="cta-planner" className="font-heading font-extrabold !text-white !text-[clamp(24px,3vw,34px)]">Planifica tu próximo viaje a Brasil</h2>
                 <p className="mt-2 text-brand-light">Arma tu itinerario día por día, con actividades y presupuesto estimado, usando nuestra herramienta de planificación completamente gratis.</p>
               </div>
-              <Link href="/planner" className={`${primaryCta} shrink-0 text-center`}>Planificar mi viaje gratis →</Link>
+              <Link href="/plannerv2" className={`${primaryCta} shrink-0 text-center`}>Planificar mi viaje gratis →</Link>
             </div>
           </section>
         }

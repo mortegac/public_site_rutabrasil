@@ -98,7 +98,7 @@ export default function VivirEnBrasilPage() {
             <p className="text-brand-light mb-5 max-w-[560px] mx-auto">
               Antes de mudarte, recorre los destinos y estima costos reales. Arma tu viaje de exploración gratis.
             </p>
-            <Link href="/planner" className="inline-block bg-gold text-brand font-bold rounded-full px-8 py-3 no-underline hover:brightness-95 transition">
+            <Link href="/plannerv2" className="inline-block bg-gold text-brand font-bold rounded-full px-8 py-3 no-underline hover:brightness-95 transition">
               Crear mi ruta →
             </Link>
           </div>

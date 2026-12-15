@@ -79,7 +79,7 @@ El control migratorio terrestre se hace en el puesto que designa la [Policía Fe
 - [Portal Consular de Brasil](https://www.gov.br/mre/pt-br/assuntos/portal-consular) y el consulado brasileño de tu país.
 - [Policía Federal de Brasil](https://www.gov.br/pf/pt-br), responsable del control migratorio.
 
-Con los documentos en orden, arma tu itinerario día por día en el [planificador de RutaBrasil](/planner).`,
+Con los documentos en orden, arma tu itinerario día por día en el [planificador de RutaBrasil](/plannerv2).`,
   },
   {
     slug: "requisitos-para-viajar-a-brasil-desde-argentina",
@@ -146,7 +146,7 @@ Las reglas cambian. Vuelve a revisar estas páginas oficiales unos días antes d
 - [Argentina.gob.ar: autorización de viaje para menores](https://www.argentina.gob.ar/servicio/autorizacion-de-viaje-para-menores-de-edad)
 - [Ministerio de Salud de Argentina: fiebre amarilla](https://www.argentina.gob.ar/salud/fiebreamarilla)
 
-Con los documentos en orden, arma tu itinerario día por día en el [planificador de RutaBrasil](/planner).`,
+Con los documentos en orden, arma tu itinerario día por día en el [planificador de RutaBrasil](/plannerv2).`,
   },
   {
     slug: "requisitos-para-viajar-a-brasil-desde-chile",
@@ -215,7 +215,7 @@ Las reglas cambian. Vuelve a revisar estas páginas oficiales unos días antes d
 - [Ministerio de Salud de Chile: vacunación para el viajero](https://www.minsal.cl/vacunacion-para-el-viajero/)
 - [Aduanas de Chile: viajar al extranjero en vehículo particular](https://www.aduana.cl/recomendaciones-para-viajar-al-extranjero-en-vehiculo-particular/aduana/2017-07-17/133131.html)
 
-Con los documentos en orden, arma tu itinerario día por día en el [planificador de RutaBrasil](/planner).`,
+Con los documentos en orden, arma tu itinerario día por día en el [planificador de RutaBrasil](/plannerv2).`,
   },
   {
     slug: "requisitos-para-viajar-a-brasil-desde-uruguay",
@@ -285,7 +285,7 @@ Las reglas cambian; revisa estas páginas oficiales unos días antes de salir:
 - [Guía de circulación de vehículos del Mercosur en Brasil](https://www.gov.br/prf/pt-br/cartilha-mercosul-2023-versao-6-0-portugues.pdf)
 - [Prórroga de estadía ante la Polícia Federal](https://www.gov.br/pt-br/servicos/prorrogar-estada-no-brasil)
 
-Con los documentos en orden, arma tu itinerario día por día en el [planificador de RutaBrasil](/planner).`,
+Con los documentos en orden, arma tu itinerario día por día en el [planificador de RutaBrasil](/plannerv2).`,
   },
   {
     slug: "requisitos-para-viajar-a-brasil-desde-paraguay",
@@ -360,7 +360,7 @@ Las reglas cambian; revisa estas páginas oficiales unos días antes de salir:
 - [Autorización de viaje para menores, Poder Judicial](https://www.pj.gov.py/contenido/460-requisito-permiso-del-menor)
 - [Guía de circulación de vehículos del Mercosur en Brasil](https://www.gov.br/prf/pt-br/cartilha-mercosul-2023-versao-6-0-portugues.pdf)
 
-Con los documentos en orden, arma tu itinerario día por día en el [planificador de RutaBrasil](/planner).`,
+Con los documentos en orden, arma tu itinerario día por día en el [planificador de RutaBrasil](/plannerv2).`,
   },
   {
     slug: "requisitos-para-viajar-a-brasil-desde-peru",
@@ -420,7 +420,7 @@ Guarda los datos de la [Embajada del Perú en Brasil](https://www.gob.pe/embajad
 - [Superintendencia Nacional de Migraciones](https://www.gob.pe/migraciones)
 - [Prórroga de estadía ante la Polícia Federal](https://www.gov.br/pf/pt-br/assuntos/carta-de-servicos/migracao/prorrogar-estada-no-brasil)
 
-Las reglas cambian, así que revisa estos enlaces unos días antes de salir. Con los documentos listos, arma tu itinerario día por día en el [planificador de RutaBrasil](/planner).`,
+Las reglas cambian, así que revisa estos enlaces unos días antes de salir. Con los documentos listos, arma tu itinerario día por día en el [planificador de RutaBrasil](/plannerv2).`,
   },
   {
     slug: "requisitos-para-viajar-a-brasil-desde-colombia",
@@ -490,7 +490,7 @@ La [Embajada de Colombia en Brasil](https://brasil.embajada.gov.co/) enlaza a lo
 - [Fiebre amarilla, Embajada de Brasil en Bogotá](https://www.gov.br/mre/pt-br/embaixada-bogota/consular/extranjeros/fiebre-amarilla-col)
 - [Prórroga de estadía ante la Polícia Federal](https://www.gov.br/pf/pt-br/assuntos/carta-de-servicos/migracao/prorrogar-estada-no-brasil)
 
-Las reglas cambian, así que revisa estos enlaces unos días antes de salir. Con los documentos en orden, arma tu itinerario día por día en el [planificador de RutaBrasil](/planner).`,
+Las reglas cambian, así que revisa estos enlaces unos días antes de salir. Con los documentos en orden, arma tu itinerario día por día en el [planificador de RutaBrasil](/plannerv2).`,
   },
   {
     slug: "requisitos-para-viajar-a-brasil-desde-mexico",
@@ -565,6 +565,6 @@ Guarda el contacto de la [Embajada de México en Brasil](https://embamex.sre.gob
 - [Embajada de México en Brasil](https://embamex.sre.gob.mx/brasil/)
 - [Prórroga de estadía ante la Polícia Federal](https://www.gov.br/pf/pt-br/assuntos/carta-de-servicos/migracao/prorrogar-estada-no-brasil)
 
-Las reglas cambian, así que revisa estos enlaces unos días antes de salir. Con el pasaporte listo, arma tu itinerario día por día en el [planificador de RutaBrasil](/planner).`,
+Las reglas cambian, así que revisa estos enlaces unos días antes de salir. Con el pasaporte listo, arma tu itinerario día por día en el [planificador de RutaBrasil](/plannerv2).`,
   },
 ];

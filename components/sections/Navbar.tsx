@@ -175,7 +175,7 @@ export default function Navbar() {
 
             {/* CTA */}
             <Link
-              href="/planner"
+              href="/plannerv2"
               className="hidden sm:inline-flex items-center gap-1 bg-brand text-white font-bold text-[14px] px-5 py-[11px] rounded-full hover:opacity-90 transition-opacity"
             >
               Mi viaje →
@@ -210,7 +210,7 @@ export default function Navbar() {
               ))}
             </ul>
             <Link
-              href="/planner"
+              href="/plannerv2"
               className="mt-3 flex items-center justify-center bg-brand text-white font-bold text-[14px] px-5 py-3 rounded-full hover:opacity-90 transition-opacity"
               onClick={() => setMobileOpen(false)}
             >
