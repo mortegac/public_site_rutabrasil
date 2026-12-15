@@ -66,8 +66,8 @@ export default function SharedAgenda({ view, destino }: { view: TripView; destin
                       <p className="text-muted text-xs">Verifica los horarios, paradas y conexiones antes de salir.</p>
                     </li>
                   )}
-                  <li className="relative flex overflow-hidden rounded-2xl border border-[#e3d6b4] bg-white">
-                    <div className="relative w-24 shrink-0 bg-sand sm:w-36">
+                  <li className="relative flex flex-col overflow-hidden rounded-2xl border border-[#e3d6b4] bg-white sm:flex-row">
+                    <div className="relative h-44 w-full shrink-0 bg-sand sm:h-auto sm:w-36">
                       {/* eslint-disable-next-line @next/next/no-img-element */}
                       {src && <img src={src} alt="" loading="lazy" className="h-full w-full object-cover" />}
                       {shot && (
