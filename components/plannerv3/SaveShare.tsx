@@ -1,4 +1,5 @@
 import type { FormEvent } from "react";
+import PrivacyNotice from "@/components/ui/PrivacyNotice";
 import { emailLimitMessage } from "@/lib/plannerv2/api";
 import { tripPath } from "@/lib/plannerv2/format";
 import { track } from "@/lib/plannerv3/analytics";
@@ -52,6 +53,7 @@ export default function SaveShare({ p }: { p: Planner }) {
           </label>
           <div className="captcha"><Turnstile key={s.attempt} onToken={s.setToken} /></div>
           <p className="hint err" role="alert">{err("captcha") || err("form")}</p>
+          <PrivacyNotice className="mb-3" />
           <button type="submit" className="btn primary" disabled={s.sending || !s.ready}>{s.sending ? "Guardando…" : "Guardar mi viaje"}</button>
           <p className="hint">Al guardar aceptas que almacenemos tu correo, tu viaje y tu teléfono (si lo escribes) para enviarte el itinerario.</p>
         </form>

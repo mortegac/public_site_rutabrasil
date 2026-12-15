@@ -1,6 +1,7 @@
 "use client";
 
 import { useState } from "react";
+import PrivacyNotice from "@/components/ui/PrivacyNotice";
 import PhoneField from "@/components/plannerv2/PhoneField";
 import { formatPhone, isValidPhone } from "@/lib/plannerv2/phone";
 
@@ -179,6 +180,7 @@ function WaitlistModal({ plan, onClose }: { plan: string; onClose: () => void })
                 <input type="email" value={form.email} onChange={(e) => setForm({ ...form, email: e.target.value })} placeholder="nombre@dominio.com" className="mt-1 w-full border border-gray-300 rounded-lg px-3 py-2.5 text-sm font-normal outline-none focus:border-brand" />
               </label>
               <PhoneField dial={dial} phone={digits} onChange={(p) => { if (p.dial !== undefined) setDial(p.dial); if (p.phone !== undefined) setDigits(p.phone); }} />
+              <PrivacyNotice />
               {error && <p className="text-sm text-red-600">{error}</p>}
               <button type="submit" className="mt-2 bg-gold text-brand rounded-full px-6 py-3 text-sm font-bold hover:brightness-95 transition">Apuntarme a la lista →</button>
             </form>

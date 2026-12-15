@@ -1,4 +1,5 @@
 import { useEffect, useRef, type FormEvent } from "react";
+import PrivacyNotice from "@/components/ui/PrivacyNotice";
 import { emailLimitMessage } from "@/lib/plannerv2/api";
 import { tripPath } from "@/lib/plannerv2/format";
 import PhoneField from "../plannerv2/PhoneField";
@@ -78,6 +79,7 @@ export default function SaveDialog({ s }: { s: Save }) {
               <p className="help">Al guardar aceptas que almacenemos tus datos y tu viaje para enviarte el itinerario.</p>
             </>
           )}
+          <PrivacyNotice className="mb-3" />
           <div className="row">
             <button type="button" className="btn" onClick={s.close}>Cerrar</button>
             {s.step > 1 && <button type="button" className="btn" disabled={s.sending} onClick={() => s.go(s.step === 3 ? 2 : 1)}>Atrás</button>}

@@ -1,6 +1,7 @@
 "use client";
 
 import Link from "next/link";
+import PrivacyNotice from "@/components/ui/PrivacyNotice";
 import { useEffect, useRef, useState, type FormEvent, type ReactNode } from "react";
 import PhoneField from "@/components/plannerv2/PhoneField";
 import Turnstile from "@/components/plannerv2/Turnstile";
@@ -247,6 +248,8 @@ export default function SignupForm({ kind, defaultType }: { kind: SignupKind; de
         <Turnstile key={captchaRound} onToken={setToken} />
         {!token && errorText("captcha")}
       </div>
+
+      <PrivacyNotice className="mt-5" />
 
       {failure && (
         <p role="alert" className="mt-4 whitespace-pre-line rounded-lg border border-red-700 bg-red-50 p-3 text-sm font-semibold text-red-800">{failure}</p>

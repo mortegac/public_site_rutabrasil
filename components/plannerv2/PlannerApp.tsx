@@ -1,6 +1,7 @@
 "use client";
 
 import { useEffect, useRef, useSyncExternalStore, type FormEvent } from "react";
+import PrivacyNotice from "@/components/ui/PrivacyNotice";
 import { STEP, STEP_TITLES } from "@/lib/plannerv2/types";
 import { EmailStep, NameStep, PhoneStep } from "./ContactSteps";
 import DestinationStep from "./DestinationStep";
@@ -83,6 +84,7 @@ function Planner() {
               {step === STEP.email && <EmailStep {...contactProps} />}
               {step === STEP.name && <NameStep {...contactProps} />}
               {step === STEP.phone && <PhoneStep {...contactProps} onToken={p.setToken} />}
+              {step >= STEP.email && <PrivacyNotice className="mt-4" />}
               <ErrorText>{errors.preview}</ErrorText>
 
               <div className="sticky bottom-0 z-10 -mx-3 mt-4 flex gap-2 border-t border-brand/10 bg-cream p-3 sm:-mx-6 sm:px-6">
