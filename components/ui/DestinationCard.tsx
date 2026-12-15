@@ -29,7 +29,7 @@ export default function DestinationCard({ dest, featured = false }: { dest: Dest
         <span className="block p-4">
           <span className="block break-words font-bold text-ink">{dest.name}</span>
           <span className="mb-1 block text-[11px] font-bold uppercase tracking-[1.5px] text-teal">{dest.macro} · {dest.state}</span>
-          {text && <span className="line-clamp-2 block text-sm text-muted">{text}</span>}
+          {text && <span className="line-clamp-2 text-sm text-muted">{text}</span>}
         </span>
       </Link>
     );

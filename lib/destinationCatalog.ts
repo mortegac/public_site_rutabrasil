@@ -2,6 +2,7 @@
 // Destination → Place → Activity → PriceEntry y FoodVenue. Alimenta /destinos/<slug>.
 
 import { cacheLife } from "next/cache";
+import { extraPhoto } from "./destinationPhotos";
 import { ALL_DESTINATIONS } from "./destinations";
 
 const API_URL =
@@ -160,7 +161,7 @@ async function cachedDestinations(): Promise<DestinationInfo[]> {
       styles: parseStyles(d.estilosJson),
       bestSeason: d.mejorEpoca,
       tagline: extra?.tagline,
-      image: extra?.image,
+      image: extra?.image ?? extraPhoto(d.slug),
       resumen: fullNames(d.resumen),
       comoLlegar: fullNames(d.comoLlegar),
       loQueNadieTeCuenta: fullNames(d.loQueNadieTeCuenta),

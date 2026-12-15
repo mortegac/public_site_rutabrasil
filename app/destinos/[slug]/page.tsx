@@ -3,6 +3,7 @@ import Link from "next/link";
 import { notFound } from "next/navigation";
 import type { Metadata } from "next";
 import Navbar from "@/components/sections/Navbar";
+import { DESTINATION_PHOTO_CREDITS } from "@/lib/destinationPhotos";
 import Footer from "@/components/sections/Footer";
 import Badge from "@/components/ui/Badge";
 import PlacesMap, { MapsLink } from "@/components/ui/PlacesMap";
@@ -116,6 +117,14 @@ export default async function DestinoPage({
         {/* Hero */}
         <section className="relative h-[46vh] min-h-[440px] w-full bg-brand">
           {meta.image && <Image src={meta.image} alt={meta.name} fill priority className="object-cover" sizes="100vw" />}
+          {DESTINATION_PHOTO_CREDITS[meta.slug] && (
+            <p className="absolute bottom-2 right-4 z-10 max-w-[70%] text-right text-[11px] text-white/85">
+              Foto:{" "}
+              <a href={DESTINATION_PHOTO_CREDITS[meta.slug].sourceUrl} target="_blank" rel="noopener noreferrer" className="underline">{DESTINATION_PHOTO_CREDITS[meta.slug].author}</a>
+              {" · "}
+              <a href={DESTINATION_PHOTO_CREDITS[meta.slug].licenseUrl} target="_blank" rel="noopener noreferrer" className="underline">{DESTINATION_PHOTO_CREDITS[meta.slug].license}</a>
+            </p>
+          )}
           <div
             className="absolute inset-0"
             style={{ background: "linear-gradient(to top, rgba(6,78,59,.92) 0%, rgba(6,78,59,.25) 55%, rgba(6,78,59,.35) 100%)" }}
