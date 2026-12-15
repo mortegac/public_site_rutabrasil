@@ -112,6 +112,9 @@ export default function Footer() {
                 {l.label}
               </Link>
             ))}
+            <Link href="/sitemap" className="hover:text-white transition-colors">
+              Mapa del sitio
+            </Link>
             <span className="flex items-center gap-1">
               <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" strokeWidth="1.6" aria-hidden="true" width={17} height={17}>
                 <circle cx="12" cy="12" r="9" />
