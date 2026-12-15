@@ -9,17 +9,8 @@ const DESCRIPTION =
 
 export const metadata = pageMetadata("/partners/afiliados", TITLE, DESCRIPTION);
 
-const RATES = [
-  ["RutaPass (precio de referencia US$4,90)", "30%"],
-  ["RutaPlanner Pro (precio de referencia US$19,90)", "25%"],
-  ["RutaPlanner Premium (precio de referencia US$59,90)", "15%"],
-  ["Guías digitales", "30%"],
-  ["Reservas turísticas", "Según margen disponible"],
-  ["Negocios referidos a RutaBusiness", "20% durante los primeros 6 meses"],
-];
-
 const FAQS = [
-  { q: "¿Cuánto puedo ganar con RutaPartners?", a: "No lo sabemos y no prometemos ingresos. Las tasas publicadas son una propuesta pendiente de validación y el programa todavía no genera ni paga comisiones." },
+  { q: "¿Cuánto puedo ganar con RutaPartners?", a: "No lo sabemos y no prometemos ingresos. Las tasas de comisión son una propuesta pendiente de validación y el programa todavía no genera ni paga comisiones." },
   { q: "¿Sobre qué monto se calcularía la comisión?", a: "Sobre ingresos elegibles efectivamente cobrados, descontando devoluciones e impuestos aplicables según las condiciones. No se paga por registros." },
   { q: "¿Recibo mi enlace al enviar la solicitud?", a: "No. La solicitud se revisa manualmente y todavía no existen enlaces de seguimiento, códigos promocionales ni panel." },
   { q: "¿Tengo que invertir dinero?", a: "La propuesta no contempla inversión inicial y enviar la solicitud no tiene costo." },
@@ -69,29 +60,6 @@ export default function AfiliadosPage() {
 
       <Section id="recorrido" title="Tu recorrido como partner">
         <Journey tone="teal" steps={AFFILIATE_STEPS} />
-      </Section>
-
-      <Section id="comisiones" title="Comisiones propuestas" lead="Propuesta pendiente de validación. No es una oferta vigente ni una promesa de ingresos.">
-        <table className="w-full max-w-[760px] border-collapse bg-white text-left text-sm">
-          <caption className="sr-only">Comisiones propuestas por producto, pendientes de validación</caption>
-          <thead>
-            <tr className="bg-brand text-white">
-              <th scope="col" className="p-3">Producto</th>
-              <th scope="col" className="p-3">Comisión propuesta</th>
-            </tr>
-          </thead>
-          <tbody>
-            {RATES.map(([product, rate]) => (
-              <tr key={product} className="border-b border-sand-dark">
-                <th scope="row" className="p-3 font-medium">{product}</th>
-                <td className="p-3 font-bold">{rate}</td>
-              </tr>
-            ))}
-          </tbody>
-        </table>
-        <p className="mt-3 max-w-[760px] text-sm text-muted">
-          También se propone una ventana de atribución de 30 días y la exclusión de autorreferidos. Las condiciones definitivas se publicarán antes de activar el programa.
-        </p>
       </Section>
 
       <Section id="solicitud" title="Envía tu solicitud" lead="La revisamos manualmente. No se crea una cuenta ni se envía un correo automático.">
