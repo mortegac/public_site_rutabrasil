@@ -71,9 +71,9 @@ export default function SharedAgenda({ view, destino }: { view: TripView; destin
                       {/* eslint-disable-next-line @next/next/no-img-element */}
                       {src && <img src={src} alt="" loading="lazy" className="h-full w-full object-cover" />}
                       {shot && (
-                        <a href={shot.url} target="_blank" rel="noopener noreferrer" className="absolute inset-0" title={`Foto: ${shot.author} · ${shot.license}`}>
-                          <span className="sr-only">Foto: {shot.author} ({shot.license}, se abre en otra pestaña)</span>
-                        </a>
+                        <div className="absolute inset-0" title={`Foto: ${shot.author} · ${shot.license}`}>
+                          <span className="sr-only">Foto: {shot.author} ({shot.license})</span>
+                        </div>
                       )}
                     </div>
                     <div className="min-w-0 flex-1 space-y-1 p-4">
