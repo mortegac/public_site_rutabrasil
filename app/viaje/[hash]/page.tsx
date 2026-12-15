@@ -4,6 +4,8 @@ import type { Metadata } from "next";
 import Navbar from "@/components/sections/Navbar";
 import Footer from "@/components/sections/Footer";
 import ShareActions from "./ShareActions";
+import SharedAgenda from "@/components/sharedTrip/SharedAgenda";
+import { buildTripView } from "@/lib/sharedTripView";
 import {
   decodeTripHash,
   fetchSharedTrip,
@@ -62,6 +64,7 @@ export default async function SharedTripPage({
   const trip = await fetchSharedTrip(id);
   if (!trip) notFound();
 
+  const view = await buildTripView(trip);
   const viajeros = (trip.adultos ?? 0) + (trip.ninos ?? 0);
   const diasConActividades = trip.itinerario.filter(
     (d) => d.actividades.length > 0
@@ -152,43 +155,7 @@ export default async function SharedTripPage({
               >
                 Día a día con horarios y costos
               </h2>
-              <div className="flex flex-col gap-6">
-                {diasConActividades.map((d) => (
-                  <article
-                    key={d.dia}
-                    className="bg-white rounded-2xl border border-gray-100 p-6"
-                  >
-                    <p className="text-teal text-[10px] font-bold tracking-[1.5px] uppercase">
-                      Día {d.dia}
-                    </p>
-                    <h3 className="font-heading font-bold text-ink text-xl mb-4">
-                      {d.tema || "Día libre"}
-                    </h3>
-                    <ul className="flex flex-col divide-y divide-gray-100">
-                      {d.actividades.map((a, idx) => (
-                        <li key={idx} className="py-3 flex gap-4 items-baseline">
-                          <span className="text-teal text-sm font-bold w-14 shrink-0">
-                            {a.time}
-                          </span>
-                          <div className="min-w-0">
-                            <p className="font-semibold text-ink">{a.title}</p>
-                            <p className="text-muted text-sm">
-                              {a.cost === null ? null : a.cost > 0 ? (
-                                formatBRL(a.cost)
-                              ) : (
-                                <span className="inline-block bg-[#faf1f1] text-[#bf8080] border border-[#b9e0cb] font-medium text-[10.5px] tracking-[.8px] px-2 py-px rounded-xl align-[1px]">
-                                  GRATIS
-                                </span>
-                              )}
-                              {a.note ? `${a.cost === null ? "" : " · "}${a.note}` : ""}
-                            </p>
-                          </div>
-                        </li>
-                      ))}
-                    </ul>
-                  </article>
-                ))}
-              </div>
+              <SharedAgenda view={view} destino={trip.destino} />
             </section>
           )}
 
@@ -210,7 +177,7 @@ export default async function SharedTripPage({
           </section>
 
           <p className="text-muted text-xs mt-8 text-center">
-            Itinerario demostrativo y editable; verifica disponibilidad,
+            Itinerario demostrativo, de solo lectura; verifica disponibilidad,
             horarios y precios antes de viajar.
           </p>
         </div>
