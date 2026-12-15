@@ -43,8 +43,8 @@ export default function SharedAgenda({ view, destino }: { view: TripView; destin
               return (
                 <Fragment key={i}>
                   {prev && (
-                    <li className="relative ml-8 space-y-2 border-l-2 border-dashed border-[#e3d6b4] py-3 pl-6 text-sm text-ink" aria-label="Cómo llegar a la siguiente actividad">
-                      {Number.isFinite(direct) && <span className="absolute left-[-1px] top-1/2 -translate-x-1/2 -translate-y-1/2 whitespace-nowrap rounded-full border border-[#e3d6b4] bg-cream px-1.5 py-0.5 text-[11px] font-bold text-muted" title={`En línea recta desde ${prev.title}`}>{km(direct)}</span>}
+                    <li className="relative ml-8 space-y-2 border-l-2 border-dashed border-[#e3d6b4] py-3 pl-8 text-sm text-ink" aria-label="Cómo llegar a la siguiente actividad">
+                      {Number.isFinite(direct) && <span className="absolute left-[-1px] top-1/2 -translate-x-1/2 -translate-y-1/2 flex flex-col items-center whitespace-nowrap rounded-2xl border border-[#e3d6b4] bg-cream px-2 py-1 text-center text-[11px] font-bold leading-tight text-muted" title={`En línea recta desde ${prev.title}`}><span className="text-sm">{km(direct).split(" ")[0]}</span><span>{km(direct).split(" ")[1]}</span></span>}
                       <h4 className="flex items-center gap-2 font-bold"><Icon name="bus" /> Traslado en transporte público</h4>
                       {direct < 600 ? (
                         <p className="flex items-center gap-2 font-semibold text-brand"><Icon name="walk" /> Está cerca: unos {walkMin(direct)} min caminando</p>
