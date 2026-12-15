@@ -14,6 +14,7 @@ import { CHECKLIST_POSTS } from "./posts-checklist";
 import { RIO_POSTS } from "./posts-rio";
 import { RIO_POSTS_2 } from "./posts-rio-2";
 import { TRAMITE_POSTS } from "./posts-tramites";
+import { VIVIR_POSTS } from "./posts-vivir";
 import { withRelated } from "./posts-rio-related";
 
 // Verified Unsplash CDN URLs for Florianópolis locations (all HTTP 200 confirmed)
@@ -741,6 +742,7 @@ En el planificador de RutaBrasil cada actividad trae su precio real en reales, y
   },
   ...CHECKLIST_POSTS,
   ...TRAMITE_POSTS,
+  ...VIVIR_POSTS,
   ...withRelated([...RIO_POSTS, ...RIO_POSTS_2]),
 ];
 
