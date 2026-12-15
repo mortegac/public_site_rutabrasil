@@ -1,15 +1,14 @@
 import type { MetadataRoute } from "next";
-import { ALL_DESTINATIONS } from "@/lib/destinations";
+import { fetchDestinationList } from "@/lib/destinationCatalog";
 import { BLOG_POSTS } from "@/lib/posts";
 import { SITE_URL } from "@/lib/site";
 import { LEGAL_LINKS } from "@/lib/legal-links";
 
 const BASE = SITE_URL;
 
-export default function sitemap(): MetadataRoute.Sitemap {
-  const destinations = ALL_DESTINATIONS.map((d) => ({
+export default async function sitemap(): Promise<MetadataRoute.Sitemap> {
+  const destinations = (await fetchDestinationList()).map((d) => ({
     url: `${BASE}/destinos/${d.slug}`,
-    lastModified: new Date(),
     changeFrequency: "monthly" as const,
     priority: 0.7,
   }));
@@ -52,6 +51,14 @@ export default function sitemap(): MetadataRoute.Sitemap {
       changeFrequency: "monthly",
       priority: 0.6,
     },
+    ...[
+      "/partners/afiliados",
+      "/business",
+      "/business/alojamientos",
+      "/business/restaurantes",
+      "/business/operadores-turisticos",
+      "/business/transporte",
+    ].map((path) => ({ url: `${BASE}${path}`, changeFrequency: "monthly" as const, priority: 0.6 })),
     ...LEGAL_LINKS.map((l) => ({ url: `${BASE}${l.href}`, changeFrequency: "yearly" as const, priority: 0.2 })),
     ...destinations,
     ...blogPosts,

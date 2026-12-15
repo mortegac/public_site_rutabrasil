@@ -8,7 +8,7 @@ const API_KEY = "da2-uyubpmighzbqji4ilhprcfoyby";
 
 export class ApiError extends Error {}
 
-async function gql<T>(query: string, variables?: Record<string, unknown>): Promise<T> {
+export async function gql<T>(query: string, variables?: Record<string, unknown>): Promise<T> {
   const res = await fetch(API_URL, {
     method: "POST",
     headers: { "content-type": "application/json", "x-api-key": API_KEY },

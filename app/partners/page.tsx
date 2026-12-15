@@ -1,103 +1,89 @@
 import Link from "next/link";
-import type { Metadata } from "next";
-import Navbar from "@/components/sections/Navbar";
-import Footer from "@/components/sections/Footer";
+import { CardGrid, Section, Shell, pageMetadata, primaryCta, secondaryCta } from "@/components/partners/ui";
 
-export const metadata: Metadata = {
-  title: "RutaBusiness · RutaPartners — Programa comercial",
-  description:
-    "Conecta tu negocio turístico en Brasil con viajeros de Latinoamérica. Alianzas para proveedores, guías y colaboradores de RutaBrasil.",
-  alternates: { canonical: "/partners" },
-};
+const TITLE = "RutaBusiness y RutaPartners: programas comerciales";
+const DESCRIPTION =
+  "Dos programas en preparación: RutaBusiness para negocios turísticos en Brasil y RutaPartners para creadores, agencias y afiliados de Latinoamérica.";
 
-const PERFILES = [
-  { t: "Negocios turísticos en Brasil", d: "Posadas, operadores de tours, transporte y experiencias que quieran llegar a viajeros de Chile, Argentina y el resto de Latinoamérica." },
-  { t: "Guías y colaboradores", d: "Creadores de contenido, guías locales y asesores que aporten valor a la comunidad y al catálogo de RutaBrasil." },
-  { t: "Alianzas de datos", d: "Plataformas que quieran integrar presupuestos, destinos o conversión de moneda vía nuestra API." },
+export const metadata = pageMetadata("/partners", TITLE, DESCRIPTION);
+
+const FAQS = [
+  { q: "¿Cuál es la diferencia entre RutaBusiness y RutaPartners?", a: "RutaBusiness es para quien presta un servicio turístico en Brasil. RutaPartners es para quien recomienda RutaBrasil a su comunidad de viajeros en Latinoamérica." },
+  { q: "¿Los programas ya están funcionando?", a: "Todavía no. Recibimos solicitudes y las revisamos manualmente. El portal, los enlaces de seguimiento, los pagos y las comisiones no están operativos." },
+  { q: "¿Cuesta algo enviar una solicitud?", a: "No. No se realiza ningún cobro. Los planes comerciales son propuestas pendientes de validación." },
+  { q: "¿Puedo participar en los dos programas?", a: "Sí, puedes enviar una solicitud en cada uno. Cada solicitud se revisa por separado." },
 ];
 
-const BENEFICIOS = [
-  "Presencia ante viajeros con alta intención de compra, ya planificando su viaje.",
-  "Aparición en el catálogo y en los itinerarios del RutaPlanner.",
-  "Modelo transparente: precios referenciales y fuentes trazadas.",
-  "Captación directa a través de la comunidad y los canales de RutaBrasil.",
+const PROGRAMS = [
+  {
+    href: "/business",
+    name: "RutaBusiness",
+    claim: "Más viajeros. Más oportunidades.",
+    text: "Para alojamientos, restaurantes, operadores turísticos, transporte y otros servicios en Brasil.",
+    cta: "Registrar mi negocio",
+    icon: "M4 21V9l8-6 8 6v12M9 21v-6h6v6",
+  },
+  {
+    href: "/partners/afiliados",
+    name: "RutaPartners",
+    claim: "Tu comunidad. Tus oportunidades.",
+    text: "Para creadores de contenido, agencias de viajes, embajadores y afiliados digitales.",
+    cta: "Quiero ser partner",
+    icon: "M9 8a3 3 0 1 0 0-.01M3 20c0-3.3 2.7-6 6-6s6 2.7 6 6M16 5.5a3 3 0 0 1 0 5.5M18 14.5c1.8.9 3 2.9 3 5.5",
+  },
 ];
 
 export default function PartnersPage() {
   return (
-    <>
-      <Navbar />
-      <main className="bg-cream">
-        {/* Hero */}
-        <section className="bg-brand text-white">
-          <div className="max-w-[1100px] mx-auto px-[5%] py-20">
-            <p className="text-gold text-xs font-bold tracking-[2px] uppercase mb-3">RUTABUSINESS · RUTAPARTNERS</p>
-            <h1 className="font-heading font-extrabold text-4xl md:text-5xl leading-tight max-w-[720px]">
-              Conecta con viajeros de Latinoamérica.
-            </h1>
-            <p className="text-brand-light text-lg mt-4 max-w-[640px]">
-              Si tienes un negocio turístico en Brasil o quieres colaborar con RutaBrasil, esta es nuestra propuesta
-              comercial. La red de proveedores está en desarrollo: súmate temprano.
-            </p>
-            <a
-              href="https://wa.me/56999398171?text=Hola%2C%20quiero%20conocer%20el%20programa%20RutaPartners"
-              target="_blank"
-              rel="noopener noreferrer"
-              className="inline-block mt-7 bg-gold text-brand font-bold rounded-full px-8 py-3 no-underline hover:brightness-95 transition"
-            >
-              Hablar por WhatsApp →
-            </a>
-          </div>
-        </section>
+    <Shell
+      crumbs={[{ name: "Programas comerciales", path: "/partners" }]}
+      eyebrow="Crezcamos juntos"
+      title="Brasil conecta. Nosotros también."
+      intro="Estamos construyendo una red que une a los negocios turísticos de Brasil, a quienes comparten sus viajes y a viajeros de toda Latinoamérica."
+      service={{ name: "Programas comerciales de RutaBrasil", description: DESCRIPTION }}
+      faqs={FAQS}
+      actions={
+        <>
+          <Link href="/business" className={primaryCta}>Tengo un negocio</Link>
+          <Link href="/partners/afiliados" className={secondaryCta}>Quiero ser partner</Link>
+        </>
+      }
+    >
+      <Section id="programas" title="Elige tu programa">
+        <ul className="grid gap-5 md:grid-cols-2">
+          {PROGRAMS.map((p) => (
+            <li key={p.href} className="flex flex-col items-start rounded-2xl border border-sand-dark bg-white p-7">
+              <svg viewBox="0 0 24 24" className="mb-4 h-9 w-9 text-teal" fill="none" stroke="currentColor" strokeWidth="2" strokeLinecap="round" strokeLinejoin="round" aria-hidden="true">
+                <path d={p.icon} />
+              </svg>
+              <p className="text-xs font-bold uppercase tracking-[0.18em] text-brand">{p.name}</p>
+              <h3 className="font-heading font-extrabold !mb-2 !mt-1 !text-2xl">{p.claim}</h3>
+              <p className="mb-6 text-muted">{p.text}</p>
+              <Link href={p.href} className="mt-auto rounded-full bg-brand px-7 py-3 font-bold text-white hover:bg-brand-dark">{p.cta}</Link>
+            </li>
+          ))}
+        </ul>
+      </Section>
 
-        <div className="max-w-[1100px] mx-auto px-[5%] py-14">
-          {/* Perfiles */}
-          <section className="mb-14">
-            <h2 className="font-heading font-extrabold text-ink text-2xl mb-6">¿Para quién es?</h2>
-            <div className="grid grid-cols-1 md:grid-cols-3 gap-4">
-              {PERFILES.map((p) => (
-                <article key={p.t} className="bg-white rounded-xl border border-[#efe7d2] p-6">
-                  <h3 className="font-heading font-bold text-ink text-lg mb-2">{p.t}</h3>
-                  <p className="text-muted text-sm leading-snug">{p.d}</p>
-                </article>
-              ))}
-            </div>
-          </section>
+      <Section id="ciclo" title="Cómo queremos crecer" lead="Es nuestra visión, no un resultado demostrado.">
+        <CardGrid
+          items={[
+            { title: "Afiliados atraen viajeros", text: "Cada recomendación acerca a más personas a planificar su viaje a Brasil." },
+            { title: "Viajeros arman itinerarios", text: "Con RutaPlanner deciden dónde dormir, qué hacer y cómo moverse." },
+            { title: "Los negocios ganan oportunidades", text: "Las ofertas pertinentes llegan cuando el viajero está decidiendo." },
+            { title: "La plataforma mejora", text: "Los ingresos permiten sumar guías, destinos y herramientas, y atraer a más colaboradores." },
+          ]}
+        />
+      </Section>
 
-          {/* Beneficios */}
-          <section className="mb-14">
-            <h2 className="font-heading font-extrabold text-ink text-2xl mb-6">Qué ofrecemos</h2>
-            <ul className="bg-white rounded-xl border border-[#efe7d2] p-6 flex flex-col gap-3 max-w-[760px]">
-              {BENEFICIOS.map((b) => (
-                <li key={b} className="flex items-start gap-3 text-ink text-[15px]">
-                  <span className="text-teal font-bold mt-0.5">✓</span>
-                  <span>{b}</span>
-                </li>
-              ))}
-            </ul>
-            <p className="text-sm text-muted mt-3">
-              Los planes comerciales están en validación; no se promocionan como operativos hasta confirmar disponibilidad.
-            </p>
-          </section>
-
-          {/* CTA */}
-          <div className="bg-[#e8f3ee] rounded-2xl p-8 text-center">
-            <h2 className="font-heading font-extrabold text-ink text-2xl mb-2">¿Sumamos tu negocio al mapa?</h2>
-            <p className="text-muted mb-5 max-w-[560px] mx-auto">
-              Cuéntanos qué ofreces y te contactamos para evaluar una alianza.
-            </p>
-            <div className="flex gap-3 justify-center flex-wrap">
-              <a href="https://wa.me/56999398171?text=Hola%2C%20quiero%20ser%20partner%20de%20RutaBrasil" target="_blank" rel="noopener noreferrer" className="inline-block bg-brand text-white font-bold rounded-full px-7 py-3 no-underline hover:bg-brand-dark transition">
-                Postular mi negocio →
-              </a>
-              <Link href="/" className="inline-block border border-gray-300 rounded-full px-7 py-3 text-sm font-semibold text-ink hover:border-brand hover:text-brand transition">
-                Volver al inicio
-              </Link>
-            </div>
-          </div>
+      <Section id="datos" title="Alianzas de datos" lead="Si tu plataforma quiere integrar presupuestos, destinos o conversión de moneda mediante nuestra API, conversemos. Evaluamos cada caso de forma individual.">
+        <div className="flex flex-wrap gap-4">
+          <a href="mailto:hola@rutabrasil.co?subject=Alianza%20de%20datos" className="font-bold text-brand underline">hola@rutabrasil.co</a>
+          <a href="https://wa.me/56999398171?text=Hola%2C%20quiero%20conocer%20los%20programas%20de%20RutaBrasil" target="_blank" rel="noopener noreferrer" className="font-bold text-brand underline">
+            Hablar por WhatsApp
+          </a>
         </div>
-      </main>
-      <Footer />
-    </>
+      </Section>
+    </Shell>
   );
 }

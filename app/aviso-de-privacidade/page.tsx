@@ -15,6 +15,7 @@ export default function Page() {
       <h2>Qué datos recogemos</h2>
       <ul>
         <li>Cuando guardas un viaje en el planificador: correo, nombre y teléfono si los escribes, país de origen, preferencias e itinerario del viaje, y si aceptaste recibir novedades.</li>
+        <li>Cuando postulas a RutaBusiness o RutaPartners: los datos de contacto, del negocio o del perfil que escribas en el formulario y la fecha en que aceptaste este aviso. Los usamos para revisar tu solicitud y contactarte.</li>
         <li>En tu navegador: idioma, país elegido, el borrador de tu viaje y un identificador aleatorio.</li>
         <li>Datos de navegación y del dispositivo que recogen las herramientas de medición y seguridad.</li>
       </ul>

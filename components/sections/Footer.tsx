@@ -32,6 +32,8 @@ const COLS = [
       { label: "Apps esenciales", href: "/#preguntas" },
       { label: "Visas y residencia", href: "/#vivir-en-brasil" },
       { label: "Costo de vida", href: "/#vivir-en-brasil" },
+      { label: "Registra tu negocio", href: "/business" },
+      { label: "Programa de afiliados", href: "/partners/afiliados" },
     ],
   },
 ];
