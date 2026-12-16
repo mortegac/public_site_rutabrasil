@@ -8,7 +8,7 @@ export type PlannerPrefillField = keyof PlannerPrefill;
 export const PLANNER_DEFAULT_ORIGIN = "https://planner.rutabrasil.co";
 export const PLANNER_LANDING = "https://www.rutabrasil.co/planner";
 // Mismo rango que el generador de la PWA (LIMITS.days en plannerPWA/lib/engine/types.ts).
-export const PLANNER_DAYS = { min: 1, max: 14 } as const;
+export const PLANNER_DAYS = { min: 1, max: 15 } as const;
 const SLUG_MAX = 60;
 const SLUG_RE = /^[a-z0-9]+(?:-[a-z0-9]+)*$/;
 const DAYS_RE = /^[1-9][0-9]*$/;

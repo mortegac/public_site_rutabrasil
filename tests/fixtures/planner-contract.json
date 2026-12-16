@@ -3,7 +3,7 @@
   "origin": "https://planner.rutabrasil.co",
   "days": {
     "min": 1,
-    "max": 14
+    "max": 15
   },
   "build": [
     {
@@ -38,7 +38,7 @@
     {
       "id": "QA-09b",
       "prefill": {
-        "dias": 15
+        "dias": 16
       },
       "url": "https://planner.rutabrasil.co/crear"
     },
@@ -126,14 +126,14 @@
     },
     {
       "id": "QA-09-over",
-      "search": "dias=15",
+      "search": "dias=16",
       "expected": {}
     },
     {
       "id": "QA-09-ok",
-      "search": "dias=14",
+      "search": "dias=15",
       "expected": {
-        "dias": 14
+        "dias": 15
       }
     },
     {

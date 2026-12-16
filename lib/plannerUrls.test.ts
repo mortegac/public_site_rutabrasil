@@ -35,7 +35,7 @@ test("origen configurable validado", () => {
 
 test("días: solo enteros decimales en rango", () => {
   assert.equal(parsePlannerDays("7"), 7);
-  for (const bad of ["07", "0", "-1", "1e1", "7.0", " 7", "0x7", "15", "", "٣"]) assert.equal(parsePlannerDays(bad), undefined, bad);
+  for (const bad of ["07", "0", "-1", "1e1", "7.0", " 7", "0x7", "16", "", "٣"]) assert.equal(parsePlannerDays(bad), undefined, bad);
   assert.equal(parsePlannerDays(NaN), undefined);
   assert.equal(parsePlannerDays(Infinity), undefined);
 });

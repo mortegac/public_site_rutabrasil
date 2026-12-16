@@ -31,7 +31,7 @@ Nuevos: `lib/plannerUrls.ts`, `lib/plannerLinks.ts`, `lib/plannerAnalytics.ts`, 
 Modificados: `Navbar`, `Hero`, `SolutionsSection`, `TripPlannerForm`, `ui/Button` (exporta estilos), `app/destinos/[slug]/page.tsx`, `app/blog/[slug]/page.tsx`, `app/sitemap.ts`, `next.config.ts` (rewrite condicional + header), `package.json` (`npm test`), `tsconfig.json` (`allowImportingTsExtensions`).
 
 ## Contrato
-- `origen` ISO2 minúsculas (lista del formulario: ar cl uy py bo pe co ec ve mx es; "Otro país" omite el parámetro), `destino` slug (formato + catálogo estático `ALL_DESTINATIONS` en el formulario), `dias` entero 1–14 (mismo rango que `LIMITS.days` de la PWA). Valores inválidos se descartan, nunca se concatenan.
+- `origen` ISO2 minúsculas (lista del formulario: ar cl uy py bo pe co ec ve mx es; "Otro país" omite el parámetro), `destino` slug (formato + catálogo estático `ALL_DESTINATIONS` en el formulario), `dias` entero 1–15 (mismo rango que `LIMITS.days` de la PWA). Valores inválidos se descartan, nunca se concatenan.
 - Fixture: `tests/fixtures/planner-contract.json` (el de la PWA `tests/fixtures/planner-contract.json` no existía). Casos QA-03, 07, 08, 09, 10. Copiar tal cual al repo PWA.
 
 ## Analítica
@@ -44,7 +44,7 @@ Modificados: `Navbar`, `Hero`, `SolutionsSection`, `TripPlannerForm`, `ui/Button
 - QA-04 (parcial): guía Maragogi enlaza `/crear?destino=maragogi`; la preselección en la PWA depende de PWA.
 - QA-05: tarjeta → `/planner` (200, title, H1 único, canonical `https://www.rutabrasil.co/planner`, en `sitemap.xml`, JSON-LD WebPage/WebApplication/FAQPage con FAQ visible).
 - QA-06: CTAs de la landing → PWA `/crear`.
-- QA-09 (lado web): días 0, -3, 7.5, 99 y vacío bloquean el envío con error en el campo y foco; `npm test` cubre 15, 1e1, 07, etc.
+- QA-09 (lado web): días 0, -3, 7.5, 99 y vacío bloquean el envío con error en el campo y foco; `npm test` cubre 16, 1e1, 07, etc.
 - QA-20 (lado web): landing SSR/canonical/sitemap OK; `/planner.html` con `X-Robots-Tag: noindex`.
 - QA-21: foco visible por teclado, sin desbordes a 360 px.
 - QA-22: con flag `false` `/planner` sirve el wizard estático y todos los CTAs vuelven a `/plannerv2`.
