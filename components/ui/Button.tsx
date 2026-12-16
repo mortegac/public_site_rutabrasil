@@ -11,7 +11,7 @@ interface ButtonProps {
   external?: boolean;
 }
 
-const styles: Record<Variant, string> = {
+export const buttonStyles: Record<Variant, string> = {
   primary:
     "inline-flex items-center gap-2 bg-gold text-brand border-0 rounded-full px-7 py-[14px] font-bold transition-opacity hover:opacity-90 active:scale-95",
   outline:
@@ -27,7 +27,7 @@ export default function Button({
   className = "",
   external,
 }: ButtonProps) {
-  const cls = `${styles[variant]} ${className}`;
+  const cls = `${buttonStyles[variant]} ${className}`;
 
   if (href) {
     return (

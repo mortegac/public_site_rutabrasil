@@ -1,6 +1,8 @@
 import Image from "next/image";
 import { type ReactNode } from "react";
-import Button from "@/components/ui/Button";
+import Button, { buttonStyles } from "@/components/ui/Button";
+import PlannerLink from "@/components/planner/PlannerLink";
+import { createHref, isHandoffOn } from "@/lib/plannerLinks";
 import Eyebrow from "@/components/ui/Eyebrow";
 import Heading from "@/components/ui/Heading";
 
@@ -24,9 +26,15 @@ export default function Hero({ children }: { children?: ReactNode }) {
             Todo tu viaje, en un solo lugar.
           </p>
           <div className="flex flex-wrap gap-3">
-            <Button href="/plannerv2" variant="primary">
-              Crea tu viaje personalizado →
-            </Button>
+            {isHandoffOn() ? (
+              <PlannerLink href={createHref()} placement="home_hero" intent="create" className={buttonStyles.primary}>
+                Crea tu viaje personalizado →
+              </PlannerLink>
+            ) : (
+              <Button href="/plannerv2" variant="primary">
+                Crea tu viaje personalizado →
+              </Button>
+            )}
           </div>
         </div>
       </div>

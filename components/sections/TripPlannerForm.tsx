@@ -2,6 +2,8 @@
 
 import { useState } from 'react';
 import { ALL_DESTINATIONS } from '@/lib/destinations';
+import { isHandoffOn } from '@/lib/plannerLinks';
+import QuickPlannerForm from './QuickPlannerForm';
 
 const ORIGINS = [
   'Argentina', 'Chile', 'Uruguay', 'Paraguay', 'Bolivia',
@@ -10,6 +12,11 @@ const ORIGINS = [
 ];
 
 export default function TripPlannerForm() {
+  // Flag encendido: entrega a la PWA. Apagado: formulario previo, sin cambios.
+  return isHandoffOn() ? <QuickPlannerForm /> : <LegacyTripPlannerForm />;
+}
+
+function LegacyTripPlannerForm() {
   const [origin, setOrigin] = useState('Chile');
   const [destination, setDestination] = useState('maragogi');
   const [days, setDays] = useState(7);

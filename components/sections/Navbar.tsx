@@ -4,6 +4,8 @@ import { useState, useEffect, useRef } from "react";
 import Image from "next/image";
 import Link from "next/link";
 import CountryList from "@/components/ui/CountryList";
+import PlannerLink from "@/components/planner/PlannerLink";
+import { myTripHref } from "@/lib/plannerLinks";
 import { COUNTRIES, countryEmoji, countryName } from "@/lib/countries";
 
 const NAV_LINKS = [
@@ -174,12 +176,14 @@ export default function Navbar() {
             </div>
 
             {/* CTA */}
-            <Link
-              href="/plannerv2"
-              className="hidden sm:inline-flex items-center gap-1 bg-brand text-white font-bold text-[14px] px-5 py-[11px] rounded-full hover:opacity-90 transition-opacity"
+            <PlannerLink
+              href={myTripHref()}
+              placement="header_my_trip"
+              intent="resume"
+              className="hidden sm:inline-flex items-center gap-1 bg-brand text-white font-bold text-[14px] px-5 py-[11px] rounded-full hover:opacity-90 transition-opacity focus-visible:outline-2 focus-visible:outline-offset-2 focus-visible:outline-teal"
             >
               Mi viaje →
-            </Link>
+            </PlannerLink>
 
             {/* Mobile hamburger */}
             <button
@@ -209,13 +213,15 @@ export default function Navbar() {
                 </li>
               ))}
             </ul>
-            <Link
-              href="/plannerv2"
-              className="mt-3 flex items-center justify-center bg-brand text-white font-bold text-[14px] px-5 py-3 rounded-full hover:opacity-90 transition-opacity"
-              onClick={() => setMobileOpen(false)}
+            <PlannerLink
+              href={myTripHref()}
+              placement="header_my_trip"
+              intent="resume"
+              className="mt-3 flex items-center justify-center bg-brand text-white font-bold text-[14px] px-5 py-3 rounded-full hover:opacity-90 transition-opacity focus-visible:outline-2 focus-visible:outline-offset-2 focus-visible:outline-teal"
+              onNavigate={() => setMobileOpen(false)}
             >
               Mi viaje →
-            </Link>
+            </PlannerLink>
           </div>
         )}
       </header>
