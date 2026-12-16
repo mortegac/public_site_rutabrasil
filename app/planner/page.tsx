@@ -1,10 +1,13 @@
 import type { Metadata } from "next";
 import Image from "next/image";
-import Link from "next/link";
 import Navbar from "@/components/sections/Navbar";
 import Footer from "@/components/sections/Footer";
 import PlannerLink from "@/components/planner/PlannerLink";
 import LandingViewTracker from "@/components/planner/LandingViewTracker";
+import ToolsGrid from "@/components/sections/ToolsGrid";
+import ExampleItinerary from "@/components/planner/ExampleItinerary";
+import LandingFaq from "@/components/planner/LandingFaq";
+import { FAQS } from "@/components/planner/landingContent";
 import { buttonStyles } from "@/components/ui/Button";
 import { plannerCreateUrl } from "@/lib/plannerUrls";
 import { SITE_URL } from "@/lib/site";
@@ -34,20 +37,6 @@ const BENEFITS = [
   { title: "Presupuesto estimado", text: "Un cálculo orientativo con precios de referencia en reales; confirma los valores finales con cada proveedor." },
   { title: "Un solo asistente", text: "Creas, ajustas y retomas tu viaje en el mismo lugar, sin repetir datos." },
   { title: "Guardado en tu dispositivo", text: "Tus viajes se conservan en el navegador donde los creaste. Por ahora no se sincronizan entre dispositivos." },
-];
-
-const EXAMPLE = [
-  { day: "Día 1", text: "Llegada a Maragogi desde el aeropuerto de Maceió (MCZ), instalación y paseo corto por la costa." },
-  { day: "Día 2", text: "Salida a las galeras, piscinas naturales sobre arrecifes. Los horarios dependen de la marea." },
-  { day: "Día 3", text: "Mañana libre en la playa y regreso con margen antes del vuelo." },
-];
-
-const FAQS = [
-  { q: "¿RutaPlanner es gratis?", a: "Sí, crear un itinerario en RutaPlanner es gratis. Si en el futuro se ofrecen funciones adicionales, lo indicaremos de forma explícita antes de cualquier cobro." },
-  { q: "¿Necesito instalar una aplicación?", a: "No. RutaPlanner funciona en el navegador. La instalación en tu dispositivo es opcional." },
-  { q: "¿Dónde se guarda mi viaje?", a: "En el navegador del dispositivo que usas para crearlo. No se comparte automáticamente con otros dispositivos, así que usa siempre el mismo para retomarlo." },
-  { q: "¿Qué tan exacto es el presupuesto?", a: "Es una estimación con precios de referencia en reales. Las tarifas, los horarios y la disponibilidad pueden cambiar; verifícalos antes de reservar." },
-  { q: "¿Qué destinos puedo planificar?", a: "Los destinos disponibles en el asistente, como Maragogi, Río de Janeiro, Florianópolis, Jericoacoara o Fernando de Noronha. Puedes verlos en la guía de destinos." },
 ];
 
 const jsonLd = {
@@ -100,8 +89,8 @@ export default function PlannerLandingPage() {
           </div>
         </section>
 
-        <section className="max-w-[1200px] mx-auto px-[5%] py-16" aria-labelledby="como-funciona">
-          <h2 id="como-funciona" className="font-heading font-extrabold text-[clamp(26px,3.5vw,38px)] mb-8">Cómo funciona</h2>
+        <section id="como-funciona" className="max-w-[1200px] mx-auto px-[5%] py-16 scroll-mt-24" aria-labelledby="como-funciona-t">
+          <h2 id="como-funciona-t" className="font-heading font-extrabold text-ink text-[clamp(28px,4vw,44px)] mb-8">Cómo funciona</h2>
           <ol className="grid md:grid-cols-3 gap-5 list-none p-0">
             {STEPS.map((s) => (
               <li key={s.n} className="rounded-2xl border border-gray-100 bg-white p-6">
@@ -116,58 +105,54 @@ export default function PlannerLandingPage() {
         <section id="ejemplo" className="bg-sand" aria-labelledby="ejemplo-title">
           <div className="max-w-[1200px] mx-auto px-[5%] py-16">
             <p className="text-teal text-xs font-bold tracking-widest uppercase mb-2">Ejemplo ilustrativo</p>
-            <h2 id="ejemplo-title" className="font-heading font-extrabold text-[clamp(26px,3.5vw,38px)] mb-3">3 días en Maragogi</h2>
+            <h2 id="ejemplo-title" className="font-heading font-extrabold text-ink text-[clamp(28px,4vw,44px)] mb-3">3 días en Maragogi</h2>
             <p className="text-muted mb-8 max-w-[640px]">
               Es un ejemplo editorial de cómo se ve una ruta; no corresponde al viaje de una persona real. Revisa horarios y precios antes de reservar.
             </p>
-            <ul className="grid md:grid-cols-3 gap-5 list-none p-0 mb-8">
-              {EXAMPLE.map((d) => (
-                <li key={d.day} className="rounded-2xl bg-white p-6">
-                  <h3 className="font-heading font-bold text-lg mb-2">{d.day}</h3>
-                  <p className="text-sm leading-relaxed">{d.text}</p>
-                </li>
-              ))}
-            </ul>
+            <div className="mb-8"><ExampleItinerary /></div>
             <PlannerLink href={plannerCreateUrl({ destino: "maragogi" })} placement="planner_landing" intent="create" destinationId="maragogi" className="inline-block bg-brand text-white font-bold rounded-full px-7 py-3 hover:opacity-90 focus-visible:outline-2 focus-visible:outline-offset-2 focus-visible:outline-teal">
               Planifica tu viaje a Maragogi →
             </PlannerLink>
           </div>
         </section>
 
-        <section className="max-w-[1200px] mx-auto px-[5%] py-16" aria-labelledby="beneficios">
-          <h2 id="beneficios" className="font-heading font-extrabold text-[clamp(26px,3.5vw,38px)] mb-8">Qué obtienes</h2>
-          <ul className="grid md:grid-cols-2 gap-5 list-none p-0">
-            {BENEFITS.map((b) => (
-              <li key={b.title} className="rounded-2xl border border-gray-100 bg-white p-6">
-                <h3 className="font-heading font-bold text-lg mb-2">{b.title}</h3>
-                <p className="text-muted text-sm leading-relaxed">{b.text}</p>
-              </li>
-            ))}
-          </ul>
+        <section className="bg-cream" aria-labelledby="beneficios">
+          <div className="max-w-[1200px] mx-auto px-[5%] py-16">
+            <h2 id="beneficios" className="font-heading font-extrabold text-ink text-[clamp(28px,4vw,44px)] mb-8">Qué obtienes</h2>
+            <ul className="grid md:grid-cols-2 gap-5 list-none p-0">
+              {BENEFITS.map((b) => (
+                <li key={b.title} className="rounded-2xl border border-gray-100 bg-white p-6">
+                  <h3 className="font-heading font-bold text-ink text-[18px] mb-2">{b.title}</h3>
+                  <p className="text-muted text-sm leading-relaxed">{b.text}</p>
+                </li>
+              ))}
+            </ul>
+          </div>
+        </section>
+
+        <section className="bg-white" aria-labelledby="herramientas">
+          <div className="max-w-[1200px] mx-auto px-[5%] py-16">
+            <p className="text-teal text-xs font-bold tracking-widest uppercase mb-2">Soluciones para viajeros</p>
+            <h2 id="herramientas" className="font-heading font-extrabold text-ink text-[clamp(28px,4vw,44px)] mb-10">¿Qué más necesitas resolver?</h2>
+            <ToolsGrid hashBase="/" plannerHref="#como-funciona" />
+          </div>
         </section>
 
         <section className="bg-cream" aria-labelledby="faq">
           <div className="max-w-[820px] mx-auto px-[5%] py-16">
-            <h2 id="faq" className="font-heading font-extrabold text-[clamp(26px,3.5vw,38px)] mb-8">Preguntas frecuentes</h2>
-            <dl className="flex flex-col gap-6">
-              {FAQS.map((f) => (
-                <div key={f.q}>
-                  <dt className="font-heading font-bold text-lg mb-1">{f.q}</dt>
-                  <dd className="text-muted leading-relaxed">{f.a}</dd>
-                </div>
-              ))}
-            </dl>
-            <p className="mt-8 text-sm text-muted">
-              ¿Aún estás eligiendo destino? Revisa la <Link href="/destinos" className="text-teal font-semibold underline">guía de destinos</Link> y el <Link href="/blog" className="text-teal font-semibold underline">blog</Link>. Última actualización: 16 de diciembre de 2026.
-            </p>
+            <h2 id="faq" className="font-heading font-extrabold text-ink text-[clamp(28px,4vw,44px)] mb-8">Preguntas frecuentes</h2>
+            <LandingFaq />
+            <p className="mt-8 text-sm text-muted">Última actualización: 16 de diciembre de 2026.</p>
           </div>
         </section>
 
-        <section className="bg-brand text-center" aria-labelledby="cta-final">
-          <div className="max-w-[720px] mx-auto px-[5%] py-16">
-            <h2 id="cta-final" className="font-heading font-extrabold !text-white !text-[clamp(26px,3.5vw,38px)] mb-4">Empieza tu itinerario por Brasil</h2>
-            <p className="text-brand-light mb-8">Crea tu viaje en unos minutos y ajústalo a tu ritmo.</p>
-            <PlannerLink href={createUrl} placement="planner_landing" intent="create" className={cta}>Crear mi itinerario gratis →</PlannerLink>
+        <section className="bg-cream pb-16" aria-labelledby="cta-final">
+          <div className="max-w-[1200px] mx-auto px-[5%]">
+            <div className="rounded-3xl bg-brand px-6 py-14 text-center md:px-12 md:py-16">
+              <h2 id="cta-final" className="font-heading font-extrabold !text-white !text-[clamp(26px,3.5vw,40px)] mb-4">Empieza tu itinerario por Brasil</h2>
+              <p className="mx-auto mb-8 max-w-[520px] text-white">Crea tu viaje en unos minutos y ajústalo a tu ritmo.</p>
+              <PlannerLink href={createUrl} placement="planner_landing" intent="create" className={cta}>Crear mi itinerario gratis →</PlannerLink>
+            </div>
           </div>
         </section>
       </main>
