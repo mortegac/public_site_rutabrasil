@@ -1,9 +1,17 @@
 "use client";
 
 import { useRef, useState, type KeyboardEvent } from "react";
-import { EXAMPLE_DAYS, type ExampleActivity } from "./landingContent";
+import { EXAMPLE_DAYS, type ExampleActivity, type WeatherKind } from "./landingContent";
 
 const ICON = { width: 18, height: 18, viewBox: "0 0 24 24", fill: "none", stroke: "currentColor", strokeWidth: 1.75, strokeLinecap: "round", strokeLinejoin: "round", "aria-hidden": true } as const;
+
+function WeatherIcon({ kind }: { kind: WeatherKind }) {
+  const p = { width: 28, height: 28, viewBox: "0 0 24 24", fill: "none", stroke: "currentColor", strokeWidth: 2, strokeLinecap: "round", strokeLinejoin: "round", "aria-hidden": true, className: "shrink-0" } as const;
+  if (kind === "sun") return <svg {...p}><circle cx="12" cy="12" r="4" /><path d="M12 2v2M12 20v2M4.9 4.9l1.4 1.4M17.7 17.7l1.4 1.4M2 12h2M20 12h2M4.9 19.1l1.4-1.4M17.7 6.3l1.4-1.4" /></svg>;
+  const cloud = "M7 17a4 4 0 0 1-.5-7.97A5.5 5.5 0 0 1 17 8.5 4.25 4.25 0 0 1 17.5 17H7z";
+  if (kind === "cloud") return <svg {...p}><path d={cloud} /></svg>;
+  return <svg {...p}><path d="M7 14a4 4 0 0 1-.5-7.97A5.5 5.5 0 0 1 17 5.5 4.25 4.25 0 0 1 17.5 14H7z" /><path d="M8 17l-1 3M12 17l-1 3M16 17l-1 3" /></svg>;
+}
 
 function Transfer({ label }: { label: string }) {
   return (
@@ -49,19 +57,34 @@ export default function ExampleItinerary() {
         <h3 className="font-heading font-extrabold text-xl text-ink">Itinerario por día</h3>
         <span className="rounded-full bg-sand px-3 py-1 text-[11px] font-bold uppercase tracking-wider text-brand">Ejemplo editorial</span>
       </div>
-      <div role="tablist" aria-label="Días del ejemplo" className="mb-5 flex gap-2 overflow-x-auto p-1">
-        {EXAMPLE_DAYS.map((d, i) => (
-          <button
-            key={d.n} type="button" role="tab" id={`ejemplo-tab-${d.n}`} aria-controls={`ejemplo-panel-${d.n}`}
-            aria-selected={i === active} tabIndex={i === active ? 0 : -1}
-            ref={(el) => { tabs.current[i] = el; }} onClick={() => setActive(i)} onKeyDown={onKey}
-            className={`flex min-h-16 min-w-[88px] cursor-pointer flex-col items-center justify-center rounded-[14px] border text-sm focus-visible:outline-2 focus-visible:outline-offset-2 focus-visible:outline-teal ${i === active ? "border-brand bg-brand text-white" : "border-gray-200 bg-white text-ink hover:border-brand"}`}
-          >
-            <span className="font-heading font-bold">Día {d.n}</span>
-            <span className="text-[11px] font-semibold opacity-80">{d.theme}</span>
-          </button>
-        ))}
+      <div role="tablist" aria-label="Días del ejemplo" className="mb-2 grid grid-cols-3 gap-2 p-1">
+        {EXAMPLE_DAYS.map((d, i) => {
+          const w = d.weather;
+          const wText = `${w.label} · lluvia ${w.rain} %`;
+          return (
+            <button
+              key={d.n} type="button" role="tab" id={`ejemplo-tab-${d.n}`} aria-controls={`ejemplo-panel-${d.n}`}
+              aria-label={`Día ${d.n}, ${d.theme}. Clima ilustrativo: máxima ${w.max}°, mínima ${w.min}°, ${wText}`}
+              aria-selected={i === active} tabIndex={i === active ? 0 : -1}
+              ref={(el) => { tabs.current[i] = el; }} onClick={() => setActive(i)} onKeyDown={onKey}
+              className={`flex min-h-[132px] cursor-pointer flex-col items-start justify-between rounded-[14px] border p-2.5 text-left focus-visible:outline-2 focus-visible:outline-offset-2 focus-visible:outline-teal md:min-h-[120px] md:p-3.5 ${i === active ? "border-brand bg-brand text-white" : "border-gray-200 bg-white text-ink hover:border-brand"}`}
+            >
+              <span className="block">
+                <span className="block font-heading font-bold text-sm md:text-base">Día {d.n}</span>
+                <span className="block text-[11px] font-semibold opacity-80 md:text-xs">{d.theme}</span>
+              </span>
+              <span aria-hidden="true" className="block w-full">
+                <span className={`flex items-center gap-1.5 ${i === active ? "text-gold" : "text-teal"}`}>
+                  <WeatherIcon kind={w.kind} />
+                  <span className={`font-heading font-bold text-lg leading-none md:text-2xl ${i === active ? "text-white" : "text-ink"}`}>{w.max}°<span className={`mt-0.5 block whitespace-nowrap text-[11px] md:ml-0.5 md:mt-0 md:inline font-semibold md:text-xs ${i === active ? "text-white/70" : "text-muted"}`}>/ {w.min}°</span></span>
+                </span>
+                <span className="mt-1 block text-[10px] leading-tight opacity-80 md:text-[11px]">{wText}</span>
+              </span>
+            </button>
+          );
+        })}
       </div>
+      <p className="mb-4 text-[11px] text-muted">Clima ilustrativo: no es un pronóstico real.</p>
       {EXAMPLE_DAYS.map((d, i) => (
         <div key={d.n} role="tabpanel" id={`ejemplo-panel-${d.n}`} aria-labelledby={`ejemplo-tab-${d.n}`} hidden={i !== active}>
           <h4 className="font-heading font-bold text-lg text-ink">Día {d.n} <span className="font-normal text-muted">· {d.theme}</span></h4>

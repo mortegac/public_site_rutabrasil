@@ -23,8 +23,14 @@ export interface ExampleActivity {
   readonly transfer?: string;
 }
 
+export type WeatherKind = "sun" | "cloud" | "rain";
+
+/** Clima ilustrativo del ejemplo: no es un pronóstico real. */
+export interface ExampleWeather { readonly kind: WeatherKind; readonly max: number; readonly min: number; readonly label: string; readonly rain: number }
+
 export interface ExampleDay {
   readonly n: number;
+  readonly weather: ExampleWeather;
   readonly theme: string;
   readonly activities: readonly ExampleActivity[];
 }
@@ -33,7 +39,7 @@ const CHECK = "Revisa precios con el proveedor";
 
 export const EXAMPLE_DAYS: readonly ExampleDay[] = [
   {
-    n: 1, theme: "Llegada",
+    n: 1, weather: { kind: "sun", max: 30, min: 25, label: "Sol", rain: 0 }, theme: "Llegada",
     activities: [
       { time: "10:00", title: "Llegada a Maceió y traslado a Maragogi", meta: "Aeropuerto de Maceió (MCZ) · cerca de 2 horas por carretera", price: CHECK, transfer: "Traslado al siguiente punto · trayecto largo por carretera" },
       { time: "15:00", title: "Instalación y almuerzo tranquilo", meta: "Centro de Maragogi · cocina local", price: CHECK, transfer: "Traslado al siguiente punto · trayecto corto" },
@@ -41,7 +47,7 @@ export const EXAMPLE_DAYS: readonly ExampleDay[] = [
     ],
   },
   {
-    n: 2, theme: "Galés",
+    n: 2, weather: { kind: "cloud", max: 29, min: 24, label: "Nublado", rain: 10 }, theme: "Galés",
     activities: [
       { time: "08:30", title: "Desayuno y salida a la playa", meta: "Maragogi · llega temprano para evitar el sol fuerte", price: CHECK, transfer: "Traslado al siguiente punto · trayecto corto" },
       { time: "10:00", title: "Paseo a los Galés de Maragogi", meta: "Piscinas naturales sobre arrecifes · el horario depende de la marea", price: CHECK, transfer: "Traslado al siguiente punto · trayecto corto" },
@@ -49,7 +55,7 @@ export const EXAMPLE_DAYS: readonly ExampleDay[] = [
     ],
   },
   {
-    n: 3, theme: "Regreso",
+    n: 3, weather: { kind: "rain", max: 28, min: 24, label: "Lluvia", rain: 30 }, theme: "Regreso",
     activities: [
       { time: "09:00", title: "Mañana libre en la playa", meta: "Playa de Maragogi", price: "Gratis", transfer: "Traslado al siguiente punto · trayecto corto" },
       { time: "12:00", title: "Almuerzo y recuerdos de viaje", meta: "Centro de Maragogi", price: CHECK, transfer: "Traslado al siguiente punto · trayecto largo por carretera" },
