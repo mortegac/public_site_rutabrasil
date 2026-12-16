@@ -107,7 +107,7 @@ export default function PlannerLandingPage() {
             <p className="text-teal text-xs font-bold tracking-widest uppercase mb-2">Ejemplo ilustrativo</p>
             <h2 id="ejemplo-title" className="font-heading font-extrabold text-ink text-[clamp(28px,4vw,44px)] mb-3">3 días en Maragogi</h2>
             <p className="text-muted mb-8 max-w-[640px]">
-              Es un ejemplo editorial de cómo se ve una ruta; no corresponde al viaje de una persona real. Revisa horarios y precios antes de reservar.
+              Es un itinerario de ejemplo de cómo se ve una ruta; no corresponde al viaje de una persona real. Revisa horarios y precios antes de reservar.
             </p>
             <div className="mb-8"><ExampleItinerary /></div>
             <PlannerLink href={plannerCreateUrl({ destino: "maragogi" })} placement="planner_landing" intent="create" destinationId="maragogi" className="inline-block bg-brand text-white font-bold rounded-full px-7 py-3 hover:opacity-90 focus-visible:outline-2 focus-visible:outline-offset-2 focus-visible:outline-teal">

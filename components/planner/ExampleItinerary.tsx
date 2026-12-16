@@ -55,7 +55,7 @@ export default function ExampleItinerary() {
     <div className="rounded-2xl border border-gray-100 bg-cream p-4 md:p-[22px]">
       <div className="mb-3 flex flex-wrap items-center justify-between gap-2">
         <h3 className="font-heading font-extrabold text-xl text-ink">Itinerario por día</h3>
-        <span className="rounded-full bg-sand px-3 py-1 text-[11px] font-bold uppercase tracking-wider text-brand">Ejemplo editorial</span>
+        <span className="rounded-full bg-sand px-3 py-1 text-[11px] font-bold uppercase tracking-wider text-brand">Itinerario de ejemplo</span>
       </div>
       <div role="tablist" aria-label="Días del ejemplo" className="mb-2 grid grid-cols-3 gap-2 p-1">
         {EXAMPLE_DAYS.map((d, i) => {
