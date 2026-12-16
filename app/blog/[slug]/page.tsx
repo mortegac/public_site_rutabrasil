@@ -5,6 +5,8 @@ import type { Metadata } from "next";
 import { BLOG_POSTS, getPostBySlug, getRelatedPosts, type BlogPost } from "@/lib/posts";
 import Navbar from "@/components/sections/Navbar";
 import Footer from "@/components/sections/Footer";
+import PlannerLink from "@/components/planner/PlannerLink";
+import { infoHref, isHandoffOn } from "@/lib/plannerLinks";
 
 // Página estática por slug; lee params (dato de URL) fuera de Suspense.
 // Permitimos ruta bloqueante para evitar el aviso de navegación instantánea (PPR).
@@ -444,6 +446,26 @@ export default async function BlogPostPage({
               ))}
             </div>
           </section>
+        )}
+
+        {/* ── CTA genérico a la landing de RutaPlanner (solo con el handoff activo) ── */}
+        {isHandoffOn() && (
+          <aside className="mt-16 rounded-2xl bg-brand px-6 py-8 text-center" aria-labelledby="blog-planner-cta">
+            <h2 id="blog-planner-cta" className="font-heading font-extrabold text-white text-[clamp(20px,3vw,26px)] mb-2">
+              Organiza tu viaje a Brasil con RutaPlanner
+            </h2>
+            <p className="text-brand-light text-sm mb-5 max-w-md mx-auto">
+              Conoce cómo armar tu itinerario día a día, con presupuesto estimado.
+            </p>
+            <PlannerLink
+              href={infoHref()}
+              placement="blog"
+              intent="discover"
+              className="inline-block bg-gold text-brand font-bold px-7 py-3 rounded-full hover:opacity-90 transition-opacity focus-visible:outline-2 focus-visible:outline-offset-2 focus-visible:outline-white"
+            >
+              Descubre RutaPlanner →
+            </PlannerLink>
+          </aside>
         )}
 
         {/* ── Author block ── */}

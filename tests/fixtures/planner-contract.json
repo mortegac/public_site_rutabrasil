@@ -1,0 +1,175 @@
+{
+  "version": 1,
+  "origin": "https://planner.rutabrasil.co",
+  "days": {
+    "min": 1,
+    "max": 14
+  },
+  "build": [
+    {
+      "id": "QA-03",
+      "prefill": {
+        "origen": "cl",
+        "destino": "maragogi",
+        "dias": 7
+      },
+      "url": "https://planner.rutabrasil.co/crear?origen=cl&destino=maragogi&dias=7"
+    },
+    {
+      "id": "QA-07",
+      "prefill": {},
+      "url": "https://planner.rutabrasil.co/crear"
+    },
+    {
+      "id": "destino-solo",
+      "prefill": {
+        "destino": "rio-de-janeiro"
+      },
+      "url": "https://planner.rutabrasil.co/crear?destino=rio-de-janeiro"
+    },
+    {
+      "id": "QA-09",
+      "prefill": {
+        "destino": "maragogi",
+        "dias": 0
+      },
+      "url": "https://planner.rutabrasil.co/crear?destino=maragogi"
+    },
+    {
+      "id": "QA-09b",
+      "prefill": {
+        "dias": 15
+      },
+      "url": "https://planner.rutabrasil.co/crear"
+    },
+    {
+      "id": "QA-09c",
+      "prefill": {
+        "dias": 7.5
+      },
+      "url": "https://planner.rutabrasil.co/crear"
+    },
+    {
+      "id": "QA-10",
+      "prefill": {
+        "origen": "CL",
+        "destino": "Maragogi&x=1",
+        "dias": 7
+      },
+      "url": "https://planner.rutabrasil.co/crear?dias=7"
+    },
+    {
+      "id": "QA-10b",
+      "prefill": {
+        "origen": "//evil.com",
+        "destino": "https://evil.com"
+      },
+      "url": "https://planner.rutabrasil.co/crear"
+    }
+  ],
+  "parse": [
+    {
+      "id": "QA-03",
+      "search": "origen=cl&destino=maragogi&dias=7",
+      "expected": {
+        "origen": "cl",
+        "destino": "maragogi",
+        "dias": 7
+      }
+    },
+    {
+      "id": "QA-07",
+      "search": "",
+      "expected": {}
+    },
+    {
+      "id": "QA-08",
+      "search": "origen=cl&destino=no-existe&dias=7",
+      "knownDestinations": [
+        "maragogi",
+        "rio-de-janeiro"
+      ],
+      "expected": {
+        "origen": "cl",
+        "dias": 7
+      }
+    },
+    {
+      "id": "QA-08b",
+      "search": "origen=cl&destino=no-existe&dias=abc",
+      "knownDestinations": [
+        "maragogi"
+      ],
+      "expected": {
+        "origen": "cl"
+      }
+    },
+    {
+      "id": "QA-09-neg",
+      "search": "dias=-3",
+      "expected": {}
+    },
+    {
+      "id": "QA-09-frac",
+      "search": "dias=7.5",
+      "expected": {}
+    },
+    {
+      "id": "QA-09-big",
+      "search": "dias=99999999999999999999",
+      "expected": {}
+    },
+    {
+      "id": "QA-09-zero",
+      "search": "dias=0",
+      "expected": {}
+    },
+    {
+      "id": "QA-09-over",
+      "search": "dias=15",
+      "expected": {}
+    },
+    {
+      "id": "QA-09-ok",
+      "search": "dias=14",
+      "expected": {
+        "dias": 14
+      }
+    },
+    {
+      "id": "QA-10-dup-dest",
+      "search": "destino=maragogi&destino=rio-de-janeiro",
+      "knownDestinations": [
+        "maragogi",
+        "rio-de-janeiro"
+      ],
+      "expected": {}
+    },
+    {
+      "id": "QA-10-dup-keep",
+      "search": "origen=cl&origen=ar&dias=5",
+      "expected": {
+        "dias": 5
+      }
+    },
+    {
+      "id": "QA-10-script",
+      "search": "destino=%3Cscript%3Ealert(1)%3C%2Fscript%3E&dias=3",
+      "expected": {
+        "dias": 3
+      }
+    },
+    {
+      "id": "QA-10-unknown",
+      "search": "email=a%40b.com&token=abc&dias=3",
+      "expected": {
+        "dias": 3
+      }
+    },
+    {
+      "id": "origen-desconocido",
+      "search": "origen=zz",
+      "expected": {}
+    }
+  ]
+}

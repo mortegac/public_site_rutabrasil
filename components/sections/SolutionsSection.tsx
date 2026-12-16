@@ -1,3 +1,6 @@
+import PlannerLink from '@/components/planner/PlannerLink';
+import { infoHref, isHandoffOn } from '@/lib/plannerLinks';
+
 const TOOLS = [
   {
     product: 'RutaBudget',
@@ -12,6 +15,7 @@ const TOOLS = [
     desc: 'Organiza tus días según tus intereses.',
     icon: 'map',
     href: '/plannerv2',
+    planner: true,
   },
   {
     product: 'RutaPay',
@@ -143,12 +147,11 @@ export default function SolutionsSection() {
 
           {/* Cards grid */}
           <div className="grid grid-cols-1 md:grid-cols-3 gap-5">
-            {TOOLS.map((tool) => (
-              <a
-                key={tool.product}
-                href={tool.href}
-                className="bg-white rounded-2xl border border-gray-100 p-6 hover:shadow-md transition-shadow cursor-pointer no-underline block"
-              >
+            {TOOLS.map((tool) => {
+              const cardCls = "bg-white rounded-2xl border border-gray-100 p-6 hover:shadow-md transition-shadow cursor-pointer no-underline block focus-visible:outline-2 focus-visible:outline-offset-2 focus-visible:outline-teal";
+              const isPlanner = 'planner' in tool && isHandoffOn();
+              const content = (
+                <>
                 {/* Icon */}
                 <div className="w-12 h-12 rounded-xl bg-[#e8f3ee] flex items-center justify-center mb-4 text-teal">
                   <ToolIcon icon={tool.icon} />
@@ -164,9 +167,15 @@ export default function SolutionsSection() {
                 <p className="text-muted text-sm mb-4">{tool.desc}</p>
 
                 {/* CTA */}
-                <span className="text-brand font-semibold text-sm">Explorar →</span>
-              </a>
-            ))}
+                <span className="text-brand font-semibold text-sm">{isPlanner ? 'Conoce RutaPlanner →' : 'Explorar →'}</span>
+                </>
+              );
+              return isPlanner ? (
+                <PlannerLink key={tool.product} href={infoHref()} placement="tools_card" intent="discover" className={cardCls}>{content}</PlannerLink>
+              ) : (
+                <a key={tool.product} href={tool.href} className={cardCls}>{content}</a>
+              );
+            })}
           </div>
         </div>
       </div>

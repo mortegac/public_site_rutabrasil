@@ -1,3 +1,6 @@
+import PlannerLink from "@/components/planner/PlannerLink";
+import { createHref } from "@/lib/plannerLinks";
+import { isPlannerSlug } from "@/lib/plannerUrls";
 import Image from "next/image";
 import Link from "next/link";
 import { notFound } from "next/navigation";
@@ -79,7 +82,10 @@ export default async function DestinoPage({
 
   // Zonas con sus lugares (itinerario básico por zona)
   const zonas = [...new Set(places.map((p) => p.zona ?? "General"))];
-  const plannerHref = `/plannerv2?destino=${encodeURIComponent(meta.name)}`;
+  const plannerHref = createHref(
+    isPlannerSlug(meta.slug) ? { destino: meta.slug } : {},
+    `/plannerv2?destino=${encodeURIComponent(meta.name)}`,
+  );
 
   const jsonLd = {
     "@context": "https://schema.org",
@@ -163,12 +169,12 @@ export default async function DestinoPage({
                 {meta.airport && <div><dt className="inline font-bold text-ink">Aeropuerto: </dt><dd className="inline">{meta.airport}</dd></div>}
               </dl>
             </div>
-            <Link
-              href={plannerHref}
+            <PlannerLink
+              href={plannerHref} placement="destination_guide" intent="create" destinationId={meta.slug}
               className="shrink-0 inline-flex items-center gap-2 bg-gold text-brand font-bold rounded-full px-6 py-3 no-underline hover:brightness-95 transition"
             >
-              Planificar mi viaje a {meta.name} →
-            </Link>
+              Planifica tu viaje a {meta.name} →
+            </PlannerLink>
           </div>
 
           {[
@@ -190,7 +196,7 @@ export default async function DestinoPage({
             <h2 className="font-heading font-extrabold text-ink text-2xl mb-2">Qué hacer en {meta.name}</h2>
             <p className="text-muted mb-6">
               {places.length > 0 && `${places.length} lugares con sus actividades y precios en reales (BRL), directo del catálogo.`}{" "}
-              Arma tu itinerario día a día en el <Link href={plannerHref} className="text-teal font-semibold">planificador</Link>.
+              Arma tu itinerario día a día en el <PlannerLink href={plannerHref} placement="destination_guide" intent="create" destinationId={meta.slug} className="text-teal font-semibold">planificador</PlannerLink>.
             </p>
 
             {places.length === 0 ? (
@@ -270,9 +276,9 @@ export default async function DestinoPage({
           <div className="mt-14 bg-brand rounded-2xl p-8 text-center">
             <h2 className="font-heading font-extrabold text-white text-2xl mb-2">¿Listo para armar tu viaje a {meta.name}?</h2>
             <p className="text-brand-light mb-5">Crea tu itinerario día a día con presupuesto en tu moneda, gratis.</p>
-            <Link href={plannerHref} className="inline-block bg-gold text-brand font-bold rounded-full px-8 py-3 no-underline hover:brightness-95 transition">
+            <PlannerLink href={plannerHref} placement="destination_guide" intent="create" destinationId={meta.slug} className="inline-block bg-gold text-brand font-bold rounded-full px-8 py-3 no-underline hover:brightness-95 transition">
               Crear mi ruta →
-            </Link>
+            </PlannerLink>
           </div>
         </div>
       </main>
