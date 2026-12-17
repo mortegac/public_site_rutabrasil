@@ -3,7 +3,7 @@
 import { plannerCreateUrl, plannerHomeUrl, type PlannerPrefill } from "./plannerUrls.ts";
 
 const FLAG = process.env.NEXT_PUBLIC_PLANNER_PWA_HANDOFF;
-export const isHandoffOn = (flag: string | undefined = FLAG): boolean => flag === "true" || flag === "1";
+export const isHandoffOn = (flag: string | undefined = FLAG): boolean => flag !== "false" && flag !== "0";
 
 export const LEGACY_PLANNER_PATH = "/plannerv2";
 

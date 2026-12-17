@@ -41,8 +41,9 @@ test("días: solo enteros decimales en rango", () => {
 });
 
 test("feature flag y destinos de los CTAs", () => {
-  assert.equal(isHandoffOn(undefined), false);
+  assert.equal(isHandoffOn(undefined), true);
   assert.equal(isHandoffOn("false"), false);
+  assert.equal(isHandoffOn("0"), false);
   assert.equal(isHandoffOn("true"), true);
   assert.equal(myTripHref(false), "/plannerv2");
   assert.equal(createHref({ destino: "maragogi" }, "/plannerv2?destino=Maragogi", false), "/plannerv2?destino=Maragogi");

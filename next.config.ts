@@ -1,7 +1,7 @@
 import type { NextConfig } from "next";
 
 // Con el handoff activo, /planner es la landing (app/planner) y el planificador estático queda en /planner.html.
-const handoff = ["true", "1"].includes(process.env.NEXT_PUBLIC_PLANNER_PWA_HANDOFF ?? "");
+const handoff = !["false", "0"].includes(process.env.NEXT_PUBLIC_PLANNER_PWA_HANDOFF ?? "");
 
 const nextConfig: NextConfig = {
   async rewrites() {

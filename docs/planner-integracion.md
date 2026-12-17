@@ -3,7 +3,7 @@
 Especificación: `RutaPlanner_Especificacion_Integracion_Web_Publica_PWA.md`. Rama `feat/planner-integracion` (sin push ni deploy).
 
 ## Cómo activar / apagar
-- `NEXT_PUBLIC_PLANNER_PWA_HANDOFF=true` (o `1`) **en el build** (se inlinea): CTAs a la PWA, `/planner` = landing, formulario rápido nuevo.
+- Encendido por defecto. `NEXT_PUBLIC_PLANNER_PWA_HANDOFF=false` (o `0`) **en el build** lo apaga (rollback) (se inlinea): CTAs a la PWA, `/planner` = landing, formulario rápido nuevo.
 - Apagado (por defecto, variable ausente): comportamiento previo intacto (`/plannerv2`, `/planner` sirve `public/planner.html`, formulario anterior).
 - `NEXT_PUBLIC_PLANNER_ORIGIN` (opcional): origen de la PWA; default `https://planner.rutabrasil.co`. Solo https (http únicamente en localhost); con ruta, query o credenciales se ignora.
 - `.env.local` (ignorado por git) tiene el flag en `true` para pruebas. Para prod: definirlo en el entorno de build y redeplegar; rollback = quitarlo y redeplegar.
