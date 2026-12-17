@@ -79,6 +79,8 @@ export function plannerCreateUrl(prefill: PlannerPrefill = {}, origin: string = 
 }
 
 export const plannerHomeUrl = (origin: string = PLANNER_ORIGIN): string => new URL("/", origin).toString();
+/** Abre la PWA con la hoja de instalación (`?instalar=1`). */
+export const plannerInstallUrl = (origin: string = PLANNER_ORIGIN): string => new URL("/?instalar=1", origin).toString();
 export const plannerLandingUrl = (): string => PLANNER_LANDING;
 
 /** Referencia del contrato (lado receptor): un valor repetido invalida solo ese campo; lo desconocido se ignora. */

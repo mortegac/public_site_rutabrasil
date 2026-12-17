@@ -47,6 +47,7 @@ test("destinos de los CTAs", () => {
   assert.match(createHref(), /\/crear$/);
 });
 
+import { plannerInstallUrl } from "./plannerUrls.ts";
 import { buildPlannerEvent } from "./plannerAnalytics.ts";
 
 test("eventos: listas cerradas y sin PII", () => {
@@ -59,4 +60,11 @@ test("eventos: listas cerradas y sin PII", () => {
     { event: "planner_cta_click", placement: "blog", intent: "discover" },
   );
   assert.equal(buildPlannerEvent({ name: "planner_form_submit", placement: "home_quick_form", origin_country: "cl", destination_id: "maragogi", days: 7.5 }), null);
+  assert.deepEqual(buildPlannerEvent({ name: "planner_cta_click", placement: "planner_landing", intent: "install" }), {
+    event: "planner_cta_click", placement: "planner_landing", intent: "install",
+  });
+});
+
+test("URL de instalación de la PWA", () => {
+  assert.equal(plannerInstallUrl("https://planner.rutabrasil.co"), "https://planner.rutabrasil.co/?instalar=1");
 });

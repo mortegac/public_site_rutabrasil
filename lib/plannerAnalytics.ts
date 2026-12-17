@@ -3,7 +3,7 @@
 export const PLANNER_PLACEMENTS = [
   "header_my_trip", "home_hero", "home_quick_form", "tools_card", "planner_landing", "destination_guide", "blog",
 ] as const;
-export const PLANNER_INTENTS = ["discover", "create", "resume"] as const;
+export const PLANNER_INTENTS = ["discover", "create", "resume", "install"] as const;
 export const PLANNER_ERROR_CODES = ["invalid_origin", "invalid_destination", "invalid_days", "catalog_unavailable"] as const;
 
 export type PlannerPlacement = (typeof PLANNER_PLACEMENTS)[number];

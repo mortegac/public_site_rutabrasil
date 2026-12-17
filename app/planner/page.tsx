@@ -6,6 +6,7 @@ import PlannerLink from "@/components/planner/PlannerLink";
 import LandingViewTracker from "@/components/planner/LandingViewTracker";
 import ToolsGrid from "@/components/sections/ToolsGrid";
 import ExampleItinerary from "@/components/planner/ExampleItinerary";
+import InstallBanner from "@/components/planner/InstallBanner";
 import LandingFaq from "@/components/planner/LandingFaq";
 import { FAQS } from "@/components/planner/landingContent";
 import { buttonStyles } from "@/components/ui/Button";
@@ -88,6 +89,8 @@ export default function PlannerLandingPage() {
             </div>
           </div>
         </section>
+
+        <InstallBanner />
 
         <section id="como-funciona" className="max-w-[1200px] mx-auto px-[5%] py-16 scroll-mt-24" aria-labelledby="como-funciona-t">
           <h2 id="como-funciona-t" className="font-heading font-extrabold text-ink text-[clamp(28px,4vw,44px)] mb-8">Cómo funciona</h2>
