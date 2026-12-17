@@ -1,16 +1,11 @@
 import type { NextConfig } from "next";
 
-// Con el handoff activo, /planner es la landing (app/planner) y el planificador estático queda en /planner.html.
-const handoff = !["false", "0"].includes(process.env.NEXT_PUBLIC_PLANNER_PWA_HANDOFF ?? "");
+// /planner es la landing (app/planner); el planificador estático queda en /planner.html.
 
 const nextConfig: NextConfig = {
-  async rewrites() {
-    // Handoff apagado: /planner sirve el prototipo estático como antes (beforeFiles gana a app/planner).
-    return handoff ? [] : { beforeFiles: [{ source: "/planner", destination: "/planner.html" }], afterFiles: [], fallback: [] };
-  },
   async headers() {
     // El planificador estático sigue accesible (borradores y #trip=) pero no debe competir con la landing.
-    return handoff ? [{ source: "/planner.html", headers: [{ key: "X-Robots-Tag", value: "noindex, follow" }] }] : [];
+    return [{ source: "/planner.html", headers: [{ key: "X-Robots-Tag", value: "noindex, follow" }] }];
   },
   async redirects() {
     // Enlaces antiguos del aviso de privacidad (nombre mal escrito y el que usaba la PWA).

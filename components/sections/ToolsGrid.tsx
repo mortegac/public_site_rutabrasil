@@ -1,5 +1,5 @@
 import PlannerLink from '@/components/planner/PlannerLink';
-import { infoHref, isHandoffOn } from '@/lib/plannerLinks';
+import { infoHref } from '@/lib/plannerLinks';
 
 const TOOLS = [
   {
@@ -124,7 +124,7 @@ function ToolIcon({ icon }: { icon: string }) {
 interface ToolsGridProps {
   /** Prefijo para enlaces internos tipo "#pagos" cuando la rejilla se usa fuera de la home (p. ej. "/"). */
   hashBase?: string;
-  /** Destino de la tarjeta RutaPlanner; por defecto la landing /planner (con el flag encendido). */
+  /** Destino de la tarjeta RutaPlanner; por defecto la landing /planner. */
   plannerHref?: string;
 }
 
@@ -134,7 +134,7 @@ export default function ToolsGrid({ hashBase = '', plannerHref }: ToolsGridProps
     <div className="grid grid-cols-1 md:grid-cols-3 gap-5">
             {TOOLS.map((tool) => {
               const cardCls = "bg-white rounded-2xl border border-gray-100 p-6 hover:shadow-md transition-shadow cursor-pointer no-underline block focus-visible:outline-2 focus-visible:outline-offset-2 focus-visible:outline-teal";
-              const isPlanner = 'planner' in tool && isHandoffOn();
+              const isPlanner = 'planner' in tool;
               const content = (
                 <>
                 {/* Icon */}

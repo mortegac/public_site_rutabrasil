@@ -2,15 +2,12 @@
 
 Especificación: `RutaPlanner_Especificacion_Integracion_Web_Publica_PWA.md`. Rama `feat/planner-integracion` (sin push ni deploy).
 
-## Cómo activar / apagar
-- Encendido por defecto. `NEXT_PUBLIC_PLANNER_PWA_HANDOFF=false` (o `0`) **en el build** lo apaga (rollback) (se inlinea): CTAs a la PWA, `/planner` = landing, formulario rápido nuevo.
-- Apagado (por defecto, variable ausente): comportamiento previo intacto (`/plannerv2`, `/planner` sirve `public/planner.html`, formulario anterior).
+## Configuración
+- Integración activa de forma permanente: CTAs a la PWA, `/planner` = landing, formulario rápido. Rollback = revert del commit que eliminó el flag.
 - `NEXT_PUBLIC_PLANNER_ORIGIN` (opcional): origen de la PWA; default `https://planner.rutabrasil.co`. Solo https (http únicamente en localhost); con ruta, query o credenciales se ignora.
-- `.env.local` (ignorado por git) tiene el flag en `true` para pruebas. Para prod: definirlo en el entorno de build y redeplegar; rollback = quitarlo y redeplegar.
-- Orden de release: PWA compatible con `origen/destino/dias` primero, luego activar el flag.
 
 ## Inventario antes / después (WEB-00)
-| Elemento | Antes | Después (flag on) |
+| Elemento | Antes | Después |
 |---|---|---|
 | Navbar "Mi viaje" (desktop y móvil) | `/plannerv2` | `https://planner.rutabrasil.co/` misma pestaña |
 | Hero CTA | `/plannerv2` | PWA `/crear` |
@@ -47,7 +44,6 @@ Modificados: `Navbar`, `Hero`, `SolutionsSection`, `TripPlannerForm`, `ui/Button
 - QA-09 (lado web): días 0, -3, 7.5, 99 y vacío bloquean el envío con error en el campo y foco; `npm test` cubre 16, 1e1, 07, etc.
 - QA-20 (lado web): landing SSR/canonical/sitemap OK; `/planner.html` con `X-Robots-Tag: noindex`.
 - QA-21: foco visible por teclado, sin desbordes a 360 px.
-- QA-22: con flag `false` `/planner` sirve el wizard estático y todos los CTAs vuelven a `/plannerv2`.
 - Analítica: un `planner_landing_view` por vista, `planner_error` con `invalid_days`, un solo `planner_form_submit` con doble clic.
 
 ## Brechas y decisiones pendientes

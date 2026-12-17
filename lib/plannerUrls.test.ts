@@ -4,7 +4,7 @@ import { readFileSync } from "node:fs";
 import {
   plannerCreateUrl, plannerHomeUrl, plannerLandingUrl, resolvePlannerOrigin, resolvePlannerPrefill, parsePlannerDays,
 } from "./plannerUrls.ts";
-import { isHandoffOn, myTripHref, createHref, infoHref } from "./plannerLinks.ts";
+import { myTripHref, createHref, infoHref } from "./plannerLinks.ts";
 
 const fx = JSON.parse(readFileSync(new URL("../tests/fixtures/planner-contract.json", import.meta.url), "utf8"));
 
@@ -40,17 +40,11 @@ test("días: solo enteros decimales en rango", () => {
   assert.equal(parsePlannerDays(Infinity), undefined);
 });
 
-test("feature flag y destinos de los CTAs", () => {
-  assert.equal(isHandoffOn(undefined), true);
-  assert.equal(isHandoffOn("false"), false);
-  assert.equal(isHandoffOn("0"), false);
-  assert.equal(isHandoffOn("true"), true);
-  assert.equal(myTripHref(false), "/plannerv2");
-  assert.equal(createHref({ destino: "maragogi" }, "/plannerv2?destino=Maragogi", false), "/plannerv2?destino=Maragogi");
-  assert.equal(infoHref(false), "/plannerv2");
-  assert.equal(infoHref(true), "/planner");
-  assert.match(myTripHref(true), /^https:\/\/.+\/$/);
-  assert.match(createHref({ destino: "maragogi" }, undefined, true), /\/crear\?destino=maragogi$/);
+test("destinos de los CTAs", () => {
+  assert.equal(infoHref(), "/planner");
+  assert.match(myTripHref(), /^https:\/\/.+\/$/);
+  assert.match(createHref({ destino: "maragogi" }), /\/crear\?destino=maragogi$/);
+  assert.match(createHref(), /\/crear$/);
 });
 
 import { buildPlannerEvent } from "./plannerAnalytics.ts";
