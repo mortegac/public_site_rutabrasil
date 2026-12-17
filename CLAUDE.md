@@ -22,6 +22,12 @@ There are no tests. TypeScript errors surface via `npm run build` — always run
 
 **ALWAYS update the roadmap status when you finish a task.** Before closing any task, set the status of the related `RoadmapFeature` entries (done, in progress or pending) and say which codes changed.
 
+## ⚠️ CRITICAL — Datos del catálogo y fuentes
+
+- **SIEMPRE almacena en la base de datos las fuentes encontradas** (URL en `fuentesJson` del registro y una fila en `DataSource`) cada vez que cargues o completes datos obtenidos de internet.
+- **Si queda trabajo pendiente** (datos sin completar, cobertura parcial, verificaciones), **créalo como feature en el roadmap** (`RoadmapFeature`) antes de cerrar la tarea, e informa los códigos `F-0xx`.
+- Si falta un campo para guardar un dato, créalo (cambio aditivo, nunca borrar) y envíalo a AWS solo en la cuenta `rutabrasil`, verificando conteos antes y después.
+
 ## Icons
 
 Extract icons from **SVG Repo** (e.g. https://www.svgrepo.com/vectors/lock/). Always pick the **minimal outline/line style**: ~2px stroke, rounded caps/joins, no fills, simple geometry (like a stroked padlock outline). Inline the SVG in the markup and color it via `stroke`/`fill` with brand tokens — never use emoji as icons in UI.
