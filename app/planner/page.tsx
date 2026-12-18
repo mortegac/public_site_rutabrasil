@@ -2,6 +2,7 @@ import type { Metadata } from "next";
 import Image from "next/image";
 import Navbar from "@/components/sections/Navbar";
 import Footer from "@/components/sections/Footer";
+import WaveDivider from "@/components/ui/WaveDivider";
 import PlannerLink from "@/components/planner/PlannerLink";
 import LandingViewTracker from "@/components/planner/LandingViewTracker";
 import ToolsGrid from "@/components/sections/ToolsGrid";
@@ -98,6 +99,8 @@ export default function PlannerLandingPage() {
               </div>
             </div>
           </div>
+          {/* La ola deja ver el verde del banner de instalación que sigue debajo. */}
+          <WaveDivider fill="#064E3B" />
         </section>
 
         <InstallBanner />
