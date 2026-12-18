@@ -69,23 +69,33 @@ export default function PlannerLandingPage() {
       <LandingViewTracker />
       <script type="application/ld+json" dangerouslySetInnerHTML={{ __html: JSON.stringify(jsonLd).replace(/</g, "\\u003c") }} />
       <main className="font-body text-ink">
-        <section className="bg-brand text-white" aria-labelledby="planner-title">
-          <div className="max-w-[1200px] mx-auto px-[5%] pt-[150px] pb-20 grid md:grid-cols-2 gap-10 items-center">
-            <div>
+        <section className="relative text-white overflow-hidden" aria-labelledby="planner-title">
+          {/* Fondo: panorama de Río con degradado a verde a la izquierda (sobre ese
+              verde va el texto). La imagen ya trae el degradado, por eso no se usa bg-brand. */}
+          <Image
+            src="/planner/header-green-meets-rio-sunrise.png"
+            alt=""
+            aria-hidden="true"
+            fill
+            priority
+            sizes="100vw"
+            className="object-cover object-center"
+          />
+          {/* Solo en móvil: el texto ocupa todo el ancho y cae sobre la zona clara de la foto. */}
+          <div className="absolute inset-0 bg-black/40 md:hidden" aria-hidden="true" />
+          <div className="relative z-10 max-w-[1200px] mx-auto px-[5%] pt-[150px] pb-20">
+            <div className="max-w-[560px]">
               <p className="text-gold text-xs font-bold tracking-widest uppercase mb-3">RutaPlanner · Gratis</p>
               <h1 id="planner-title" className="font-heading font-extrabold !text-white !text-[clamp(32px,5vw,52px)] leading-[1.1] mb-5">
                 Planificador de viajes a Brasil: tu viaje, organizado en minutos
               </h1>
-              <p className="text-brand-light text-[17px] leading-relaxed mb-8 max-w-[520px]">
+              <p className="text-white/90 text-[17px] leading-relaxed mb-8 max-w-[520px]">
                 Elige destino y duración, ajusta tu itinerario día a día y revisa un presupuesto estimado. Todo en un solo asistente.
               </p>
               <div className="flex flex-wrap gap-3">
                 <PlannerLink href={createUrl} placement="planner_landing" intent="create" className={cta}>Crear mi itinerario gratis →</PlannerLink>
                 <a href="#ejemplo" className="inline-flex items-center rounded-full border border-white/60 px-7 py-[13px] font-bold text-white hover:bg-white/10 focus-visible:outline-2 focus-visible:outline-offset-2 focus-visible:outline-white">Ver un viaje de ejemplo</a>
               </div>
-            </div>
-            <div className="relative aspect-[4/3] rounded-2xl overflow-hidden">
-              <Image src="/destinations/maragogi.jpg" alt="Playa y aguas turquesa de Maragogi, Alagoas" fill priority sizes="(max-width: 768px) 100vw, 50vw" className="object-cover" />
             </div>
           </div>
         </section>
