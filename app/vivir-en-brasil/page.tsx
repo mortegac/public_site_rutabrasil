@@ -3,6 +3,7 @@ import Link from "next/link";
 import type { Metadata } from "next";
 import Navbar from "@/components/sections/Navbar";
 import Footer from "@/components/sections/Footer";
+import WaveDivider from "@/components/ui/WaveDivider";
 
 export const metadata: Metadata = {
   title: "Vivir en Brasil — RutaLiving",
@@ -35,18 +36,31 @@ export default function VivirEnBrasilPage() {
       <Navbar />
       <main className="bg-cream">
         {/* Hero */}
-        <section className="relative h-[42vh] min-h-[320px] w-full">
-          <Image src="/images/floripa-15.jpg" alt="Vivir en Brasil" fill priority className="object-cover" sizes="100vw" />
-          <div className="absolute inset-0" style={{ background: "linear-gradient(to top, rgba(6,78,59,.92) 0%, rgba(6,78,59,.3) 60%, rgba(6,78,59,.4) 100%)" }} />
-          <div className="absolute inset-0 max-w-[1100px] mx-auto px-[5%] flex flex-col justify-end pb-10">
-            <p className="text-gold text-xs font-bold tracking-[2px] uppercase mb-2">RUTALIVING</p>
-            <h1 className="font-heading font-extrabold text-white text-4xl md:text-5xl leading-tight max-w-[640px]">
-              ¿Y si Brasil fuera tu próximo hogar?
-            </h1>
-            <p className="text-brand-light text-lg mt-3 max-w-[620px]">
-              Costos de vida, ciudades y los pasos para organizar tu mudanza, en español y sin rodeos.
-            </p>
+        <section className="relative w-full">
+          {/* Fondo: Florianópolis con degradado a verde a la izquierda (la imagen ya lo trae). */}
+          <Image
+            src="/header-floripa-woman.png"
+            alt=""
+            aria-hidden="true"
+            fill
+            priority
+            sizes="(max-width: 768px) 2100px, 100vw"
+            className="object-cover object-[78%_50%] md:object-center"
+          />
+          <div className="relative z-10 max-w-[1100px] mx-auto px-[5%] pt-[150px] pb-24">
+            <div className="relative max-w-[640px]">
+              {/* Solo en móvil: cuadro verde difuminado tras el texto para que se lea sobre la foto. */}
+              <div className="absolute -inset-x-6 -inset-y-5 rounded-[2rem] bg-brand/85 blur-lg md:hidden" aria-hidden="true" />
+              <p className="relative text-gold text-xs font-bold tracking-[2px] uppercase mb-2">RUTALIVING</p>
+              <h1 className="relative font-heading font-extrabold text-white text-4xl md:text-5xl leading-tight">
+                ¿Y si Brasil fuera tu próximo hogar?
+              </h1>
+              <p className="relative text-white/90 text-lg mt-3 max-w-[480px]">
+                Costos de vida, ciudades y los pasos para organizar tu mudanza, en español y sin rodeos.
+              </p>
+            </div>
           </div>
+          <WaveDivider fill="#fffdf8" />
         </section>
 
         <div className="max-w-[1100px] mx-auto px-[5%] py-14">
