@@ -99,11 +99,10 @@ export default function PlannerLandingPage() {
               </div>
             </div>
           </div>
-          {/* La ola deja ver el verde del banner de instalación que sigue debajo. */}
-          <WaveDivider fill="#064E3B" />
+          {/* Ola del color de la sección siguiente (fondo crema de la página). */}
+          <WaveDivider fill="#fffdf8" />
         </section>
 
-        <InstallBanner />
 
         <section id="como-funciona" className="max-w-[1200px] mx-auto px-[5%] py-16 scroll-mt-24" aria-labelledby="como-funciona-t">
           <h2 id="como-funciona-t" className="font-heading font-extrabold text-ink text-[clamp(28px,4vw,44px)] mb-8">Cómo funciona</h2>
@@ -117,6 +116,8 @@ export default function PlannerLandingPage() {
             ))}
           </ol>
         </section>
+
+        <InstallBanner />
 
         <section id="ejemplo" className="bg-sand" aria-labelledby="ejemplo-title">
           <div className="max-w-[1200px] mx-auto px-[5%] py-16">

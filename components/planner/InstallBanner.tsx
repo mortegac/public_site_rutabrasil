@@ -13,7 +13,7 @@ function PhoneIcon() {
 /** Franja de ancho completo para instalar la PWA RutaPlanner (la hoja de instalación vive en la PWA). */
 export default function InstallBanner() {
   return (
-    <section className="relative -mt-px bg-brand text-white" aria-labelledby="install-title">
+    <section className="bg-brand text-white" aria-labelledby="install-title">
       <div className="max-w-[1200px] mx-auto px-[5%] py-6 flex flex-col gap-5 md:flex-row md:items-center md:justify-between md:gap-8">
         <div className="flex items-center gap-4">
           {/* eslint-disable-next-line @next/next/no-img-element -- logo con fondo crema, tamaño fijo */}
