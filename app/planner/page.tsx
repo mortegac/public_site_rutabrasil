@@ -78,21 +78,21 @@ export default function PlannerLandingPage() {
             aria-hidden="true"
             fill
             priority
-            sizes="100vw"
-            className="object-cover object-center"
+            sizes="(max-width: 768px) 2100px, 100vw"
+            className="object-cover object-[82%_50%] md:object-center"
           />
-          {/* Solo en móvil: el texto ocupa todo el ancho y cae sobre la zona clara de la foto. */}
-          <div className="absolute inset-0 bg-black/40 md:hidden" aria-hidden="true" />
           <div className="relative z-10 max-w-[1200px] mx-auto px-[5%] pt-[150px] pb-20">
-            <div className="max-w-[560px]">
-              <p className="text-gold text-xs font-bold tracking-widest uppercase mb-3">RutaPlanner · Gratis</p>
-              <h1 id="planner-title" className="font-heading font-extrabold !text-white !text-[clamp(32px,5vw,52px)] leading-[1.1] mb-5">
+            <div className="relative max-w-[560px]">
+              {/* Solo en móvil: cuadro verde difuminado tras el texto para que se lea sobre la foto. */}
+              <div className="absolute -inset-x-6 -inset-y-5 rounded-[2rem] bg-brand/85 blur-lg md:hidden" aria-hidden="true" />
+              <p className="relative text-gold text-xs font-bold tracking-widest uppercase mb-3">RutaPlanner · Gratis</p>
+              <h1 id="planner-title" className="relative font-heading font-extrabold !text-white !text-[clamp(32px,5vw,52px)] leading-[1.1] mb-5">
                 Planificador de viajes a Brasil: tu viaje, organizado en minutos
               </h1>
-              <p className="text-white/90 text-[17px] leading-relaxed mb-8 max-w-[520px]">
+              <p className="relative text-white/90 text-[17px] leading-relaxed mb-8 max-w-[520px]">
                 Elige destino y duración, ajusta tu itinerario día a día y revisa un presupuesto estimado. Todo en un solo asistente.
               </p>
-              <div className="flex flex-wrap gap-3">
+              <div className="relative flex flex-wrap gap-3">
                 <PlannerLink href={createUrl} placement="planner_landing" intent="create" className={cta}>Crear mi itinerario gratis →</PlannerLink>
                 <a href="#ejemplo" className="inline-flex items-center rounded-full border border-white/60 px-7 py-[13px] font-bold text-white hover:bg-white/10 focus-visible:outline-2 focus-visible:outline-offset-2 focus-visible:outline-white">Ver un viaje de ejemplo</a>
               </div>
