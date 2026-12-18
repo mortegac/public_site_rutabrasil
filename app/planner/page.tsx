@@ -70,7 +70,7 @@ export default function PlannerLandingPage() {
       <LandingViewTracker />
       <script type="application/ld+json" dangerouslySetInnerHTML={{ __html: JSON.stringify(jsonLd).replace(/</g, "\\u003c") }} />
       <main className="font-body text-ink">
-        <section className="relative text-white overflow-hidden" aria-labelledby="planner-title">
+        <section className="relative text-white" aria-labelledby="planner-title">
           {/* Fondo: panorama de Río con degradado a verde a la izquierda (sobre ese
               verde va el texto). La imagen ya trae el degradado, por eso no se usa bg-brand. */}
           <Image

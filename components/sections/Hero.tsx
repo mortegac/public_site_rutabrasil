@@ -11,7 +11,7 @@ export default function Hero({ children }: { children?: ReactNode }) {
   return (
     <section
       id="inicio"
-      className="relative text-white flow-root overflow-hidden"
+      className="relative text-white flow-root"
       aria-labelledby="hero-title"
     >
       {/* Fondo: Copacabana con degradado a verde a la izquierda (sobre ese verde va el texto).

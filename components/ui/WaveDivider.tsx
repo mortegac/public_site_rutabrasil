@@ -2,7 +2,7 @@
 export default function WaveDivider({ fill }: { fill: string }) {
   return (
     <svg
-      className="absolute bottom-0 inset-x-0 w-full -scale-y-100 pointer-events-none"
+      className="absolute -bottom-px inset-x-0 w-full -scale-y-100 pointer-events-none"
       viewBox="0 0 283.5 27.8"
       preserveAspectRatio="none"
       fill={fill}
