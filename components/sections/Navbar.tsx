@@ -10,8 +10,8 @@ import { COUNTRIES, countryEmoji, countryName } from "@/lib/countries";
 
 const NAV_LINKS = [
   { label: "Destinos",       href: "/#destinos" },
-  { label: "Herramientas",   href: "/#herramientas" },
-  { label: "Guías",          href: "/#guias" },
+  { label: "Herramientas",   href: "/planner#herramientas" },
+  // "Guías" (/#guias) oculto con la sección RutaPass hasta desarrollarla (roadmap)
   { label: "Vivir en Brasil",href: "/vivir-en-brasil" },
   { label: "Blog",           href: "/blog" },
 ];

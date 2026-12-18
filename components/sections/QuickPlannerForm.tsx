@@ -37,7 +37,7 @@ function validate(origen: string, destino: string, dias: string) {
 /** Formulario rápido de la home: valida y entrega al asistente de la PWA (/crear). No pide contacto ni crea viajes. */
 export default function QuickPlannerForm() {
   const [origen, setOrigen] = useState('cl');
-  const [destino, setDestino] = useState('maragogi');
+  const [destino, setDestino] = useState('rio-de-janeiro');
   const [dias, setDias] = useState('7');
   const [errors, setErrors] = useState<Errors>({});
   const [submitting, setSubmitting] = useState(false);

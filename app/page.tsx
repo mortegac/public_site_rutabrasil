@@ -3,10 +3,10 @@ import TripPlannerForm from "@/components/sections/TripPlannerForm";
 import Hero from "@/components/sections/Hero";
 import SolutionsSection from "@/components/sections/SolutionsSection";
 import MyTripSection from "@/components/sections/MyTripSection";
-import RutaPassSection from "@/components/sections/RutaPassSection";
+// import RutaPassSection from "@/components/sections/RutaPassSection"; // oculto hasta desarrollarlo (roadmap)
 import FeaturedDestinations from "@/components/sections/FeaturedDestinations";
-import PricingSection from "@/components/sections/PricingSection";
-import RutaMarketSection from "@/components/sections/RutaMarketSection";
+// import PricingSection from "@/components/sections/PricingSection"; // oculto hasta desarrollarlo (roadmap)
+// import RutaMarketSection from "@/components/sections/RutaMarketSection"; // oculto hasta desarrollarlo (roadmap)
 import RutaLivingPromo from "@/components/sections/RutaLivingPromo";
 import BlogPreviewSection from "@/components/sections/BlogPreviewSection";
 import B2BBanner from "@/components/sections/B2BBanner";
@@ -33,10 +33,10 @@ export default function Home() {
         </Hero>
         <SolutionsSection />
         <MyTripSection />
-        <RutaPassSection />
+        {/* <RutaPassSection /> oculto hasta desarrollarlo (roadmap) */}
         <FeaturedDestinations />
-        <PricingSection />
-        <RutaMarketSection />
+        {/* <PricingSection /> oculto hasta desarrollarlo (roadmap) */}
+        {/* <RutaMarketSection /> oculto hasta desarrollarlo (roadmap) */}
         <RutaLivingPromo />
         <BlogPreviewSection />
         <B2BBanner />
