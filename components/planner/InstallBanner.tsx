@@ -16,8 +16,8 @@ export default function InstallBanner() {
     <section className="bg-brand text-white" aria-labelledby="install-title">
       <div className="max-w-[1200px] mx-auto px-[5%] py-6 flex flex-col gap-5 md:flex-row md:items-center md:justify-between md:gap-8">
         <div className="flex items-center gap-4">
-          {/* eslint-disable-next-line @next/next/no-img-element -- logo con fondo crema, tamaño fijo */}
-          <img src="/logo-rutaplanner.png" alt="" width={112} height={35} className="h-auto w-[96px] shrink-0 rounded-xl bg-cream p-1.5 md:w-[112px]" />
+          {/* eslint-disable-next-line @next/next/no-img-element -- logo transparente para fondo oscuro, alto fijo */}
+          <img src="/logo-principal-oscuro.png" alt="RutaBrasil" width={606} height={420} className="h-[88px] w-auto shrink-0 md:h-[112px]" />
           <div>
             <h2 id="install-title" className="font-heading font-extrabold !text-white !text-[clamp(18px,2.4vw,24px)] leading-tight mb-1">Lleva RutaPlanner en tu bolsillo</h2>
             <p className="text-white/85 text-sm leading-relaxed">Instala la app y úsala incluso sin conexión cuando estés en la ruta.</p>
