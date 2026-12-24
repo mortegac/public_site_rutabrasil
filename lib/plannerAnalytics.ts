@@ -3,7 +3,7 @@
 import { bridge } from "./tracking/index.ts";
 
 export const PLANNER_PLACEMENTS = [
-  "header_my_trip", "home_hero", "home_quick_form", "tools_card", "planner_landing", "destination_guide", "blog",
+  "header_my_trip", "home_hero", "home_quick_form", "tools_card", "planner_landing", "destination_guide", "blog", "locale_home",
 ] as const;
 export const PLANNER_INTENTS = ["discover", "create", "resume", "install"] as const;
 export const PLANNER_ERROR_CODES = ["invalid_origin", "invalid_destination", "invalid_days", "catalog_unavailable"] as const;

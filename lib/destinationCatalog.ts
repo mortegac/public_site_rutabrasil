@@ -5,9 +5,9 @@ import { cacheLife } from "next/cache";
 import { extraPhoto } from "./destinationPhotos";
 import { ALL_DESTINATIONS } from "./destinations";
 
-const API_URL =
+export const API_URL =
   "https://gw6nml3nzfgqfo3ffyb3jqj3rm.appsync-api.us-east-2.amazonaws.com/graphql";
-const API_KEY = "da2-uyubpmighzbqji4ilhprcfoyby";
+export const API_KEY = "da2-uyubpmighzbqji4ilhprcfoyby";
 
 export interface CatalogPrice {
   temporada?: string | null;

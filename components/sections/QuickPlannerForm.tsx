@@ -1,5 +1,6 @@
 'use client';
 
+import { geoCountry } from '@/lib/localeClient';
 import { useEffect, useRef, useState } from 'react';
 import { ALL_DESTINATIONS } from '@/lib/destinations';
 import { trackPlanner, type PlannerErrorCode } from '@/lib/plannerAnalytics';
@@ -35,8 +36,8 @@ function validate(origen: string, destino: string, dias: string) {
 }
 
 /** Formulario rápido de la home: valida y entrega al asistente de la PWA (/crear). No pide contacto ni crea viajes. */
-export default function QuickPlannerForm() {
-  const [origen, setOrigen] = useState('cl');
+export default function QuickPlannerForm({ defaultOrigin }: { defaultOrigin?: string }) {
+  const [origen, setOrigen] = useState(defaultOrigin ?? 'cl');
   const [destino, setDestino] = useState('rio-de-janeiro');
   const [dias, setDias] = useState('7');
   const [errors, setErrors] = useState<Errors>({});
@@ -46,14 +47,20 @@ export default function QuickPlannerForm() {
 
   // País según la preferencia del selector del header, solo si la persona aún no eligió otro.
   useEffect(() => {
-    try {
-      const saved = localStorage.getItem('rb-country')?.toLowerCase();
-      if (saved && isPlannerOrigin(saved)) queueMicrotask(() => { if (!touchedOrigin.current) setOrigen(saved); });
-    } catch {}
+    // En la portada de un país manda ese país.
+    let saved: string | undefined;
+    try { saved = localStorage.getItem('rb-country')?.toLowerCase(); } catch {}
+    // Preferencia guardada o, sin ella, el país de la visita.
+    if (!defaultOrigin) {
+      void Promise.resolve(saved ?? geoCountry()).then((c) => {
+        const code = c.toLowerCase();
+        if (isPlannerOrigin(code) && !touchedOrigin.current) setOrigen(code);
+      });
+    }
     const reset = (ev: PageTransitionEvent) => { if (ev.persisted) { lock.current = false; setSubmitting(false); } };
     window.addEventListener('pageshow', reset);
     return () => window.removeEventListener('pageshow', reset);
-  }, []);
+  }, [defaultOrigin]);
 
   function handleSubmit(e: React.FormEvent<HTMLFormElement>) {
     e.preventDefault();

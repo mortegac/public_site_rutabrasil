@@ -25,6 +25,7 @@ export const PLANNER_ORIGINS: ReadonlyArray<{ code: string; name: string }> = [
   { code: "ec", name: "Ecuador" },
   { code: "ve", name: "Venezuela" },
   { code: "mx", name: "México" },
+  { code: "us", name: "Estados Unidos" },
   { code: "es", name: "España" },
 ];
 

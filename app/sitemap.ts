@@ -3,6 +3,7 @@ import { fetchDestinationList } from "@/lib/destinationCatalog";
 import { BLOG_POSTS } from "@/lib/posts";
 import { SITE_URL } from "@/lib/site";
 import { LEGAL_LINKS } from "@/lib/legal-links";
+import { LOCALES } from "@/lib/locales";
 
 const BASE = SITE_URL;
 
@@ -27,6 +28,7 @@ export default async function sitemap(): Promise<MetadataRoute.Sitemap> {
       changeFrequency: "weekly",
       priority: 1,
     },
+    ...LOCALES.map((l) => ({ url: `${BASE}/${l.slug}`, changeFrequency: "weekly" as const, priority: 0.9 })),
     {
       url: `${BASE}/blog`,
       lastModified: new Date(),

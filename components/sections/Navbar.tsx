@@ -3,6 +3,10 @@
 import { useState, useEffect, useRef } from "react";
 import Image from "next/image";
 import Link from "next/link";
+import { usePathname } from "next/navigation";
+import GeoBanner from "./GeoBanner";
+import { geoCountry, readLocaleCookie, saveLocaleCookie } from "@/lib/localeClient";
+import { homeFor, localeByPath, localeBySlug } from "@/lib/locales";
 import CountryList from "@/components/ui/CountryList";
 import PlannerLink from "@/components/planner/PlannerLink";
 import { myTripHref } from "@/lib/plannerLinks";
@@ -21,7 +25,9 @@ type View = "main" | "languages" | "countries";
 
 export default function Navbar() {
   const [lang, setLang] = useState("es");
-  const [country, setCountry] = useState("CL");
+  const [chosen, setCountry] = useState("CL");
+  // En la portada de un país la bandera es la de ese país.
+  const country = localeByPath(usePathname())?.country ?? chosen;
   const [open, setOpen] = useState(false);
   const [view, setView] = useState<View>("main");
   const [mobileOpen, setMobileOpen] = useState(false);
@@ -32,7 +38,9 @@ export default function Navbar() {
       const l = localStorage.getItem("rb-nav-language");
       const c = localStorage.getItem("rb-country");
       if (l && LANGS[l]) setLang(l);
-      if (c && COUNTRIES.includes(c)) setCountry(c);
+      const known = localeBySlug(readLocaleCookie() ?? "")?.country ?? c;
+      if (known && COUNTRIES.includes(known)) setCountry(known);
+      else void geoCountry().then((g) => { if (COUNTRIES.includes(g)) setCountry(g); });
     } catch {}
   }, []);
 
@@ -62,6 +70,10 @@ export default function Navbar() {
     setCountry(c);
     try { localStorage.setItem("rb-country", c); } catch {}
     setView("main");
+    // La elección se recuerda y lleva a la portada del país.
+    const home = homeFor(c);
+    saveLocaleCookie(home === "/" ? "es" : home.slice(1));
+    if (window.location.pathname !== home) window.location.assign(home);
   }
 
 
@@ -78,6 +90,7 @@ export default function Navbar() {
       )}
 
       <header className="fixed top-0 left-0 right-0 z-50 px-[5%] py-3 pointer-events-none">
+        <GeoBanner />
         <nav
           className="max-w-[1440px] mx-auto flex items-center justify-between gap-4 bg-white rounded-full px-5 py-3 shadow-[0_2px_24px_#09291e18] pointer-events-auto"
           aria-label="Navegación principal"

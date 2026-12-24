@@ -1,4 +1,5 @@
 import type { NextConfig } from "next";
+import { localeRedirects } from "./lib/locales";
 
 // /planner es la landing (app/planner); el planificador estático queda en /planner.html.
 
@@ -10,6 +11,8 @@ const nextConfig: NextConfig = {
   async redirects() {
     // Enlaces antiguos del aviso de privacidad (nombre mal escrito y el que usaba la PWA).
     return [
+      // Portada según el país (Vercel) o la elección guardada.
+      ...localeRedirects(),
       { source: "/aviso-de-privacidade", destination: "/aviso-de-privacidad", permanent: true },
       { source: "/privacidad", destination: "/aviso-de-privacidad", permanent: true },
     ];
