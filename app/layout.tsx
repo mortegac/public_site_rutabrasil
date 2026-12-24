@@ -213,7 +213,7 @@ export default function RootLayout({ children }: LayoutProps) {
           strategy="afterInteractive"
           dangerouslySetInnerHTML={{
             __html: `window.dataLayer=window.dataLayer||[];window.gtag=function(){dataLayer.push(arguments)};
-var c={};try{if(!navigator.globalPrivacyControl)c=JSON.parse(localStorage.getItem('rb-consent'))||{}}catch(e){}
+var c={};try{if(!navigator.globalPrivacyControl){var m=document.cookie.match(/(?:^|; )rb_consent=([01])\\.([01])(?:;|$)/);c=m?{a:m[1]==='1',m:m[2]==='1'}:JSON.parse(localStorage.getItem('rb-consent'))||{}}}catch(e){}
 var s=function(v){return v===true?'granted':'denied'};
 gtag('consent','default',{analytics_storage:s(c.a),ad_storage:s(c.m),ad_user_data:s(c.m),ad_personalization:s(c.m)});
 (function(w,d,s,l,i){w[l]=w[l]||[];w[l].push({'gtm.start':

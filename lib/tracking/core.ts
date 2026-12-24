@@ -1,4 +1,5 @@
 // Piezas puras de la captura de métricas (sin navegador). Ver core.test.ts.
+// core.ts, index.ts y schema.ts son idénticos en la PWA (plannerPWA/lib/tracking).
 // schema.ts es copia de rutabrasil-backend/amplify/functions/metrics/tracking-schema.ts.
 import { looksPersonal, type Envelope, type EventName } from "./schema.ts";
 
@@ -11,6 +12,14 @@ export function parseConsent(raw: string | null): Consent | null {
     return typeof c.a === "boolean" && typeof c.m === "boolean" ? { analytics: c.a, marketing: c.m } : null;
   } catch { return null; }
 }
+
+/** La elección viaja en una cookie de .rutabrasil.co para valer también en planner.rutabrasil.co. */
+export function consentFromCookie(cookies: string): Consent | null {
+  const m = /(?:^|; )rb_consent=([01])\.([01])(?:;|$)/.exec(cookies);
+  return m ? { analytics: m[1] === "1", marketing: m[2] === "1" } : null;
+}
+
+export const consentCookie = (c: Consent) => `${+c.analytics}.${+c.marketing}`;
 
 /** Ruta sin parámetros; los enlaces de viaje compartido no exponen su identificador. */
 export const cleanPath = (path: string) => (path.split(/[?#]/)[0] ?? "/").replace(/^\/viaje\/[^/]+/, "/viaje/:id").slice(0, 120) || "/";

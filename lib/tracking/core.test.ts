@@ -1,6 +1,6 @@
 import test from "node:test";
 import assert from "node:assert/strict";
-import { cleanPath, parseConsent, toErp, touchFrom } from "./core.ts";
+import { cleanPath, consentCookie, consentFromCookie, parseConsent, toErp, touchFrom } from "./core.ts";
 import { parseEvent } from "./schema.ts";
 
 test("consentimiento: solo un valor bien formado cuenta", () => {
@@ -31,4 +31,10 @@ test("cada evento traducido cumple el contrato del servidor", () => {
     }, ["browser"]);
   }
   assert.equal(toErp("pdf_export_clicked", {}), null);
+});
+
+test("la cookie compartida conserva la elección y rechaza valores ajenos", () => {
+  const c = { analytics: true, marketing: false };
+  assert.deepEqual(consentFromCookie(`x=1; rb_consent=${consentCookie(c)}; y=2`), c);
+  for (const bad of ["", "rb_consent=2.0", "rb_consent=1.01", "xrb_consent=1.1"]) assert.equal(consentFromCookie(bad), null);
 });

@@ -1,6 +1,6 @@
 // Captura de métricas en el navegador: consentimiento, identidad anónima, UTM y envío por lotes.
 // Sin consentimiento de analítica no se crea rb_aid ni se envía nada.
-import { cleanPath, parseConsent, toErp, touchFrom, type Consent, type Props } from "./core.ts";
+import { cleanPath, consentCookie, consentFromCookie, parseConsent, toErp, touchFrom, type Consent, type Props } from "./core.ts";
 import { parseEvent, type Envelope, type EventName, MAX_BATCH } from "./schema.ts";
 
 // CloudFront con AWS WAF delante de la API (rutabrasil-backend/infra/metrics-edge.yaml).
@@ -19,7 +19,7 @@ const write = (key: string, value: string) => { try { localStorage.setItem(key, 
 export function getConsent(): Consent | null {
   if (!browser) return null;
   if ((navigator as Navigator & { globalPrivacyControl?: boolean }).globalPrivacyControl) return { analytics: false, marketing: false };
-  return parseConsent(read(CONSENT_KEY));
+  return consentFromCookie(document.cookie) ?? parseConsent(read(CONSENT_KEY));
 }
 
 // La llegada se recuerda en memoria: solo se guarda si luego hay consentimiento.
@@ -39,8 +39,8 @@ function touch(): Envelope["touch"] {
   } catch { return undefined; }
 }
 
-const cookie = (value: string, maxAge: number) =>
-  `rb_aid=${value}; path=/; max-age=${maxAge}; SameSite=Lax; Secure${location.hostname.endsWith("rutabrasil.co") ? "; domain=.rutabrasil.co" : ""}`;
+const cookie = (value: string, maxAge: number, name = "rb_aid") =>
+  `${name}=${value}; path=/; max-age=${maxAge}; SameSite=Lax; Secure${location.hostname.endsWith("rutabrasil.co") ? "; domain=.rutabrasil.co" : ""}`;
 
 /** Identificador anónimo; undefined sin consentimiento de analítica. */
 export function anonymousId(): string | undefined {
@@ -80,7 +80,7 @@ export function track(name: EventName, props: Props = {}, tripId?: string): void
   try {
     // El mismo validador del servidor: descarta lo que parezca correo o teléfono.
     queue.push(parseEvent({
-      eventId: crypto.randomUUID(), name, version: 1, occurredAt: new Date().toISOString(), channel: "web",
+      eventId: crypto.randomUUID(), name, version: 1, occurredAt: new Date().toISOString(), channel: location.hostname.startsWith("planner.") ? "pwa" : "web",
       anonymousId: anonymousId(), ...(tripId && { tripId }), ...(t && { touch: t }), consent, props,
     }, ["browser"]));
     schedule();
@@ -131,8 +131,14 @@ export async function refCode(): Promise<string | null> {
   } catch { return null; }
 }
 
+/** Guarda la elección en este dominio y en la cookie que comparten la web y el planner. */
+function remember(c: Consent): void {
+  write(CONSENT_KEY, JSON.stringify({ a: c.analytics, m: c.marketing }));
+  document.cookie = cookie(consentCookie(c), 365 * 86_400, "rb_consent");
+}
+
 export function setConsent(next: Consent): void {
-  write(CONSENT_KEY, JSON.stringify({ a: next.analytics, m: next.marketing }));
+  remember(next);
   applyConsent(next);
 }
 
@@ -155,13 +161,30 @@ function applyConsent(chosen: Consent): void {
   window.dispatchEvent(new Event(CONSENT_EVENT));
 }
 
+/** El píxel ya cargado solo se retira recargando; sin píxel no se toca la pantalla. */
+const reloadIfPixel = () => { if ((window as Window & { fbq?: unknown }).fbq) location.reload(); };
+
+/** Entre dominios no hay aviso: al volver a la pestaña se aplica lo elegido en el otro sitio. */
+function sync(): void {
+  const next = consentFromCookie(document.cookie);
+  const prev = parseConsent(read(CONSENT_KEY));
+  if (!next || (prev && consentCookie(prev) === consentCookie(next))) return;
+  remember(next);
+  applyConsent(next);
+  if (prev?.marketing && !next.marketing) reloadIfPixel();
+}
+
 if (browser) {
-  document.addEventListener("visibilitychange", () => { if (document.visibilityState === "hidden") flush(); });
+  // La cookie manda (pudo cambiar en el otro dominio); sin cookie se crea desde lo ya guardado.
+  const known = consentFromCookie(document.cookie) ?? parseConsent(read(CONSENT_KEY));
+  if (known) remember(known);
+  if (known && !known.analytics) { try { localStorage.removeItem(TOUCH_KEY); } catch {} }
+  document.addEventListener("visibilitychange", () => { if (document.visibilityState === "hidden") flush(); else sync(); });
   // Cambio hecho en otra pestaña. El píxel ya cargado solo se retira recargando.
   window.addEventListener("storage", (e) => {
     const next = e.key === CONSENT_KEY ? parseConsent(e.newValue) : null;
     if (!next) return;
     applyConsent(next);
-    if (!next.marketing && parseConsent(e.oldValue)?.marketing) location.reload();
+    if (!next.marketing && parseConsent(e.oldValue)?.marketing) reloadIfPixel();
   });
 }
