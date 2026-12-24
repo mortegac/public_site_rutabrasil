@@ -6,11 +6,11 @@ import Link from "next/link";
 import { usePathname } from "next/navigation";
 import GeoBanner from "./GeoBanner";
 import { geoCountry, readLocaleCookie, saveLocaleCookie } from "@/lib/localeClient";
-import { homeFor, localeByPath, localeBySlug } from "@/lib/locales";
+import { homeFor, localeByPath, localeBySlug, LOCALES } from "@/lib/locales";
 import CountryList from "@/components/ui/CountryList";
 import PlannerLink from "@/components/planner/PlannerLink";
 import { myTripHref } from "@/lib/plannerLinks";
-import { COUNTRIES, countryEmoji, countryName } from "@/lib/countries";
+import { countryEmoji, countryName } from "@/lib/countries";
 
 const NAV_LINKS = [
   { label: "Destinos",       href: "/#destinos" },
@@ -20,12 +20,22 @@ const NAV_LINKS = [
   { label: "Blog",           href: "/blog" },
 ];
 
-const LANGS: Record<string, string> = { es: "Español", pt: "Português", en: "English" };
+// Por ahora solo español; se agregan idiomas cuando el sitio esté traducido.
+const LANGS: Record<string, string> = { es: "Español" };
+// El selector ofrece solo los países con portada propia.
+const SUPPORTED = LOCALES.map((l) => l.country).sort((a, b) => countryName(a, "es").localeCompare(countryName(b, "es"), "es"));
 type View = "main" | "languages" | "countries";
+
+// Sin país con portada (visita de otro país): globo de línea en vez de una bandera ajena.
+const Globe = () => (
+  <svg aria-hidden="true" width="20" height="20" viewBox="0 0 24 24" fill="none" stroke="currentColor" strokeWidth="2" strokeLinecap="round" strokeLinejoin="round" className="text-brand">
+    <circle cx="12" cy="12" r="9" /><path d="M3 12h18M12 3c2.5 2.7 3.5 5.7 3.5 9S14.500 18.300 12 21c-2.500-2.700-3.500-5.700-3.500-9S9.500 5.700 12 3z" />
+  </svg>
+);
 
 export default function Navbar() {
   const [lang, setLang] = useState("es");
-  const [chosen, setCountry] = useState("CL");
+  const [chosen, setCountry] = useState("");
   // En la portada de un país la bandera es la de ese país.
   const country = localeByPath(usePathname())?.country ?? chosen;
   const [open, setOpen] = useState(false);
@@ -39,8 +49,8 @@ export default function Navbar() {
       const c = localStorage.getItem("rb-country");
       if (l && LANGS[l]) setLang(l);
       const known = localeBySlug(readLocaleCookie() ?? "")?.country ?? c;
-      if (known && COUNTRIES.includes(known)) setCountry(known);
-      else void geoCountry().then((g) => { if (COUNTRIES.includes(g)) setCountry(g); });
+      if (known && SUPPORTED.includes(known)) setCountry(known);
+      else void geoCountry().then((g) => { if (SUPPORTED.includes(g)) setCountry(g); });
     } catch {}
   }, []);
 
@@ -129,12 +139,12 @@ export default function Navbar() {
             <div className="relative" ref={panelRef}>
               <button
                 className="w-[42px] h-[42px] border border-[#c7d3c9] rounded-full bg-white grid place-items-center text-[22px] cursor-pointer hover:border-brand transition-colors"
-                aria-label={`Preferencias regionales: ${countryName(country, lang)}`}
+                aria-label={country ? `Preferencias regionales: ${countryName(country, lang)}` : "Preferencias regionales: elige tu país"}
                 aria-expanded={open}
                 aria-controls="rb-locale"
                 onClick={() => setOpen(!open)}
               >
-                {countryEmoji(country)}
+                {country ? countryEmoji(country) : <Globe />}
               </button>
 
               {/* Locale panel */}
@@ -155,7 +165,7 @@ export default function Navbar() {
                       />
                       <Row
                         label="País"
-                        value={`${countryEmoji(country)} ${countryName(country, lang)}`}
+                        value={country ? `${countryEmoji(country)} ${countryName(country, lang)}` : "Elige tu país"}
                         onClick={() => setView("countries")}
                       />
                     </>
@@ -181,7 +191,7 @@ export default function Navbar() {
                   {view === "countries" && (
                     <>
                       <BackBtn onClick={() => setView("main")} label="País" />
-                      <CountryList country={country} lang={lang} onSelect={selectCountry} />
+                      <CountryList country={country} lang={lang} onSelect={selectCountry} countries={SUPPORTED} />
                     </>
                   )}
                 </div>

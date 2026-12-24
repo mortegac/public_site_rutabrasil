@@ -4,11 +4,12 @@ import { useState } from "react";
 import { COUNTRIES, countryEmoji, countryName } from "@/lib/countries";
 
 // Buscador + lista de países. Es el mismo que se abre desde la bandera del header.
-export default function CountryList({ country, lang = "es", onSelect }: { country: string; lang?: string; onSelect: (iso: string) => void }) {
+export default function CountryList({ country, lang = "es", onSelect, countries = COUNTRIES }: { country: string; lang?: string; onSelect: (iso: string) => void; countries?: string[] }) {
   const [search, setSearch] = useState("");
-  const shown = COUNTRIES.filter((c) => countryName(c, lang).toLowerCase().includes(search.toLowerCase()));
+  const shown = countries.filter((c) => countryName(c, lang).toLowerCase().includes(search.toLowerCase()));
   return (
     <>
+      {countries.length > 8 && (
       <input
         type="search"
         placeholder="Buscar país…"
@@ -18,6 +19,7 @@ export default function CountryList({ country, lang = "es", onSelect }: { countr
         className="w-full border border-[#c8d4c0] rounded-xl px-3 py-2 text-sm mb-2 focus:outline-none focus:ring-2 focus:ring-teal bg-white"
         autoFocus
       />
+      )}
       <div className="max-h-[220px] overflow-y-auto space-y-0.5">
         {shown.map((c) => (
           <button
