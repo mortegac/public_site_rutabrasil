@@ -29,7 +29,7 @@ export default function HomePage({ origin, intro }: { origin?: string; intro?: R
     <>
       <Navbar />
       <main>
-        <Hero>
+        <Hero waveFill={intro ? "#064E3B" : undefined}>
           <TripPlannerForm defaultOrigin={origin} />
         </Hero>
         {intro}

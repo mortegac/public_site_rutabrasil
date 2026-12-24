@@ -7,7 +7,7 @@ import Eyebrow from "@/components/ui/Eyebrow";
 import Heading from "@/components/ui/Heading";
 import WaveDivider from "@/components/ui/WaveDivider";
 
-export default function Hero({ children }: { children?: ReactNode }) {
+export default function Hero({ children, waveFill = "#ffffff" }: { children?: ReactNode; waveFill?: string }) {
   return (
     <section
       id="inicio"
@@ -51,7 +51,7 @@ export default function Hero({ children }: { children?: ReactNode }) {
       </div>
 
       {/* Wave divider — flipped vertically so cream waves eat into the green bottom edge */}
-      <WaveDivider fill="#ffffff" />
+      <WaveDivider fill={waveFill} />
 
       {/* Form — negative bottom margin pulls the section bottom up to the card's midpoint,
           so green bg + image end exactly halfway behind the floating card */}

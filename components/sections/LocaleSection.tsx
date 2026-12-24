@@ -15,11 +15,12 @@ const external = { target: "_blank", rel: "noopener noreferrer" } as const;
 
 export default function LocaleSection({ locale, rate }: { locale: Locale; rate: Rate | null }) {
   const money = (v: number) => `${locale.currency} ${new Intl.NumberFormat("es-CL", { maximumFractionDigits: v < 100 ? 2 : 0 }).format(v)}`;
+  // md:pt deja libre el formulario del hero, que sobresale sobre esta sección.
   return (
-    <section className="bg-sand px-[5%] py-16" aria-labelledby="locale-title">
+    <section className="bg-brand px-[5%] py-16 md:pt-[160px]" aria-labelledby="locale-title">
       <div className="mx-auto max-w-[1200px]">
-        <Eyebrow>Desde {locale.name}</Eyebrow>
-        <Heading as="h2" id="locale-title" className="mb-8">Viaja a Brasil desde {locale.name}</Heading>
+        <Eyebrow onDark className="!text-white">Desde {locale.name}</Eyebrow>
+        <Heading as="h2" id="locale-title" onDark className="mb-8">Viaja a Brasil desde {locale.name}</Heading>
         <div className="grid gap-5 md:grid-cols-3">
           <article className={card}>
             <h3 className="font-heading text-lg font-bold text-brand">Documentos</h3>
