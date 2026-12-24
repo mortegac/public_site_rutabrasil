@@ -1,5 +1,7 @@
 // Eventos del embudo web → PWA (sección 6 de la especificación). Sin PII ni query completa.
 // Usa el dataLayer de GTM que ya carga el sitio (app/layout.tsx); el consentimiento lo gobierna GTM.
+import { bridge } from "./tracking/index.ts";
+
 export const PLANNER_PLACEMENTS = [
   "header_my_trip", "home_hero", "home_quick_form", "tools_card", "planner_landing", "destination_guide", "blog",
 ] as const;
@@ -46,4 +48,5 @@ export function trackPlanner(e: PlannerEvent): void {
   if (nav.globalPrivacyControl || nav.doNotTrack === "1") return;
   const w = window as Window & { dataLayer?: object[] };
   (w.dataLayer ??= []).push(payload);
+  bridge(String(payload.event), payload);
 }

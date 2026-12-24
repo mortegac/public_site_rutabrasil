@@ -1,3 +1,4 @@
+import WhatsAppLink from "@/components/partners/WhatsAppLink";
 import Link from "next/link";
 import { CardGrid, Section, Shell, pageMetadata, primaryCta, secondaryCta } from "@/components/partners/ui";
 
@@ -79,9 +80,9 @@ export default function PartnersPage() {
       <Section id="datos" title="Alianzas de datos" lead="Si tu plataforma quiere integrar presupuestos, destinos o conversión de moneda mediante nuestra API, conversemos. Evaluamos cada caso de forma individual.">
         <div className="flex flex-wrap gap-4">
           <a href="mailto:hola@rutabrasil.co?subject=Alianza%20de%20datos" className="font-bold text-brand underline">hola@rutabrasil.co</a>
-          <a href="https://wa.me/56999398171?text=Hola%2C%20quiero%20conocer%20los%20programas%20de%20RutaBrasil" target="_blank" rel="noopener noreferrer" className="font-bold text-brand underline">
+          <WhatsAppLink phone="56999398171" text="Hola, quiero conocer los programas de RutaBrasil" className="font-bold text-brand underline">
             Hablar por WhatsApp
-          </a>
+          </WhatsAppLink>
         </div>
       </Section>
     </Shell>

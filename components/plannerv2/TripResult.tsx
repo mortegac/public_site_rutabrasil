@@ -1,3 +1,4 @@
+import { bridge } from "@/lib/tracking";
 import { useState, type KeyboardEvent } from "react";
 import type { Rate } from "@/lib/plannerv2/api";
 import { tripPath } from "@/lib/plannerv2/format";
@@ -24,6 +25,7 @@ export default function TripResult({ tripId, prefs, initialPlan, rate, notify, o
   const absolute = () => `${window.location.origin}${path}`;
 
   const copyLink = async () => {
+    bridge("trip_shared", { channel: "copy" });
     const url = absolute();
     try {
       await navigator.clipboard.writeText(url);
@@ -34,6 +36,7 @@ export default function TripResult({ tripId, prefs, initialPlan, rate, notify, o
   };
 
   const whatsapp = () => {
+    bridge("trip_shared", { channel: "whatsapp" });
     const url = `https://wa.me/?text=${encodeURIComponent(`Mira nuestro viaje a ${prefs.destinationName}: ${absolute()}`)}`;
     if (window.open(url, "_blank", "noopener,noreferrer")) setShareNote("Abrimos WhatsApp con el enlace de tu viaje.");
     else setShareNote(`Tu navegador bloqueó la ventana. Abre WhatsApp desde aquí: ${url}`);

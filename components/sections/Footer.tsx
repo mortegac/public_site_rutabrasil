@@ -1,5 +1,6 @@
 import Image from "next/image";
 import Link from "next/link";
+import { ConsentPreferencesButton } from "@/components/Consent";
 import { LEGAL_LINKS } from "@/lib/legal-links";
 
 const COLS = [
@@ -112,6 +113,7 @@ export default function Footer() {
                 {l.label}
               </Link>
             ))}
+            <ConsentPreferencesButton className="hover:text-white transition-colors" />
             <Link href="/sitemap" className="hover:text-white transition-colors">
               Mapa del sitio
             </Link>

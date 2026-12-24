@@ -1,6 +1,7 @@
 // Cliente del AppSync público (misma URL y API key que lib/destinationCatalog.ts
 // y lib/sharedTrip.ts, que no las exportan). Aquí los errores se propagan para
 // mostrar un estado de error con reintento; nunca hay datos de respaldo.
+import { anonymousId, tripSaved } from "../tracking/index.ts";
 import type { CatalogActivity, CatalogPlace, CatalogPrice } from "../destinationCatalog";
 
 const API_URL = "https://gw6nml3nzfgqfo3ffyb3jqj3rm.appsync-api.us-east-2.amazonaws.com/graphql";
@@ -128,12 +129,19 @@ export interface Submitted {
 export const emailLimitMessage = (email: string) =>
   `Ya te enviamos el máximo de 3 correos de hoy a ${email}. Tu viaje quedó guardado: puedes abrirlo desde aquí. Mañana podrás recibir correos de nuevo.`;
 
+/** Solo con consentimiento de analítica: une la visita con el viaje guardado. */
+function withAnonymousId(dataJson: string): string {
+  const id = anonymousId();
+  return id ? JSON.stringify({ ...(JSON.parse(dataJson) as object), anonymousId: id }) : dataJson;
+}
+
 export async function submitTrip(requestId: string, dataJson: string, captchaToken: string): Promise<Submitted> {
   const d = await gql<{ submitPlannerTrip: Submitted | null }>(
     `mutation($requestId:String!,$dataJson:String!,$captchaToken:String){submitPlannerTrip(requestId:$requestId,dataJson:$dataJson,captchaToken:$captchaToken){tripId emailLimitReached}}`,
-    { requestId, dataJson, captchaToken },
+    { requestId, dataJson: withAnonymousId(dataJson), captchaToken },
   );
   if (!d.submitPlannerTrip) throw new ApiError("Envío: no recibimos confirmación; vuelve a intentarlo.");
+  tripSaved(d.submitPlannerTrip.tripId);
   return d.submitPlannerTrip;
 }
 

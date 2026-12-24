@@ -9,6 +9,7 @@ import { clearDraft, loadDraft, saveDraft, type Draft } from "@/lib/plannerv2/st
 import { CURRENCY_BY_COUNTRY, DEFAULT_PREFS, STEP, UNSURE, type Contact, type FieldErrors, type Prefs } from "@/lib/plannerv2/types";
 import { stepForServerError, validateStep } from "@/lib/plannerv2/validate";
 import { fetchPlannerRates } from "@/lib/plannerv3/api";
+import { bridge } from "@/lib/tracking";
 import { budgetOf } from "@/lib/plannerv2/budget";
 import { useLoad } from "./useLoad";
 
@@ -78,11 +79,13 @@ export function usePlanner() {
     persist({ prefs, step: to });
   };
   const update = (patch: Partial<Prefs>) => {
+    bridge("planner_started");
     setErrors({});
     persist({ prefs: { ...prefs, ...patch }, step });
   };
   /** Elegir destino guarda y avanza: ese paso no pide nada más. */
   const pick = (patch: Partial<Prefs>) => {
+    bridge("destination_selected", patch.destinationName ? { destination: patch.destinationName } : {});
     setErrors({});
     persist({ prefs: { ...prefs, ...patch }, step: step + 1 });
   };
