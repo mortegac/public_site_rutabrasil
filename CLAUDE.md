@@ -92,7 +92,7 @@ Never push if the build fails.
 ## Architecture
 
 ### Single-page site
-`app/page.tsx` composes 13 section components in order. There are no dynamic routes yet — all content is static.
+`app/(site)/page.tsx` renders `components/HomePage.tsx`. Each country home (`app/es-xx/`) has its own root layout with its `lang`; every other page lives in `app/(site)/`. The shared document is `components/RootDocument.tsx`. There are no dynamic routes yet — all content is static.
 
 ### Component split rule
 - `components/sections/` — full-width page sections (Server Components by default)
@@ -124,7 +124,7 @@ Fonts: `font-heading` = Poppins (extrabold for h1/h2), `font-body` = Montserrat.
 Placeholder images use `picsum.photos/seed/{descriptive-seed}/{w}/{h}` — deterministic, always resolves. Allowed remote hostnames: `picsum.photos` and `images.unsplash.com` (configured in `next.config.ts`). The logo is at `public/logo.png`.
 
 ### SEO / AEO / GEO
-`app/layout.tsx` contains: Next.js Metadata API (OpenGraph, Twitter), GEO meta tags (`geo.region`, `geo.position`), and JSON-LD structured data (TravelAgency + FAQPage + WebSite schemas). JSON-LD is sanitized with `.replace(/</g, "\\u003c")` to prevent `</script>` injection. `app/sitemap.ts` generates the XML sitemap from `ALL_DESTINATIONS`.
+`components/RootDocument.tsx` contains: Next.js Metadata API (OpenGraph, Twitter), GEO meta tags (`geo.region`, `geo.position`), and JSON-LD structured data (TravelAgency + FAQPage + WebSite schemas). JSON-LD is sanitized with `.replace(/</g, "\\u003c")` to prevent `</script>` injection. `app/sitemap.ts` generates the XML sitemap from `ALL_DESTINATIONS`.
 
 ### Section backgrounds (reference)
 | Section | Background |

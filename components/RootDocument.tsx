@@ -3,7 +3,7 @@ import Consent from "@/components/Consent";
 import type { Metadata } from "next";
 import { Poppins, Montserrat } from "next/font/google";
 import Script from "next/script";
-import "./globals.css";
+import "@/app/globals.css";
 import { SITE_URL } from "@/lib/site";
 
 const GTM_ID = "GTM-KQXWRGKT";
@@ -184,14 +184,11 @@ const geoMeta = [
   { name: "DC.language", content: "es" },
 ];
 
-interface LayoutProps {
-  children: React.ReactNode;
-}
-
-export default function RootLayout({ children }: LayoutProps) {
+// Documento común de todos los layouts raíz: app/(site) y cada portada de país (app/es-xx) declaran su `lang`.
+export default function RootDocument({ children, lang = "es" }: { children: React.ReactNode; lang?: string }) {
   return (
     <html
-      lang="es"
+      lang={lang}
       className={`${poppins.variable} ${montserrat.variable} h-full antialiased`}
     >
       <head>

@@ -1,5 +1,5 @@
 // Eventos del embudo web → PWA (sección 6 de la especificación). Sin PII ni query completa.
-// Usa el dataLayer de GTM que ya carga el sitio (app/layout.tsx); el consentimiento lo gobierna GTM.
+// Usa el dataLayer de GTM que ya carga el sitio (components/RootDocument.tsx); el consentimiento lo gobierna GTM.
 import { bridge } from "./tracking/index.ts";
 
 export const PLANNER_PLACEMENTS = [
