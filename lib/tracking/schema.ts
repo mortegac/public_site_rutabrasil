@@ -79,6 +79,9 @@ function text(key: string, v: unknown, max = MAX_TEXT): string {
 }
 export const isValidId = (v: unknown): v is string => typeof v === "string" && /^[\w:.=+/-]{8,200}$/.test(v) && !/^\+?\d+$/.test(v);
 
+// El navegador solo puede usar UUID: así nunca suplanta el identificador de un contacto.
+export const isUuid = (v: unknown): v is string => typeof v === "string" && /^[0-9a-f]{8}(-[0-9a-f]{4}){3}-[0-9a-f]{12}$/i.test(v);
+
 // Los IDs son UUID o claves deterministas: se validan por forma, no por "parece teléfono".
 function id(key: string, v: unknown): string {
   if (!isValidId(v)) fail(`${key}: identificador no válido`);
@@ -129,6 +132,7 @@ export function parseEvent(input: unknown, origins: Origin[]): Envelope {
   for (const key of ["anonymousId", "contactId", "sessionId", "tripId"] as const) {
     if (input[key] !== undefined) out[key] = id(key, input[key]);
   }
+  if (browser && out.anonymousId !== undefined && !isUuid(out.anonymousId)) fail("anonymousId: debe ser un UUID");
   if (input.experiment !== undefined) {
     const e = input.experiment;
     if (!isObject(e)) return fail("experiment: se esperaba un objeto");
