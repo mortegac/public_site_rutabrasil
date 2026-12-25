@@ -5,12 +5,13 @@ import { useCallback, useEffect, useState } from "react";
 import { usePathname } from "next/navigation";
 import { countryEmoji } from "@/lib/countries";
 import { geoCountry, LOCALE_EVENT, readLocaleCookie, saveLocaleCookie } from "@/lib/localeClient";
-import { localeByCountry, localeByPath, type Locale } from "@/lib/locales";
+import { localeByCountry, localeByPath, type Locale, localHref, stripLocale } from "@/lib/locales";
 
 const DISMISSED = "rb-geo-banner-closed";
 
 export default function GeoBanner() {
-  const current = localeByPath(usePathname());
+  const pathname = usePathname();
+  const current = localeByPath(pathname);
   const [local, setLocal] = useState<Locale>();
   const [closed, setClosed] = useState(false);
 
@@ -44,7 +45,7 @@ export default function GeoBanner() {
         <p className="m-0">Estás en el sitio web de {current.name}.</p>
         <p className="m-0 mt-1 font-bold">
           <span aria-hidden="true" className="mr-2">{countryEmoji(local.country)}</span>
-          <a href={`/${local.slug}`} onClick={() => saveLocaleCookie(local.slug)} className="underline underline-offset-4">
+          <a href={localHref(stripLocale(pathname), `/${local.slug}`)} onClick={() => saveLocaleCookie(local.slug)} className="underline underline-offset-4">
             Cambia para ver lo que ofrecemos en el sitio web de {local.name}.
           </a>
         </p>

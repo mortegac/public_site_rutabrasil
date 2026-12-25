@@ -1,6 +1,6 @@
 "use client";
 
-import Link from "next/link";
+import Link from "@/components/ui/LocaleLink";
 import type { ReactNode } from "react";
 import { trackPlanner, type PlannerIntent, type PlannerPlacement } from "@/lib/plannerAnalytics";
 

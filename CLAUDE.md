@@ -92,7 +92,7 @@ Never push if the build fails.
 ## Architecture
 
 ### Single-page site
-`app/(site)/page.tsx` renders `components/HomePage.tsx`. Each country home (`app/es-xx/`) has its own root layout with its `lang`; every other page lives in `app/(site)/`. The shared document is `components/RootDocument.tsx`. There are no dynamic routes yet — all content is static.
+Every page lives once in `app/[locale]/` and exists for each locale: `/es-cl/...` etc., and unprefixed URLs are rewritten to the internal `es` segment (`next.config.ts`, `lib/locales.ts`). Internal links must use `components/ui/LocaleLink` (never `next/link`); canonical and hreflang come from `components/SeoLinks.tsx`, so pages do not declare `alternates`. The shared document is `components/RootDocument.tsx`. There are no dynamic routes yet — all content is static.
 
 ### Component split rule
 - `components/sections/` — full-width page sections (Server Components by default)

@@ -1,5 +1,5 @@
 import Image from "next/image";
-import Link from "next/link";
+import Link from "@/components/ui/LocaleLink";
 import type { DestinationInfo } from "@/lib/destinationCatalog";
 
 // Primera frase del resumen cuando el destino aún no tiene frase editorial.

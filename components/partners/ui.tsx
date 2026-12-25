@@ -1,4 +1,4 @@
-import Link from "next/link";
+import Link from "@/components/ui/LocaleLink";
 import type { Metadata } from "next";
 import type { ReactNode } from "react";
 import Navbar from "@/components/sections/Navbar";
@@ -10,8 +10,7 @@ export function pageMetadata(path: string, title: string, description: string): 
   return {
     title,
     description,
-    alternates: { canonical: path },
-    openGraph: { type: "website", locale: "es_419", siteName: "Ruta Brasil", url: `${SITE_URL}${path}`, title, description, images },
+    openGraph: { type: "website", locale: "es_419", siteName: "Ruta Brasil", title, description, images },
     twitter: { card: "summary_large_image", title, description, images: [`${SITE_URL}/og-image.jpg`] },
   };
 }

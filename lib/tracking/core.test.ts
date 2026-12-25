@@ -10,6 +10,7 @@ test("consentimiento: solo un valor bien formado cuenta", () => {
 
 test("rutas y UTM sin datos personales", () => {
   assert.equal(cleanPath("/viaje/abc-123?x=1#y"), "/viaje/:id");
+  assert.equal(cleanPath("/es-cl/viaje/abc-123"), "/es-cl/viaje/:id");
   assert.equal(cleanPath("/destinos?correo=a@b.co"), "/destinos");
   assert.deepEqual(touchFrom("?utm_source=instagram&utm_campaign=verano&utm_content=a%40b.co"), { utmSource: "instagram", utmCampaign: "verano" });
   assert.equal(touchFrom("?q=1"), undefined);

@@ -2,11 +2,11 @@
 
 import { useState, useEffect, useRef } from "react";
 import Image from "next/image";
-import Link from "next/link";
+import Link from "@/components/ui/LocaleLink";
 import { usePathname } from "next/navigation";
 import GeoBanner from "./GeoBanner";
 import { geoCountry, readLocaleCookie, saveLocaleCookie } from "@/lib/localeClient";
-import { homeFor, localeByPath, localeBySlug, LOCALES } from "@/lib/locales";
+import { homeFor, localeByPath, localeBySlug, localHref, LOCALES, stripLocale } from "@/lib/locales";
 import CountryList from "@/components/ui/CountryList";
 import PlannerLink from "@/components/planner/PlannerLink";
 import { myTripHref } from "@/lib/plannerLinks";
@@ -83,7 +83,9 @@ export default function Navbar() {
     // La elección se recuerda y lleva a la portada del país.
     const home = homeFor(c);
     saveLocaleCookie(home === "/" ? "es" : home.slice(1));
-    if (window.location.pathname !== home) window.location.assign(home);
+    // Se queda en la misma página, en la versión del país.
+    const target = localHref(stripLocale(window.location.pathname), home);
+    if (window.location.pathname !== target) window.location.assign(target + window.location.search + window.location.hash);
   }
 
 

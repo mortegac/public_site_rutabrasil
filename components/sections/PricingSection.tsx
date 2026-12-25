@@ -4,6 +4,7 @@ import { useState } from "react";
 import PrivacyNotice from "@/components/ui/PrivacyNotice";
 import PhoneField from "@/components/plannerv2/PhoneField";
 import { formatPhone, isValidPhone } from "@/lib/plannerv2/phone";
+import Link from '@/components/ui/LocaleLink';
 
 interface Plan {
   badge: string;
@@ -105,12 +106,12 @@ export default function PricingSection() {
                   {plan.cta}
                 </button>
               ) : (
-                <a
+                <Link
                   href="/plannerv2"
                   className="mt-auto border border-gray-300 rounded-full px-6 py-3 text-sm font-semibold text-ink w-full text-center hover:border-brand hover:text-brand transition-colors block"
                 >
                   {plan.cta}
-                </a>
+                </Link>
               )}
             </div>
           ))}

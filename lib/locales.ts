@@ -56,26 +56,51 @@ export const homeFor = (country: string) => {
   return l ? `/${l.slug}` : "/";
 };
 
-/** hreflang de todas las portadas. */
-export const HOME_LANGUAGES: Record<string, string> = {
-  es: "/",
-  "x-default": "/",
-  ...Object.fromEntries(LOCALES.map((l) => [`es-${l.country}`, `/${l.slug}`])),
-};
+/** Segmentos de app/[locale]: "es" es el sitio general y no se ve en la dirección. */
+export const LOCALE_SEGMENTS = ["es", ...LOCALES.map((l) => l.slug)];
+const SEGMENT = `(?:${LOCALE_SEGMENTS.join("|")})`;
 
-// Buscadores y vistas previas de redes ven la portada que piden, sin redirección.
+/** La ruta sin su prefijo de locale: "/es-cl/blog" → "/blog". */
+export const stripLocale = (path: string) => path.replace(new RegExp(`^/${SEGMENT}(?=[/?#]|$)`), "") || "/";
+
+/** Un enlace interno visto desde `pathname`: conserva el locale. Externos, anclas y archivos quedan igual. */
+export function localHref(href: string, pathname: string) {
+  const l = localeByPath(pathname);
+  if (!l || !href.startsWith("/") || href.startsWith("//") || /^[^?#]*\.\w+([?#]|$)/.test(href) || localeByPath(href.split(/[?#]/)[0])) return href;
+  return `/${l.slug}${href.replace(/^\/(?=[?#]|$)/, "")}`;
+}
+
+/** hreflang de una página (ruta sin prefijo) en todos los locales. */
+export function pageLanguages(path: string): Record<string, string> {
+  return {
+    es: path,
+    "x-default": path,
+    ...Object.fromEntries(LOCALES.map((l) => [`es-${l.country}`, localHref(path, `/${l.slug}`)])),
+  };
+}
+
+// Buscadores y vistas previas de redes ven la página que piden, sin redirección.
 const BOTS = ".*([Bb]ot|BOT|[Cc]rawler|[Ss]pider|facebookexternalhit|WhatsApp|Lighthouse|Google-InspectionTool).*";
 
-/** Redirecciones desde "/": primero la elección guardada; sin elección, el país de la IP (Vercel). */
+// Toda página sin prefijo; no los archivos, la API ni los viajes compartidos.
+const PAGES = `/:path((?!(?:${LOCALE_SEGMENTS.join("|")}|api|_next|viaje)(?:/|$))[^.]+)`;
+
+/** Redirecciones a la versión del país: primero la elección guardada; sin elección, el país de la IP (Vercel). */
 export function localeRedirects() {
   const notBot = { type: "header" as const, key: "user-agent", value: BOTS };
-  const base = { source: "/", permanent: false };
-  return [
-    ...LOCALES.map((l) => ({ ...base, destination: `/${l.slug}`, has: [{ type: "cookie" as const, key: LOCALE_COOKIE, value: l.slug }], missing: [notBot] })),
+  const rules = (source: string, suffix: string) => [
+    ...LOCALES.map((l) => ({ source, permanent: false, destination: `/${l.slug}${suffix}`, has: [{ type: "cookie" as const, key: LOCALE_COOKIE, value: l.slug }], missing: [notBot] })),
     ...LOCALES.map((l) => ({
-      ...base, destination: `/${l.slug}`,
+      source, permanent: false, destination: `/${l.slug}${suffix}`,
       has: [{ type: "header" as const, key: "x-vercel-ip-country", value: l.country }],
       missing: [notBot, { type: "cookie" as const, key: LOCALE_COOKIE }],
     })),
   ];
+  return [...rules("/", ""), ...rules(PAGES, "/:path")];
 }
+
+/** Las direcciones sin prefijo sirven app/[locale] con "es". Van en afterFiles: los archivos tienen prioridad. */
+export const localeRewrites = () => [
+  { source: "/", destination: "/es" },
+  { source: `/:path((?!${SEGMENT}(?:/|$)).*)`, destination: "/es/:path" },
+];

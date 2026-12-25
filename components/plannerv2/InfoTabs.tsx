@@ -5,6 +5,7 @@ import { CURRENCY_BY_COUNTRY } from "@/lib/plannerv2/types";
 import type { Rate } from "@/lib/plannerv2/api";
 import type { Loaded } from "./useLoad";
 import { Icon, btnGhost } from "./ui";
+import Link from "@/components/ui/LocaleLink";
 
 const link = "inline-flex min-h-11 items-center gap-1 font-bold text-teal underline";
 
@@ -94,9 +95,9 @@ export function ChecklistTab({ origin }: { origin: string }) {
                 onChange={(e) => setDone(e.target.checked ? [...done, slug] : done.filter((s) => s !== slug))} />
               <span>{i === 0 ? `${label} para ${origin}` : label}</span>
             </label>
-            <a className={`${link} ml-8 text-sm`} href={`/blog/${docs ? `requisitos-para-viajar-a-brasil-desde-${docs}` : slug}`} target="_blank" rel="noopener noreferrer">
+            <Link className={`${link} ml-8 text-sm`} href={`/blog/${docs ? `requisitos-para-viajar-a-brasil-desde-${docs}` : slug}`} target="_blank" rel="noopener noreferrer">
               Ver guía<Icon name="external" size={14} />
-            </a>
+            </Link>
           </li>
         );
       })}

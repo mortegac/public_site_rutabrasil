@@ -22,7 +22,7 @@ export function consentFromCookie(cookies: string): Consent | null {
 export const consentCookie = (c: Consent) => `${+c.analytics}.${+c.marketing}`;
 
 /** Ruta sin parámetros; los enlaces de viaje compartido no exponen su identificador. */
-export const cleanPath = (path: string) => (path.split(/[?#]/)[0] ?? "/").replace(/^\/viaje\/[^/]+/, "/viaje/:id").slice(0, 120) || "/";
+export const cleanPath = (path: string) => (path.split(/[?#]/)[0] ?? "/").replace(/^(\/es-[a-z]{2})?\/viaje\/[^/]+/, "$1/viaje/:id").slice(0, 120) || "/";
 
 const UTM = { utm_source: "utmSource", utm_medium: "utmMedium", utm_campaign: "utmCampaign", utm_content: "utmContent" } as const;
 

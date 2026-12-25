@@ -1,7 +1,0 @@
-import RootDocument from "@/components/RootDocument";
-
-export { metadata } from "@/components/RootDocument";
-
-export default function Layout({ children }: { children: React.ReactNode }) {
-  return <RootDocument lang="es-AR">{children}</RootDocument>;
-}

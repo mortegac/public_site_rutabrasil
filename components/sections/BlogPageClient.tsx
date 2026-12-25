@@ -2,7 +2,7 @@
 
 import { useState, useMemo } from "react";
 import Image from "next/image";
-import Link from "next/link";
+import Link from "@/components/ui/LocaleLink";
 import Navbar from "@/components/sections/Navbar";
 import { type BlogPost } from "@/lib/posts";
 

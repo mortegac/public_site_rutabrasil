@@ -1,5 +1,6 @@
 import PlannerLink from '@/components/planner/PlannerLink';
 import { infoHref } from '@/lib/plannerLinks';
+import Link from '@/components/ui/LocaleLink';
 
 const TOOLS = [
   {
@@ -158,7 +159,7 @@ export default function ToolsGrid({ hashBase = '', plannerHref }: ToolsGridProps
               return isPlanner ? (
                 <PlannerLink key={tool.product} href={plannerHref ?? infoHref()} placement="tools_card" intent="discover" className={cardCls}>{content}</PlannerLink>
               ) : (
-                <a key={tool.product} href={tool.href.startsWith('#') ? `${hashBase}${tool.href}` : tool.href} className={cardCls}>{content}</a>
+                <Link key={tool.product} href={tool.href.startsWith('#') ? `${hashBase}${tool.href}` : tool.href} className={cardCls}>{content}</Link>
               );
             })}
     </div>

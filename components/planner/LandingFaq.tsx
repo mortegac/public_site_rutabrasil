@@ -1,4 +1,4 @@
-import Link from "next/link";
+import Link from "@/components/ui/LocaleLink";
 import { FAQS } from "./landingContent";
 
 /** Acordeón accesible sin JS (details/summary) con icono +/−. */

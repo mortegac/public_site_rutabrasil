@@ -1,6 +1,6 @@
 "use client";
 
-import Link from "next/link";
+import Link from "@/components/ui/LocaleLink";
 import PrivacyNotice from "@/components/ui/PrivacyNotice";
 import { useEffect, useRef, useState, type FormEvent, type ReactNode } from "react";
 import PhoneField from "@/components/plannerv2/PhoneField";

@@ -61,7 +61,6 @@ export const metadata: Metadata = {
     type: "website",
     locale: "es_419",
     alternateLocale: ["es_ES", "es_MX", "es_AR"],
-    url: BASE_URL,
     siteName: "Ruta Brasil",
     title: "Ruta Brasil | Brasil sin rodeos — guía en español",
     description:
@@ -92,9 +91,6 @@ export const metadata: Metadata = {
   },
 
   // ── Canonical ──
-  // Solo vale para la portada: cada página declara su propio canonical
-  // (si lo heredara, todo el sitio se declararía duplicado de la portada).
-  alternates: { canonical: "/" },
 };
 
 /* ══════════════════════════════════════════════

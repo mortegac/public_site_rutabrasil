@@ -1,7 +1,7 @@
 "use client";
 
 // Banner de consentimiento, Meta Pixel (solo con marketing) y vistas de página.
-import Link from "next/link";
+import Link from "@/components/ui/LocaleLink";
 import Script from "next/script";
 import { usePathname } from "next/navigation";
 import { useEffect, useState, useSyncExternalStore } from "react";

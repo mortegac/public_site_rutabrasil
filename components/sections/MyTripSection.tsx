@@ -1,3 +1,4 @@
+import Link from '@/components/ui/LocaleLink';
 const featureLinks = [
   "Mi itinerario →",
   "Mi presupuesto →",
@@ -24,12 +25,12 @@ export default function MyTripSection() {
           <p className="text-brand-light text-[16px] leading-relaxed mb-8 max-w-md">
             Organiza tu ruta, controla tus gastos y descubre experiencias. Tu espacio personal para viajar con mayor confianza.
           </p>
-          <a
+          <Link
             href="/plannerv2"
             className="bg-gold text-brand font-bold px-7 py-3 rounded-full hover:opacity-90 transition-opacity inline-block"
           >
             Comienza a planificar →
-          </a>
+          </Link>
         </div>
 
         {/* RIGHT COLUMN */}

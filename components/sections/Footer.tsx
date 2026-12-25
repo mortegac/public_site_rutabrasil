@@ -1,5 +1,5 @@
 import Image from "next/image";
-import Link from "next/link";
+import Link from "@/components/ui/LocaleLink";
 import { ConsentPreferencesButton } from "@/components/Consent";
 import { LEGAL_LINKS } from "@/lib/legal-links";
 

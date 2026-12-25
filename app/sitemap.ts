@@ -21,14 +21,13 @@ export default async function sitemap(): Promise<MetadataRoute.Sitemap> {
     priority: 0.75,
   }));
 
-  return [
+  const pages: MetadataRoute.Sitemap = [
     {
       url: BASE,
       lastModified: new Date(),
       changeFrequency: "weekly",
       priority: 1,
     },
-    ...LOCALES.map((l) => ({ url: `${BASE}/${l.slug}`, changeFrequency: "weekly" as const, priority: 0.9 })),
     {
       url: `${BASE}/blog`,
       lastModified: new Date(),
@@ -62,4 +61,7 @@ export default async function sitemap(): Promise<MetadataRoute.Sitemap> {
     ...destinations,
     ...blogPosts,
   ];
+
+  // Cada página, además, en la versión de cada país.
+  return pages.flatMap((p) => [p, ...LOCALES.map((l) => ({ ...p, url: `${BASE}/${l.slug}${p.url.slice(BASE.length)}` }))]);
 }
