@@ -13,20 +13,38 @@ import Reveal from "@/components/planner/Reveal";
 import { FAQS } from "@/components/planner/landingContent";
 import { buttonStyles } from "@/components/ui/Button";
 import { plannerCreateUrl } from "@/lib/plannerUrls";
+import LocaleSection from "@/components/sections/LocaleSection";
+import { localeBySlug, type Locale } from "@/lib/locales";
+import { fetchRate } from "@/lib/rates";
 import { SITE_URL } from "@/lib/site";
 
-const TITLE = "Planificador de viajes a Brasil gratis | RutaPlanner";
-const DESCRIPTION =
-  "Arma tu itinerario por Brasil día a día con RutaPlanner: elige destino y duración, ajusta actividades y consulta un presupuesto estimado. Gratis.";
-const URL_LANDING = `${SITE_URL}/planner`;
-const UPDATED = "2026-12-16";
+const UPDATED = "2026-12-24";
 
-export const metadata: Metadata = {
-  title: { absolute: TITLE },
-  description: DESCRIPTION,
-  robots: { index: true, follow: true },
-  openGraph: { title: TITLE, description: DESCRIPTION, type: "website", locale: "es_419", images: [{ url: "/destinations/maragogi.jpg", alt: "Playa de Maragogi, Alagoas" }] },
-};
+// Textos de la landing: con país, hablan de viajar desde allí.
+function copy(l?: Locale) {
+  const from = l ? ` desde ${l.name}` : "";
+  return {
+    title: `Planificador de viajes a Brasil${from} gratis | RutaPlanner`,
+    description: `Arma tu itinerario por Brasil${from} día a día con RutaPlanner: elige destino y duración, ajusta actividades y consulta un presupuesto estimado. Gratis.`,
+    heading: `Planificador de viajes a Brasil${from}: tu viaje, organizado en minutos`,
+    url: `${SITE_URL}${l ? `/${l.slug}` : ""}/planner`,
+    lang: l ? `es-${l.country}` : "es",
+    origen: l?.country.toLowerCase(),
+  };
+}
+
+type Props = { params: Promise<{ locale: string }> };
+
+export async function generateMetadata({ params }: Props): Promise<Metadata> {
+  const l = localeBySlug((await params).locale);
+  const { title, description } = copy(l);
+  return {
+    title: { absolute: title },
+    description,
+    robots: { index: true, follow: true },
+    openGraph: { title, description, type: "website", locale: l ? `es_${l.country}` : "es_419", images: [{ url: "/destinations/maragogi.jpg", alt: "Playa de Maragogi, Alagoas" }] },
+  };
+}
 
 const STEPS = [
   { n: "1", title: "Elige tu destino", text: "Indica desde dónde viajas, a qué destino de Brasil quieres ir y cuántos días tendrás." },
@@ -47,34 +65,36 @@ const BENEFITS = [
   { title: "Sin conexión, en tu dispositivo", text: "Tus viajes se guardan en el navegador donde los creaste y puedes usarlos sin señal. Por ahora no se sincronizan entre dispositivos.", icon: I("M2 8.8a15 15 0 0 1 20 0M5 12.5a10 10 0 0 1 14 0M8.5 16a5 5 0 0 1 7 0M12 20h.01M3 3l18 18") },
 ];
 
-const jsonLd = {
+const jsonLdFor = ({ title, description, url, lang, origen }: ReturnType<typeof copy>) => ({
   "@context": "https://schema.org",
   "@graph": [
     {
-      "@type": "WebPage", "@id": `${URL_LANDING}#webpage`, url: URL_LANDING, name: TITLE, description: DESCRIPTION,
-      inLanguage: "es", dateModified: UPDATED, isAccessibleForFree: true,
+      "@type": "WebPage", "@id": `${url}#webpage`, url, name: title, description,
+      inLanguage: lang, dateModified: UPDATED, isAccessibleForFree: true,
       isPartOf: { "@type": "WebSite", name: "Ruta Brasil", url: SITE_URL },
     },
     {
-      "@type": "WebApplication", name: "RutaPlanner", url: plannerCreateUrl(), applicationCategory: "TravelApplication",
-      operatingSystem: "Web", description: "Planificador de itinerarios por Brasil, día a día, con presupuesto estimado.", inLanguage: "es",
+      "@type": "WebApplication", name: "RutaPlanner", url: plannerCreateUrl({ origen }), applicationCategory: "TravelApplication",
+      operatingSystem: "Web", description: "Planificador de itinerarios por Brasil, día a día, con presupuesto estimado.", inLanguage: lang,
     },
     {
       "@type": "FAQPage",
       mainEntity: FAQS.map((f) => ({ "@type": "Question", name: f.q, acceptedAnswer: { "@type": "Answer", text: f.a } })),
     },
   ],
-};
+});
 
 const cta = `${buttonStyles.primary} focus-visible:outline-2 focus-visible:outline-offset-2 focus-visible:outline-white`;
 
-export default function PlannerLandingPage() {
-  const createUrl = plannerCreateUrl();
+export default async function PlannerLandingPage({ params }: Props) {
+  const l = localeBySlug((await params).locale);
+  const text = copy(l);
+  const createUrl = plannerCreateUrl({ origen: text.origen });
   return (
     <>
       <Navbar />
       <LandingViewTracker />
-      <script type="application/ld+json" dangerouslySetInnerHTML={{ __html: JSON.stringify(jsonLd).replace(/</g, "\\u003c") }} />
+      <script type="application/ld+json" dangerouslySetInnerHTML={{ __html: JSON.stringify(jsonLdFor(text)).replace(/</g, "\\u003c") }} />
       <main className="font-body text-ink">
         <section className="relative text-white" aria-labelledby="planner-title">
           {/* Fondo: panorama de Río con degradado a verde a la izquierda (sobre ese
@@ -94,7 +114,7 @@ export default function PlannerLandingPage() {
               <div className="absolute -inset-x-6 -inset-y-5 rounded-[2rem] bg-brand/85 blur-lg md:hidden" aria-hidden="true" />
               <p className="relative text-gold text-xs font-bold tracking-widest uppercase mb-3">RutaPlanner · Gratis</p>
               <h1 id="planner-title" className="relative font-heading font-extrabold !text-white !text-[clamp(32px,5vw,52px)] leading-[1.1] mb-5">
-                Planificador de viajes a Brasil: tu viaje, organizado en minutos
+                {text.heading}
               </h1>
               <p className="relative text-white/90 text-[17px] leading-relaxed mb-8 max-w-[520px]">
                 Elige destino y duración, ajusta tu itinerario día a día y revisa un presupuesto estimado. Todo en un solo asistente.
@@ -105,10 +125,11 @@ export default function PlannerLandingPage() {
               </div>
             </div>
           </div>
-          {/* Ola del color de la sección siguiente (fondo crema de la página). */}
-          <WaveDivider fill="#fffdf8" />
+          {/* Ola del color de la sección siguiente: verde en la versión de un país, crema en la general. */}
+          <WaveDivider fill={l ? "#064E3B" : "#fffdf8"} />
         </section>
 
+        {l && <LocaleSection locale={l} rate={await fetchRate(l.currency)} placement="planner_landing" className="" />}
 
         <section id="como-funciona" className="max-w-[1200px] mx-auto px-[5%] py-16 scroll-mt-24" aria-labelledby="como-funciona-t">
           <h2 id="como-funciona-t" className="font-heading font-extrabold text-ink text-[clamp(28px,4vw,44px)] mb-8">Cómo funciona</h2>
@@ -135,7 +156,7 @@ export default function PlannerLandingPage() {
               Es un itinerario de ejemplo de cómo se ve una ruta; no corresponde al viaje de una persona real. Revisa horarios y precios antes de reservar.
             </p>
             <div className="mb-8"><ExampleItinerary /></div>
-            <PlannerLink href={plannerCreateUrl({ destino: "maragogi" })} placement="planner_landing" intent="create" destinationId="maragogi" className="inline-block bg-brand text-white font-bold rounded-full px-7 py-3 hover:opacity-90 focus-visible:outline-2 focus-visible:outline-offset-2 focus-visible:outline-teal">
+            <PlannerLink href={plannerCreateUrl({ origen: text.origen, destino: "maragogi" })} placement="planner_landing" intent="create" destinationId="maragogi" className="inline-block bg-brand text-white font-bold rounded-full px-7 py-3 hover:opacity-90 focus-visible:outline-2 focus-visible:outline-offset-2 focus-visible:outline-teal">
               Planifica tu viaje a Maragogi →
             </PlannerLink>
           </div>
@@ -174,7 +195,7 @@ export default function PlannerLandingPage() {
           <div className="max-w-[820px] mx-auto px-[5%] py-16">
             <h2 id="faq" className="font-heading font-extrabold text-ink text-[clamp(28px,4vw,44px)] mb-8">Preguntas frecuentes</h2>
             <LandingFaq />
-            <p className="mt-8 text-sm text-muted">Última actualización: 16 de diciembre de 2026.</p>
+            <p className="mt-8 text-sm text-muted">Última actualización: 24 de diciembre de 2026.</p>
           </div>
         </section>
 

@@ -4,6 +4,7 @@ import Heading from "@/components/ui/Heading";
 import PlannerLink from "@/components/planner/PlannerLink";
 import { createHref } from "@/lib/plannerLinks";
 import type { Locale } from "@/lib/locales";
+import type { PlannerPlacement } from "@/lib/plannerAnalytics";
 import type { Rate } from "@/lib/rates";
 
 const CITIES = ["Río de Janeiro", "São Paulo", "Florianópolis"];
@@ -13,11 +14,11 @@ const card = "rounded-3xl border border-sand bg-cream p-6 flex flex-col gap-3";
 const link = "text-teal font-semibold underline underline-offset-2";
 const external = { target: "_blank", rel: "noopener noreferrer" } as const;
 
-export default function LocaleSection({ locale, rate }: { locale: Locale; rate: Rate | null }) {
+// `className` por defecto: md:pt deja libre el formulario del hero de la portada, que sobresale sobre esta sección.
+export default function LocaleSection({ locale, rate, placement = "locale_home", className = "md:pt-[160px]" }: { locale: Locale; rate: Rate | null; placement?: PlannerPlacement; className?: string }) {
   const money = (v: number) => `${locale.currency} ${new Intl.NumberFormat("es-CL", { maximumFractionDigits: v < 100 ? 2 : 0 }).format(v)}`;
-  // md:pt deja libre el formulario del hero, que sobresale sobre esta sección.
   return (
-    <section className="bg-brand px-[5%] py-16 md:pt-[160px]" aria-labelledby="locale-title">
+    <section className={`bg-brand px-[5%] py-16 ${className}`} aria-labelledby="locale-title">
       <div className="mx-auto max-w-[1200px]">
         <Eyebrow onDark className="!text-white">Desde {locale.name}</Eyebrow>
         <Heading as="h2" id="locale-title" onDark className="mb-8">Viaja a Brasil desde {locale.name}</Heading>
@@ -45,7 +46,7 @@ export default function LocaleSection({ locale, rate }: { locale: Locale; rate: 
             <ul className="flex list-none flex-col gap-2 p-0 text-sm">
               {CITIES.map((c) => <li key={c}><a className={link} href={flights(locale.city, c)} {...external}>{locale.city} a {c}</a></li>)}
             </ul>
-            <PlannerLink href={createHref({ origen: locale.country.toLowerCase() })} placement="locale_home" intent="create"
+            <PlannerLink href={createHref({ origen: locale.country.toLowerCase() })} placement={placement} intent="create"
               className="mt-auto inline-flex justify-center rounded-full bg-brand px-5 py-3 text-sm font-bold text-white hover:opacity-90">
               Planificar mi viaje desde {locale.name}
             </PlannerLink>

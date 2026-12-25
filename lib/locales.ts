@@ -60,8 +60,8 @@ export const homeFor = (country: string) => {
 export const LOCALE_SEGMENTS = ["es", ...LOCALES.map((l) => l.slug)];
 const SEGMENT = `(?:${LOCALE_SEGMENTS.join("|")})`;
 
-/** La ruta sin su prefijo de locale: "/es-cl/blog" → "/blog". */
-export const stripLocale = (path: string) => path.replace(new RegExp(`^/${SEGMENT}(?=[/?#]|$)`), "") || "/";
+/** La ruta sin su prefijo de locale: "/es-cl/blog" → "/blog". Empieza siempre con una sola barra: "//otro.com" saldría del sitio. */
+export const stripLocale = (path: string) => path.replace(new RegExp(`^/${SEGMENT}(?=[/?#]|$)`), "").replace(/^[/\\]*/, "/");
 
 /** Un enlace interno visto desde `pathname`: conserva el locale. Externos, anclas y archivos quedan igual. */
 export function localHref(href: string, pathname: string) {

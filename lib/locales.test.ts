@@ -21,6 +21,9 @@ test("la elección guardada manda sobre la IP, para la portada y el resto de las
 test("los enlaces internos conservan el locale", () => {
   assert.equal(stripLocale("/es-cl/blog"), "/blog");
   assert.equal(stripLocale("/es"), "/");
+  assert.equal(stripLocale("/es-cl//evil.com"), "/evil.com");
+  assert.equal(stripLocale("//evil.com"), "/evil.com");
+  assert.equal(stripLocale("/\\evil.com"), "/evil.com");
   assert.equal(stripLocale("/estados"), "/estados");
   assert.equal(localHref("/blog", "/es-cl"), "/es-cl/blog");
   assert.equal(localHref("/", "/es-cl/blog"), "/es-cl");
